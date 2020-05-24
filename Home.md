@@ -3,27 +3,27 @@
 
 [Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
 
-[Enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
+[Enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#enviroment)
 
-   - [Installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
+   - [Installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione)
      - Windows
      - Mac
      - Linux
-   - [Esecuzione Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
+   - [Esecuzione Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione Jupyter)
      - Windows
      - Mac
      - Linux
-   - [Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
+   - [Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
      - Windows
      - Mac
      - Linux
   
-[Configurazione dell'enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
+[Configurazione dell'enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione dell'enviroment)
      - Windows
      - Mac
      - Linux
 
-[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
+[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#conclusione)
 ## Introduzione
 Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente per l'esecuzione degli esercizi.
 
