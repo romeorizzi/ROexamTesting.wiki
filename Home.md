@@ -9,7 +9,7 @@
      - Windows
      - Mac
      - Linux
-   - [Esecuzione Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione Jupyter)
+   - [Esecuzione Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
      - Windows
      - Mac
      - Linux
@@ -18,7 +18,7 @@
      - Mac
      - Linux
   
-[Configurazione dell'enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione dell'enviroment)
+[Configurazione dell'enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione-dell'enviroment)
      - Windows
      - Mac
      - Linux
