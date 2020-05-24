@@ -6,23 +6,14 @@
 [Enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#enviroment)
 
    - [Installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione)
-     - Windows
-     - Mac
-     - Linux
+
    - [Esecuzione Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
-     - Windows
-     - Mac
-     - Linux
+
    - [Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
-     - Windows
-     - Mac
-     - Linux
+
   
 [Configurazione dell'enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione-dell'enviroment)
 
-- Windows
-- Mac
-- Linux
 
 [Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#conclusione)
 ## Introduzione
