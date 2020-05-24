@@ -40,7 +40,7 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
    ```bash
    git --version
    ```
-   Se non da risultati non è installato git.
+   Se il comando non presenta risultati vuol dire che non è installato git.
    ### Installazione Git
 
    #### Windows
