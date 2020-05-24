@@ -61,21 +61,30 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
     ### Windows
     - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda  [link](https://www.anaconda.com/products/individual)
     - Per sistemi 64 bit cliccare:
-      ![image]()
+
+      ![image1](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win64.png)
     - Per sistemi 32 bit cliccare:
+
+      ![image2](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win32.PNG)
+
     - Eseguire il file .exe appena scaricato e avviare la fase di installazione.
-    - Nella finestra in cui viene chiesto se aggiungere il path lasciare: Foto della finestra path. 
+    - Nella finestra in cui si presentano due check box in quella dove c'è scritto "Add Anaconda to my PATH environment variable" **non** spuntarla, invece l'altra va spuntata se non lo è già.
     - Procedere premendo il tasto **install**
     - Verrà chiesto di installare opzionalemnte PyCharm, cliccare su bottone **next** per non installarlo.
     - Finire la procedura di installazione.
 
    ### Mac os
-   - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual): foto
+   - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
+
+   ![image5](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/mac.PNG)
    - Seguire la procedura di installazione simile a quella per sistemi Windows.
 
     ### Linux
 
-   - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual): foto 
+   - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
+
+   ![image6](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux.PNG)
+
    - Andare nella directory in cui è stato scaricato lo script ed aprire il terminale (click destro -> Apri nel terminale)
    - Eseguire lo script bash con il comando (la verisone di Anaconda potrebbe essere diversa):
       ```bash
@@ -83,12 +92,121 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
        ```
    - Avviare la procedura di installazione.
    - Quando viene chiesto:
-   - foto
-      premere **Enter** (al posto di *user* sarà presente il vostro nome utente)
+
+   ![image3](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_path.PNG)
+
+   - Premere **Enter** (al posto di *user* sarà presente il vostro nome utente)
    - Procedere con l'installazione, appena verrà chiesto:
-   - foto
-      scrivere **yes** e premere **Enter**
+
+   ![image4](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_init.PNG)
+
+   - Scrivere **yes** e premere **Enter**
    - Aggiornare il bashrc con il comando:
       ```bash
       source ~/.bashrc
        ```
+
+## Esecuzione Jupyter
+   ### Windows
+   - Nella barra di ricerca di Windows cercare *Anaconda Navigator* ed eseguirlo.
+   - Se tutto è andato bene si dovrebbe presentare una pagina simile a questa:
+    ![image7](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/anaWind.PNG)
+
+   ### Mac 
+   - Tra le applicazioni cercare ed eseguire *Anaconda Navigator*.
+   - Se tutto è andato bene si dovrebbe presentare una pagina similie a questa:
+
+   ![image8](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/anaLinux.PNG)
+
+   ### Linux
+   - Se sono tutto è andato bene nella *home* dovrebbe trovarsi una cartella chiamata *anaconda3*
+   - Entrare in *anaconda3/bin*
+   - Eseguire il seguente comando da terminale:
+      ```bash
+      ./anaconda-navigator
+       ```
+   - Si dovrebbe aprire una finestra similie a questa:
+     ![image9](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/anaLinux.PNG)
+  
+
+- Nella tab di Jupyter Notebook cliccare *Launch* per avviarlo
+
+![image10](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/jupy.png)
+
+   ## Disinstallazione
+
+   ## Windows:
+   - Disinstallazione come un classico programma Windows.
+
+   ## Mac
+   - Disinstallazione come una classica applicazione Mac.
+
+   ## Linux
+   - Eseguire i seguenti comandi cartella dove si trova la directory *anaconda3*:
+      ```bash
+      conda install anaconda-clean
+      anaconda-clean
+      rm -rf ~/anaconda3
+       ```
+## Configurazione dell'enviroment
+- Colonare la seguente repo [link]()
+  - Cliccare su:
+
+   ![image11](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/clone.png)
+   - Copicare l'url che si presenta.
+  #### Windows
+  - Nella cartella in cui si vuole clonare la repo cliccare il tasto destro del mouse e aprire Git bash
+  - Digitare:
+      ```bash
+      git clone *link che avete appena copiato*
+       ```
+   #### Linux/Mac
+   - Aprire il terminale ed andare nella cartella in cui si vuole clonare la repo
+  - Digitare:
+      ```bash
+      git clone *link che avete appena copiato*
+       ```
+- Se non si vuole procedere con git clone scaricare lo zip della repo e decomprimerla.
+- Nell'esempio è stata cloanta la repo sul Desktop(Windows)/Scrivania(Linux/Mac)
+   
+   ### Windows
+   - Chiudere tutte le finetre di Jupyter aperte.
+   - Nella schermata principare di anaconda cliccare su *Launch* della tab *CMD.exe Prompt*
+
+   ![image12](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/cmd.png)
+   - Eseguire il seguente comando:
+      ```bash
+      pip install -r c:\Users\user_name\Desktop\ROexamTesting\config\requirement.txt
+       ```
+      Dove *user_name* è da sostituire con il vostro nome utente che trovate a sinistra del cursore del terminale:
+
+      ![image13](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/user.png)
+      
+      Il percorso considera la directory clonata sul Desktop. 
+      Nel caso fosse stata clonata in un altra cartella adattare il percorso di conseguenza.
+   - Finita l'installazione dei package eseguire questo comando per installare e abilitare le estensioni:
+      ```bash
+      pip install jupyter_contrib_nbextensions
+      sudo -E jupyter contrib nbextension install --sys-prefix
+      sudo -E jupyter nbextension enable hide_input/main --sys-prefix
+      sudo -E jupyter nbextension enable hide_input_all/main --sys-prefix
+      sudo -E jupyter nbextension enable init_cell/main --sys-prefix
+       ```
+
+   ### Linux/Mac
+   - Chiudere tutte le finetre di Jupyter aperte e chiudere Anaconda Navigator.
+   - Aprire il terminale
+   - Eseguire i seguenti comendi per installare i package e le estensioni (comando eseguito dalla *home*):
+      ```bash
+      pip install -r Scrivania/ROexamTesting/config/requirement.txt
+      pip install jupyter_contrib_nbextensions
+      sudo -E jupyter contrib nbextension install --sys-prefix
+      sudo -E jupyter nbextension enable hide_input/main --sys-prefix
+      sudo -E jupyter nbextension enable hide_input_all/main --sys-prefix
+      sudo -E jupyter nbextension enable init_cell/main --sys-prefix
+       ```
+
+## Conclusione
+Se tutto è andato a buon fine, eseguendo il Notebook .ipynb si dovrebbe vedere l'esercizio simile a questo:
+
+![image14](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/exe.PNG)
