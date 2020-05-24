@@ -20,9 +20,9 @@
   
 [Configurazione dell'enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione-dell'enviroment)
 
-     - Windows
-     - Mac
-     - Linux
+- Windows
+- Mac
+- Linux
 
 [Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#conclusione)
 ## Introduzione
