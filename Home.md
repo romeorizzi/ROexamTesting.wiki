@@ -199,6 +199,6 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
        ```
 
 ## Conclusione
-Se tutto è andato a buon fine, eseguendo il Notebook .ipynb si dovrebbe vedere l'esercizio simile a questo:
+Muovendosi con il browser di Jupyter andare nella cartella ROexamTesting/graph in cui si trova il Notebook .ipybn, se tutto è andato a buon fine eseguendolo si dovrebbe aprire una schermata simile a questa:
 
 ![image14](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/exe.PNG)
