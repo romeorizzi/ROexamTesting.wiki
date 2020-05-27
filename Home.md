@@ -199,14 +199,14 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
 - Una volta termita l'intallazione aprire Jupyter.
 - Cliccare sulla tab:
 
-![image15](https://github.com/romeorizzi/ROexamTesting-master/blob/master/config/img/nbext.png)
+![image15](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/nbext.png)
 
 - Si aprirà una pagina simile a questa:
   
-![image16](https://github.com/romeorizzi/ROexamTesting-master/blob/master/config/img/extension.PNG)
+![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/extension.PNG)
 ## Conclusione
 - Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting-master/graph* in cui si trova il Notebook .ipybn.
 
 - Se tutto è andato a buon fine eseguendolo si dovrebbe aprire una schermata simile a questa:
 
-![image14](https://github.com/romeorizzi/ROexamTesting-master/blob/master/config/img/exe.PNG)
+![image14](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/exe.PNG)
