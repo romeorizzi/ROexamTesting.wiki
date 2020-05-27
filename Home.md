@@ -3,7 +3,7 @@
 
 [Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
 
-[Enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#enviroment)
+[Environment](https://github.com/romeorizzi/ROexamTesting/wiki/#environment)
 
    - [Installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione)
 
@@ -12,7 +12,7 @@
    - [Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
 
   
-[Configurazione dell'enviroment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione-dell'enviroment)
+[Configurazione dell'environment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione-dell'environment)
 
 
 [Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#conclusione)
@@ -45,7 +45,7 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
    ```bash
    sudo apt install git
    ```
-## Enviroment
+## Environment
 - Jupyther notebook
 
    ## Installazione
@@ -65,7 +65,7 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
     - Verrà chiesto di installare opzionalemnte PyCharm, cliccare su bottone **next** per non installarlo.
     - Finire la procedura di installazione.
 
-   ### Mac os
+   ### Mac OS
    - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
 
    ![image5](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/mac.PNG)
@@ -104,20 +104,20 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
    - Se tutto è andato bene si dovrebbe presentare una pagina simile a questa:
     ![image7](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/anaWind.PNG)
 
-   ### Mac 
+   ### Mac OS
    - Tra le applicazioni cercare ed eseguire *Anaconda Navigator*.
    - Se tutto è andato bene si dovrebbe presentare una pagina similie a questa:
 
    ![image8](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/anaLinux.PNG)
 
    ### Linux
-   - Se sono tutto è andato bene nella *home* dovrebbe trovarsi una cartella chiamata *anaconda3*
+   - Se tutto è andato bene, nella *home* dovrebbe trovarsi una cartella chiamata *anaconda3*
    - Entrare in *anaconda3/bin*
    - Eseguire il seguente comando da terminale:
       ```bash
       ./anaconda-navigator
        ```
-   - Si dovrebbe aprire una finestra similie a questa:
+   - Si dovrebbe aprire una finestra simile a questa:
      ![image9](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/anaLinux.PNG)
   
 
@@ -130,7 +130,7 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
    ## Windows:
    - Disinstallazione come un classico programma Windows.
 
-   ## Mac
+   ## Mac OS
    - Disinstallazione come una classica applicazione Mac.
 
    ## Linux
@@ -140,12 +140,12 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
       anaconda-clean
       rm -rf ~/anaconda3
        ```
-## Configurazione dell'enviroment
-- Colonare la seguente repo [link]()
+## Configurazione dell'environment
+- Clonare la seguente repo [link]()
   - Cliccare su:
 
    ![image11](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/clone.png)
-   - Copicare l'url che si presenta.
+   - Copiare l'url che si presenta.
   #### Windows
   - Nella cartella in cui si vuole clonare la repo cliccare il tasto destro del mouse e aprire Git bash
   - Digitare:
@@ -153,17 +153,17 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
       git clone *link che avete appena copiato*
        ```
    #### Linux/Mac
-   - Aprire il terminale ed andare nella cartella in cui si vuole clonare la repo
+   - Aprire il terminale e andare nella cartella in cui si vuole clonare la repo
   - Digitare:
       ```bash
       git clone *link che avete appena copiato*
        ```
-- Se non si vuole procedere con git clone scaricare lo zip della repo e decomprimerla.
-- Nell'esempio è stata cloanta la repo sul Desktop(Windows/Mac)/Scrivania(Linux)
+- Se non si vuole procedere con git clone, scaricare lo zip della repo e decomprimerla.
+- Nell'esempio è stata clonata la repo sul Desktop(Windows/Mac)/Scrivania(Linux)
    
    ### Windows
-   - Chiudere tutte le finetre di Jupyter aperte.
-   - Nella schermata principare di anaconda cliccare su *Launch* della tab *CMD.exe Prompt*
+   - Chiudere tutte le finestre di Jupyter aperte.
+   - Nella schermata principale di Anaconda cliccare su *Launch* della tab *CMD.exe Prompt*
 
    ![image12](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/cmd.png)
    - Eseguire il seguente comando:
@@ -175,28 +175,28 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
       ![image13](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/user.png)
       
       Il percorso considera la directory clonata sul Desktop. 
-      Nel caso fosse stata clonata in un altra cartella adattare il percorso di conseguenza.
+      Nel caso fosse stata clonata in un'altra cartella adattare il percorso di conseguenza.
 
-   ### Mac
-   - Chiudere tutte le finetre di Jupyter aperte e chiudere Anaconda Navigator.
+   ### Mac OS
+   - Chiudere tutte le finestre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale
-   - Eseguire i seguenti comendi per installare i package (comando eseguito dalla *home*):
+   - Eseguire i seguenti comandi per installare i package (comando eseguito dalla *home*):
       ```bash
       pip install -r Desktop/ROexamTesting-master/config/requirements.txt
       ```
    ### Linux
-   - Chiudere tutte le finetre di Jupyter aperte e chiudere Anaconda Navigator.
+   - Chiudere tutte le finestre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale
-   - Eseguire i seguenti comendi per installare i package(comando eseguito dalla *home*):
+   - Eseguire i seguenti comandi per installare i package (comando eseguito dalla *home*):
       ```bash
       pip install -r Scrivania/ROexamTesting-master/config/requirements.txt
        ```
 
-- Una volta installati i package tramite il requirements.txt è necessario abilitare le estensioni tramite il comando:
+- Una volta installati i package tramite il requirements.txt, è necessario abilitare le estensioni tramite il comando:
    ```bash
    pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
    ```
-- Una volta termita l'intallazione aprire Jupyter.
+- Una volta termita l'installazione aprire Jupyter.
 - Cliccare sulla tab:
 
 ![image15](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/nbext.png)
@@ -207,6 +207,6 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
 ## Conclusione
 - Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting-master/graph* in cui si trova il Notebook .ipybn.
 
-- Se tutto è andato a buon fine eseguendolo si dovrebbe aprire una schermata simile a questa:
+- Se tutto è andato a buon fine, eseguendolo si dovrebbe aprire una schermata simile a questa:
 
 ![image14](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/exe.PNG)
