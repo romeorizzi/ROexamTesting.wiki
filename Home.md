@@ -46,7 +46,7 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
    sudo apt install git
    ```
 ## Environment
-- Jupyther notebook
+- Jupyter notebook
 
    ## Installazione
     Installazione di Anaconda navigator
