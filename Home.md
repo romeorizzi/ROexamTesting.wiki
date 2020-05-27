@@ -181,14 +181,14 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
    ### Mac
    - Chiudere tutte le finetre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale
-   - Eseguire i seguenti comendi per installare i package (comando eseguito dalla *home*):
+   - Eseguire il seguente comando per installare tutti i package necessari (comando eseguito dalla *home*):
       ```bash
       pip install -r Desktop/ROexamTesting-maser/config/requirements.txt
       ```
    ### Linux
    - Chiudere tutte le finetre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale
-   - Eseguire i seguenti comendi per installare i package(comando eseguito dalla *home*):
+   - Eseguire il seguente comando per installare tutti i package necessari (comando eseguito dalla *home*):
       ```bash
       pip install -r Scrivania/ROexamTesting-maser/config/requirements.txt
        ```
