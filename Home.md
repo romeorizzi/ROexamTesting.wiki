@@ -168,48 +168,45 @@ Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente
    ![image12](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/cmd.png)
    - Eseguire il seguente comando:
       ```bash
-      pip install -r c:\Users\user_name\Desktop\ROexamTesting-maser\config\requirements.txt
+      pip install -r c:\Users\user_name\Desktop\ROexamTesting-master\config\requirements.txt
        ```
       Dove *user_name* è da sostituire con il vostro nome utente che trovate a sinistra del cursore del terminale:
 
       ![image13](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/user.png)
       
-      Il percorso considera la directory clonata sul Desktop.
-
+      Il percorso considera la directory clonata sul Desktop. 
       Nel caso fosse stata clonata in un altra cartella adattare il percorso di conseguenza.
 
    ### Mac
    - Chiudere tutte le finetre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale
-   - Eseguire il seguente comando per installare tutti i package necessari (comando eseguito dalla *home*):
+   - Eseguire i seguenti comendi per installare i package (comando eseguito dalla *home*):
       ```bash
-      pip install -r Desktop/ROexamTesting-maser/config/requirements.txt
+      pip install -r Desktop/ROexamTesting-master/config/requirements.txt
       ```
    ### Linux
    - Chiudere tutte le finetre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale
-   - Eseguire il seguente comando per installare tutti i package necessari (comando eseguito dalla *home*):
+   - Eseguire i seguenti comendi per installare i package(comando eseguito dalla *home*):
       ```bash
-      pip install -r Scrivania/ROexamTesting-maser/config/requirements.txt
+      pip install -r Scrivania/ROexamTesting-master/config/requirements.txt
        ```
 
 - Una volta installati i package tramite il requirements.txt è necessario abilitare le estensioni tramite il comando:
    ```bash
    pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
    ```
-- Termita l'intallazione aprire Jupyter.
+- Una volta termita l'intallazione aprire Jupyter.
 - Cliccare sulla tab:
 
-![image15](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/nbext.png)
+![image15](https://github.com/romeorizzi/ROexamTesting-master/blob/master/config/img/nbext.png)
 
 - Si aprirà una pagina simile a questa:
   
-![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/extension.PNG)
-
-- Mettere la spunta sulle estensioni necessarie indicate nell'immagine sopra.
+![image16](https://github.com/romeorizzi/ROexamTesting-master/blob/master/config/img/extension.PNG)
 ## Conclusione
-- Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting-maser/graph* in cui si trova il Notebook .ipybn.
+- Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting-master/graph* in cui si trova il Notebook .ipybn.
 
 - Se tutto è andato a buon fine eseguendolo si dovrebbe aprire una schermata simile a questa:
 
-![image14](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/exe.PNG)
+![image14](https://github.com/romeorizzi/ROexamTesting-master/blob/master/config/img/exe.PNG)
