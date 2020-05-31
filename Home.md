@@ -3,19 +3,16 @@
 
 [Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
 
-[Environment](https://github.com/romeorizzi/ROexamTesting/wiki/#environment)
+[Installazione di `anaconda` o `conda`](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione-anaconda)
 
-- [Installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione)
+[Esecuzione di Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
 
-- [Esecuzione Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
-
-- [Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
-
+[Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
   
 [Configurazione dell'environment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione-dell'environment)
 
-
 [Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#conclusione)
+
 ## Introduzione
 Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'ambiente per l'esecuzione degli esercizi.
 
@@ -54,7 +51,7 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
   Per chi avesse problemi di spazio, consigliamo `conda`, la versione mignon di `anaconda`
   pensata appositamente per chi si trovasse in questa situazione.
   Già con `conda` vi verrà più naturale fare buon uso degli _environments_. Non farlo potrebbe mettervi nei guai.
-  Abbiamo collocato una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego [nel file](https://github.com/romeorizzi/ROexamTesting/config/how_to_start.md). 
+  Trovi a [questo link](https://github.com/romeorizzi/ROexamTesting/code/config/how_to_start.md) una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego. 
   In questa pagina preferiamo tenere un profilo più schematico per guidarvi passo passo nelle installazioni.
   Ma è davvero importante tu raccolga tutta la consapevolezza che ruota attorno al concetto di environment prima di proseguire.
   Gli environment possono essere gestiti anche attraverso `virtualenv`, oppure `venv`, oppure `python -m`,
@@ -68,9 +65,11 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
     - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda  [link](https://www.anaconda.com/products/individual)
 
     - Per sistemi 64 bit cliccare:
+
       ![image1](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win64.png)
 
     - Per sistemi 32 bit cliccare:
+
       ![image2](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win32.PNG)
 
     - Eseguire il file .exe appena scaricato e avviare la fase di installazione.
@@ -86,25 +85,38 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
    ### Mac OS
 
     - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
+
     ![image5](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/mac.PNG)
 
     - Seguire la procedura di installazione simile a quella per sistemi Windows.
 
     ### Linux
+
     - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
+
     ![image6](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux.PNG)
+
     - Andare nella directory in cui è stato scaricato lo script ed aprire il terminale (click destro -> Apri nel terminale)
+
     - Eseguire lo script bash con il comando (la verisone di Anaconda potrebbe essere diversa):
       ```bash
       bash Anaconda3-2020.02-Linux-x86_64.sh
       ```
+
     - Avviare la procedura di installazione.
+
     - Quando viene chiesto:
+
     ![image3](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_path.PNG)
+
     - Premere **Enter** (al posto di *user* sarà presente il vostro nome utente)
+
     - Procedere con l'installazione, appena verrà chiesto:
+
     ![image4](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_init.PNG)
+
     - Scrivere **yes** e premere **Enter**
+
     - Aggiornare il bashrc con il comando:
       ```bash
       source ~/.bashrc
@@ -216,6 +228,7 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
 - Si aprirà una pagina simile a questa:
   
 ![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/extension.PNG)
+
 ## Conclusione
 - Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting-master/graph* in cui si trova il Notebook .ipybn.
 
