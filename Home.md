@@ -1,13 +1,13 @@
 # Index
 - [Introduzione](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione)
 
-- [Guida installazioni su Linux](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-installazioni-su-Linux)
+- [Guida alle installazioni su Linux](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-installazioni-su-Linux)
 
-- [Guida installazioni su Mac](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-installazioni-su-Mac)
+- [Guida alle installazioni su Mac](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-installazioni-su-Mac)
 
-- [Guida installazioni su Windows](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-installazioni-su-Windows)
+- [Guida alle installazioni su Windows](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-installazioni-su-Windows)
 
-- [Utilizzare gli environments](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments)
+- [Utilizzare gli environments (concetti e strumenti salvavita)](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments)
 
 - [Contribuire al Progetto](https://github.com/romeorizzi/ROexamTesting/wiki/#contribuire-al-progetto)
 
