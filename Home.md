@@ -5,11 +5,11 @@
 
 [Environment](https://github.com/romeorizzi/ROexamTesting/wiki/#environment)
 
-   - [Installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione)
+- [Installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione)
 
-   - [Esecuzione Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
+- [Esecuzione Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
 
-   - [Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
+- [Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
 
   
 [Configurazione dell'environment](https://github.com/romeorizzi/ROexamTesting/wiki/#configurazione-dell'environment)
@@ -21,19 +21,22 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
 
 ## Prerequisiti
 - `python3` e `pip`
-- Per verificare se `python3` è installato sulla tua macchina, da terminale esegui:
-   ```bash
-   python3 --version
-   ``` 
-   Se non li avete, installando `Anaconda` verranno installati in automatico
+    - Per verificare se `python3` è installato sulla tua macchina, da terminale esegui:
+      ```bash
+      python3 --version
+      ``` 
+    - Per verificare se `pip` è installato sulla tua macchina, esegui:
+      ```bash
+      pip --help
+      ``` 
+  Se non li avete, installando `anaconda` o `conda`, cosa che comunque vi consigliamo di fare, verranno installati entrambi in automatico.
 - `git`
-
-  Per verificare se `git` è installato sulla tua macchina, esegui:
+   Per verificare se `git` è installato sulla tua macchina, esegui:
    ```bash
    git --version
    ```
    Se il comando non presenta risultati vuol dire che `git` non è installato.
-   ### Installazione Git
+   ### Installazione di `git`
 
    #### Windows
    Scaricare l'eseguibile dal [link](http://gitforwindows.org/) ed eseguirlo
@@ -45,20 +48,27 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
    ```bash
    sudo apt install git
    ```
-## Environment
-- Jupyter notebook
+## Installazione di `anaconda` o `conda`
+  Anche se non strettamente necessario vi consigliamo di installare Anaconda e,
+  per chi fosse impacciato col terminale, di muovervi da Anaconda Navigator.
+  Per chi avesse problemi di spazio, consigliamo `conda`, la versione mignon di `anaconda`
+  pensata appositamente per chi si trovasse in questa situazione.
+  Già con `conda` vi verrà più naturale fare buon uso degli _environments_. Non farlo potrebbe mettervi nei guai.
+  Abbiamo collocato una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego nel ![file](https://github.com/romeorizzi/ROexamTesting/config/how_to_start.md). 
+  In questa pagina preferiamo tenere un profilo più schematico per guidarvi passo passo nelle installazioni.
+  Ma è davvero importante tu raccolga tutta la consapevolezza che ruota attorno al congetto di environment prima di proseguire.
+  Gli environment possono essere gestiti anche attraverso `virtualenv`, oppure `venv`, oppure `python -m`,
+  tuttavia in questa guida opereremo sugli environments utilizzando il comando `conda`.
+  Lo avrai a disposizione e potrai crearti i tuoi primi environments non appena ti sarai installato
+  `conda` oppure `anaconda`.
+  Con `anaconda` avrai inoltre a disposizione centinaia di pacchetti utili nelle matematiche, nelle science, e nell'ingegneria, ma anche `anaconda-navigator` che ti consentirà una gestione efficace di tutte queste risorse e degli environments attraverso cui gestirle anche senza dover ricorrere al termninale.  
 
-   ## Installazione
-    Installazione di Anaconda navigator
     ### Windows
     - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda  [link](https://www.anaconda.com/products/individual)
     - Per sistemi 64 bit cliccare:
-
       ![image1](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win64.png)
     - Per sistemi 32 bit cliccare:
-
       ![image2](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win32.PNG)
-
     - Eseguire il file .exe appena scaricato e avviare la fase di installazione.
     - Nella finestra in cui si presentano due check box in quella dove c'è scritto "Add Anaconda to my PATH environment variable" **non** spuntarla, invece l'altra va spuntata se non lo è già.
     - Procedere premendo il tasto **install**
@@ -66,37 +76,29 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
     - Finire la procedura di installazione.
 
    ### Mac OS
-   - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
-
-   ![image5](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/mac.PNG)
-   - Seguire la procedura di installazione simile a quella per sistemi Windows.
+    - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
+    ![image5](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/mac.PNG)
+    - Seguire la procedura di installazione simile a quella per sistemi Windows.
 
     ### Linux
-
-   - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
-
-   ![image6](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux.PNG)
-
-   - Andare nella directory in cui è stato scaricato lo script ed aprire il terminale (click destro -> Apri nel terminale)
-   - Eseguire lo script bash con il comando (la verisone di Anaconda potrebbe essere diversa):
+    - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
+    ![image6](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux.PNG)
+    - Andare nella directory in cui è stato scaricato lo script ed aprire il terminale (click destro -> Apri nel terminale)
+    - Eseguire lo script bash con il comando (la verisone di Anaconda potrebbe essere diversa):
       ```bash
       bash Anaconda3-2020.02-Linux-x86_64.sh
-       ```
-   - Avviare la procedura di installazione.
-   - Quando viene chiesto:
-
-   ![image3](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_path.PNG)
-
-   - Premere **Enter** (al posto di *user* sarà presente il vostro nome utente)
-   - Procedere con l'installazione, appena verrà chiesto:
-
-   ![image4](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_init.PNG)
-
-   - Scrivere **yes** e premere **Enter**
-   - Aggiornare il bashrc con il comando:
+      ```
+    - Avviare la procedura di installazione.
+    - Quando viene chiesto:
+    ![image3](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_path.PNG)
+    - Premere **Enter** (al posto di *user* sarà presente il vostro nome utente)
+    - Procedere con l'installazione, appena verrà chiesto:
+    ![image4](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_init.PNG)
+    - Scrivere **yes** e premere **Enter**
+    - Aggiornare il bashrc con il comando:
       ```bash
       source ~/.bashrc
-       ```
+      ```
 
 ## Esecuzione Jupyter
    ### Windows
