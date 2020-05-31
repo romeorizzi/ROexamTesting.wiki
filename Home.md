@@ -17,22 +17,22 @@
 
 [Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#conclusione)
 ## Introduzione
-Questa pagina ha lo scopo di illustrare come installare e configurare l'ambiente per l'esecuzione degli esercizi.
+Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'ambiente per l'esecuzione degli esercizi.
 
 ## Prerequisiti
-- Python3 e Pip
-- Per verificare se avete installato Python3 eseguire:
+- `python3` e `pip`
+- Per verificare se `python3` è installato sulla tua macchina, da terminale esegui:
    ```bash
    python3 --version
    ``` 
-   Se non li avete, installando Anaconda Navigator verranno installati in automatico
-- Git
+   Se non li avete, installando `Anaconda` verranno installati in automatico
+- `git`
 
-  Per verificare se lo avete installato eseguire:
+  Per verificare se `git` è installato sulla tua macchina, esegui:
    ```bash
    git --version
    ```
-   Se il comando non presenta risultati vuol dire che non è installato git.
+   Se il comando non presenta risultati vuol dire che `git` non è installato.
    ### Installazione Git
 
    #### Windows
