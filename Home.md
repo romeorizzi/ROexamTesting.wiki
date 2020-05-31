@@ -123,7 +123,8 @@ bash Anaconda3-2020.02-Linux-x86_64.sh
 source ~/.bashrc
 ```
    ### Disinstallazione di Anaconda
-- Anaconda richiede molto spazio ma la sua installazione è operazione in tutto reversibile, e con grande semplicità. Per la gestione dei suoi environments ti basterà ridurti all'utilizzo di `conda`.
+- Anaconda richiede molto spazio ma la sua installazione è in tutto reversibile, con semplicità. Tieni però presente che quando disinstallerai Anconda andrai automaticamente ad eliminare anche tutti gli environments che hai creato con `conda`. Ad ogni modo, puoi sempre scattarti un'istantanea di questi environments per poterli successivamente ripristinare così come li avevi lasciati. In questo modo, se vuoi recuperare degli spazi ma vuoi continuare a lavorare su alcuni di quei progetti, potrai installarti Conda o Miniconda invece che Anaconda, e successivamente riportarli in vita.
+
    #### Windows:
    - Disinstallazione come un classico programma Windows.
 
