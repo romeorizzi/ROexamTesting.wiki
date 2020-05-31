@@ -3,7 +3,7 @@
 
 [Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
 
-[Installazione di `anaconda` o `conda`](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione-anaconda)
+[Installazione di Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione-anaconda)
 
 [Esecuzione di Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
 
@@ -51,7 +51,7 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
   Per chi avesse problemi di spazio, consigliamo `conda`, la versione mignon di `anaconda`
   pensata appositamente per chi si trovasse in questa situazione.
   Già con `conda` vi verrà più naturale fare buon uso degli _environments_. Non farlo potrebbe mettervi nei guai.
-  Trovi a [questo link](https://github.com/romeorizzi/ROexamTesting/code/config/how_to_start.md) una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego. 
+  Trovi a [questo link](https://github.com/romeorizzi/ROexamTesting/tree/master/config/how_to_start.md) una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego. 
   In questa pagina preferiamo tenere un profilo più schematico per guidarvi passo passo nelle installazioni.
   Ma è davvero importante tu raccolga tutta la consapevolezza che ruota attorno al concetto di environment prima di proseguire.
   Gli environment possono essere gestiti anche attraverso `virtualenv`, oppure `venv`, oppure `python -m`,
