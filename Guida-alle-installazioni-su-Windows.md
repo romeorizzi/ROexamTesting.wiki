@@ -78,7 +78,7 @@ Per installare Anaconda conduci i seguenti passi:
 ---
 **Attenzione:**
 
-Se hai Windows, devi aggiungere i seguenti 3 percorsi alla variabile d'ambiente di sistema `Path`:
+    Se hai Windows, devi aggiungere i seguenti 3 percorsi alla variabile d'ambiente di sistema `Path`:
 
     ```
     PERCORSO\anaconda3
