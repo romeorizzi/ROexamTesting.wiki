@@ -44,7 +44,7 @@
   Per chi avesse problemi di spazio, consigliamo `conda`, la versione mignon di `anaconda`
   pensata appositamente per chi si trovasse in questa situazione.
   Già con `conda` vi verrà più naturale fare buon uso degli _environments_. Non farlo potrebbe mettervi nei guai.
-  Trovi nella [sezione apposita](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione) una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego. 
+  Trovi nella [sezione apposita](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments) una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego. 
   In questa pagina preferiamo tenere un profilo più schematico per guidarvi passo passo nelle installazioni.
   Ma è davvero importante tu raccolga tutta la consapevolezza che ruota attorno al concetto di environment prima di proseguire.
   Gli environment possono essere gestiti anche attraverso `virtualenv`, oppure `venv`, oppure `python -m`,
