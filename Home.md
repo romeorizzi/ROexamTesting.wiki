@@ -28,6 +28,7 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
       ``` 
   Se non li avete, installando `anaconda` o `conda` come spiegato più sotto, cosa che comunque vi consigliamo di fare, verranno installati entrambi in automatico.
 - `git`
+
    Per verificare se `git` è installato sulla tua macchina, esegui:
    ```bash
    git --version
@@ -153,7 +154,7 @@ source ~/.bashrc
    ![image8](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/anaLinux.PNG)
 
    ### Linux
-   - Se tutto è andato bene, nella *home* dovrebbe trovarsi una cartella chiamata *anaconda3*
+   - Se hai installato Anaconda e tutto è andato bene, nella *home* dovrebbe trovarsi una cartella chiamata *anaconda3*
    - Entrare in *anaconda3/bin*
    - Eseguire il seguente comando da terminale:
       ```bash
@@ -166,6 +167,12 @@ source ~/.bashrc
 - Nella tab di Jupyter Notebook cliccare *Launch* per avviarlo
 
 ![image10](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/jupy.png)
+
+  - In alternatica a tutto questo, e non serve avere Anaconda, dal terminale, già dentro nell'environment `ROexam` e meglio se dalla cartella `ROexamTesting`, puoi immettere:
+      ```bash
+      jupyter-notebook
+       ```
+    *Nota:* Quando sei sul terminale l'environment in cui ti trovi resta segnalato tra parentesi all'estrema sinistra della riga di comando, a sinistra del classico prompt.  
 
 ## Cloning del repo e configurazione dell'environment
 - Clonare la seguente repo [link]()
