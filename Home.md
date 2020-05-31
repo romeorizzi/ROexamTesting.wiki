@@ -29,7 +29,7 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
       ```bash
       pip --help
       ``` 
-  Se non li avete, installando `anaconda` o `conda`, cosa che comunque vi consigliamo di fare, verranno installati entrambi in automatico.
+  Se non li avete, installando `anaconda` o `conda` come spiegato più sotto, cosa che comunque vi consigliamo di fare, verranno installati entrambi in automatico.
 - `git`
    Per verificare se `git` è installato sulla tua macchina, esegui:
    ```bash
@@ -54,9 +54,9 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
   Per chi avesse problemi di spazio, consigliamo `conda`, la versione mignon di `anaconda`
   pensata appositamente per chi si trovasse in questa situazione.
   Già con `conda` vi verrà più naturale fare buon uso degli _environments_. Non farlo potrebbe mettervi nei guai.
-  Abbiamo collocato una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego nel ![file](https://github.com/romeorizzi/ROexamTesting/config/how_to_start.md). 
+  Abbiamo collocato una spiegazione efficace di cosa siano gli environments e del perchè tu debba attenerti scrupolosamente al loro impiego [nel file](https://github.com/romeorizzi/ROexamTesting/config/how_to_start.md). 
   In questa pagina preferiamo tenere un profilo più schematico per guidarvi passo passo nelle installazioni.
-  Ma è davvero importante tu raccolga tutta la consapevolezza che ruota attorno al congetto di environment prima di proseguire.
+  Ma è davvero importante tu raccolga tutta la consapevolezza che ruota attorno al concetto di environment prima di proseguire.
   Gli environment possono essere gestiti anche attraverso `virtualenv`, oppure `venv`, oppure `python -m`,
   tuttavia in questa guida opereremo sugli environments utilizzando il comando `conda`.
   Lo avrai a disposizione e potrai crearti i tuoi primi environments non appena ti sarai installato
@@ -64,20 +64,30 @@ Questa pagina Wiki ha lo scopo di illustrare come installare e configurare l'amb
   Con `anaconda` avrai inoltre a disposizione centinaia di pacchetti utili nelle matematiche, nelle science, e nell'ingegneria, ma anche `anaconda-navigator` che ti consentirà una gestione efficace di tutte queste risorse e degli environments attraverso cui gestirle anche senza dover ricorrere al termninale.  
 
     ### Windows
+
     - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda  [link](https://www.anaconda.com/products/individual)
+
     - Per sistemi 64 bit cliccare:
       ![image1](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win64.png)
+
     - Per sistemi 32 bit cliccare:
       ![image2](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win32.PNG)
+
     - Eseguire il file .exe appena scaricato e avviare la fase di installazione.
+
     - Nella finestra in cui si presentano due check box in quella dove c'è scritto "Add Anaconda to my PATH environment variable" **non** spuntarla, invece l'altra va spuntata se non lo è già.
+
     - Procedere premendo il tasto **install**
+
     - Verrà chiesto di installare opzionalemnte PyCharm, cliccare su bottone **next** per non installarlo.
+
     - Finire la procedura di installazione.
 
    ### Mac OS
+
     - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
     ![image5](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/mac.PNG)
+
     - Seguire la procedura di installazione simile a quella per sistemi Windows.
 
     ### Linux
