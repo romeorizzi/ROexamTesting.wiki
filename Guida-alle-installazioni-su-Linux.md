@@ -111,7 +111,7 @@ Se hai installato Anaconda e tutto è andato bene, nella *home* dovrebbe trovars
 
 ![image10](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/jupy.png)
 
-  - In alternatica a tutto questo, e non serve avere Anaconda, dal terminale, già dentro nell'environment `ROexam` e meglio se dalla cartella `ROexamTesting`, puoi immettere:
+  - In alternativa a tutto questo, e non serve avere Anaconda, dal terminale, già dentro nell'environment `ROexam` e meglio se dalla cartella `ROexamTesting`, puoi immettere:
       ```bash
       jupyter-notebook
        ```
