@@ -17,10 +17,10 @@
 
 ## Introduzione
 
-Questa è la pagina principale di un sistema di pagine Wiki pensate per guidarti nel configurare il tuo PC in modo che su di esso siano installati e funzionino senza conflitti e vari software che ti saranno necessari per partecipare all'esame di Ricerca Operativa 2020 e, prima ancora, alla fase di beta-testing dove potrai sperimentare come si affrontano gli esercizi fac-simile di quanto ti troverai davanti all'esame.
+Questa è la pagina principale di un sistema di pagine Wiki pensate per guidarti nel configurare il tuo PC in modo che su di esso siano installati e funzionino senza conflitti i vari software che ti saranno necessari per partecipare all'esame di Ricerca Operativa 2020 e, prima ancora, alla fase di beta-testing dove potrai sperimentare come si affrontano gli esercizi fac-simile di quanto ti troverai davanti all'esame.
 Ti consigliamo vivamente di: 
 
-1. procedere quanto prima a queste installazioni, un processo che a seconda di dove parti potrebbe risultarti anche lungo (ma vorrà dire allora che imparerai cose comunque utili);
+1. procedere quanto prima a queste installazioni, un processo che a seconda di dove parti potrebbe risultarti anche lungo (ma vorrà dire allora che imparerai un sacco di cose comunque utili e verrai a conoscere degli applicativi di primo ordine);
 
 2. verificare il corretto fuzionamento dei nostri `Jupyther Notebooks` dentro l'environment che avrai predisposto per l'esame dentro la tua macchina;
 
@@ -34,11 +34,11 @@ che potremmo fare all'esame e delle competenze che potrebbero trovare valorizzaz
    Tuttavia, in telematico,
    cambiano le modalità di interazione sull'esercizio. 
    Noi speriamo che le commesse possano ora diventare più esplicite,
-   ed è chiaro che questo attiva un processo di evoluzione,
+   ed è chiaro che questo attiva un processo di evoluzione delle stesse anche ove solo nella forma,
    quindi è opportuno tu tenga l'occhio a quanto proponiamo in questi esercizi
    per non trovarti spaesato all'esame.
    Questa repo andrà arricchendosi via via di esercizi fac-simile per quello che sarà il tuo tema d'esame.
-   Cercheremo inoltre di migliorare mano a mano la qualità delle interazioni possibili. Idealmente vorremo giungere a darti a supporto ogni feedback che non risulti spoilerativo del problema e darti contenimento ogni dove possibile su quale sia la forma opportuna per rispondere.
+   Cercheremo inoltre di migliorare mano a mano la qualità delle interazioni possibili. Idealmente, dato che sosterrai l'esame da PC, vorremo giungere a darti a supporto ogni feedback che non risulti spoilerativo del problema, e darti contenimento ogni dove possibile su quale sia la forma opportuna per rispondere alle domande (dai miei maghi Merlino voglio i certificati).
    
    
 4. Verifica che le caratteristiche da noi introdotte, da quelle base a quelle interattive (ove presenti) fonzionino correttamente sulla tua installazione.
@@ -106,22 +106,22 @@ come esame è già passato dall'altra parte del muro
    che evitano possano crearsi conflitti.
    Se non vuoi installarti Anaconda perchè non hai spazio sul disco, considera la possibilità di installarti `conda`, la sua versione mignon pensata proprio per chi avesse questi problemi.
 
-   Un fatto: come prerequisito non è sufficiente avere che i Jupyter Notebook girino correttamente sulla tua macchina, ma è anche utile che tu abbia almeno una vaga idea di cosa puoi farci (utile anche al di là di questo esame) e acquisisca una conoscenza base di come muoversi entro essi.
+4. Un fatto: come prerequisito non è sufficiente avere che i Jupyter Notebook girino correttamente sulla tua macchina, ma è anche utile che tu abbia almeno una vaga idea di cosa puoi farci (utile anche al di là di questo esame) e acquisisca una conoscenza base di come muoversi entro essi.
    Al link [Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/) dato sopra non solo trovi come eseguire l'installazione ma anche dei tutorial da esplorare.
    Non esagerare, limitati alla punta dell'iceberg ed a quel poco che reputi ti possa servire (come con `git` i buoni amici hanno pazienza, li potrai venire a conoscere un pò alla volta e saranno lì nel momento del bisogno). Sfrutta però questi pratici materiali per ottenere in tempi rapidi un primo acclimatamento nell'ambiente e comprenderne da subito le potenzialità (per altro i Jupyther Notebooks potrebbero facilmente farti ottimo servizio anche altrove, prima come studente, e poi nella tua carriera od in altre gestioni tue).
    Se conosci già l'ambiente dei Jupyter Notebook (col quale comunque ti consigliamo di muovere i tuoi primi passi), appena ti senti abbastanza sicuro e spavaldo, forse potrebbe interessarti utilizzare invece
    [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/),
    la loro evoluzione ufficiale che offre in effetti diversi vantaggi (ma ha probabilmente una learning curve un pò più steep, meglio aver visto prima la versione classica per comprendere prima i fondamenti ed il senso delle cose senza troppi fronzoli). Anche `JupyterLab` è incluso nella distribuzione di Anaconda e quindi potrai buttarci l'occhio non appena sarai curioso, e farci sapere se tutto regge anche lì e come (un warning: da Jupyter a JupyterLab cambiano le estensioni).
 
-4. I Jupyter Notebooks non girano da remoto ma in locale. Devi pertanto ricopiarti in locale il contenuto di questo repo, ossia i materiali specifici necessari all'esame (esercizi ed infrastruttura di supporto da noi sviluppata).
+5. I Jupyter Notebooks non girano da remoto ma in locale. Devi pertanto ricopiarti in locale il contenuto di questo repo, ossia i materiali specifici necessari all'esame (esercizi ed infrastruttura di supporto da noi sviluppata).
    Vi sono due principali alternative su come farlo.
    Esse sono spiegate in dettaglio nel file [`README.md di questa repo](https://github.com/romeorizzi/ROexamTesting/#come-ricopiare-questa-repo).
 
-5. Attenzione: non basta scaricarsi in locale i materiali specifici necessari all'esame, devi anche installare delle librerie che la parte infrastrutturale richiama e settare un ambiente dove mandare in esecuzione il tutto.
+6. Attenzione: non basta scaricarsi in locale i materiali specifici necessari all'esame, devi anche installare delle librerie che la parte infrastrutturale richiama e settare un ambiente dove mandare in esecuzione il tutto.
 Una buona notizia: se per testare le cose avrai effettuato l'installazione delle librerie dentro un environment, quando sarà il momento del vero esame non dovrai installare nulla. Dovrai solo scaricarti in locale i materiali specifici per l'esame che ti verranno forniti ad inizio dell'appello,
 attivare l'environment, e laciare `Jupyter`.
 
-   Come procedere in questo passo 5?
+   Come procedere in questo passo 6?
    Come prima cosa ti consigliamo fortemente di
    assicurarti di avere bene soppesato quanto spiegato nella sezione
    [Utilizzare gli environments (concetti e strumenti salvavita)](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments)
@@ -135,13 +135,13 @@ attivare l'environment, e laciare `Jupyter`.
    Resta però importante tu comprenda cosa siano gli _environment_ e te ne crei uno specifico per l'esame di Ricerca Operativa. In realtà ti converrà avvalerti di questo stesso strumento anche in altri contesti per evitare conflitti tra le librerie che installi sulla tua macchina.
    Assimilati questi concetti base, potrai seguire le istruzioni passo passo nella pagina Wiki di questo repo senza correre il rischio di fare le cose alla leggera.
 
-6. Una volta installati i package tramite il requirements.txt, avendo avuto cura di creare un environment apposito (io lo ho chiamato `ROexam`) devi, dopo averlo attivato, abilitare da dentro l'environment le estensioni tramite il comando:
+7. Una volta installati i package tramite il requirements.txt, avendo avuto cura di creare un environment apposito (io lo ho chiamato `ROexam`) devi, dopo averlo attivato, abilitare da dentro l'environment le estensioni tramite il comando:
 ```
 (ROexam) romeo@romeo-HP-ProBook-450-G4:~/corsi/RO/jupyther/ROexamTesting$ conda install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
 ```
    Ho riportato per intero il mio prompt così vedi come, da quanto all'estrema sinistra, tu possa avere conferma di essere effettivamente dentro l'environment.
 
-7. dalla cartella dell'esercizio, ad esempio `ROexamTesting/graph`,
+8. Dalla cartella dell'esercizio, ad esempio `ROexamTesting/graph`,
    e dopo esserti assicurato che l'ambiente creato appositamente (`ROexam`)
    sia quello attivo su quel terminale,
    lancia `jupyter-notebook` ed utilizza Jupyter nel browser
