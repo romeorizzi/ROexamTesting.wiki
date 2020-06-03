@@ -278,10 +278,14 @@ Se resti che non sai come fare, please, chiedici aiuto. Non rimanere bloccato pe
 ## Conclusione
 - Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting/graph* in cui si trova il Notebook .ipybn.
 
-- Alla prima apertura dovrai dire che il notebook è `trust` per consentire che il codice `javascript` che gestisce l'interattività possa girare.
+- Alla prima apertura dovrai dire che il notebook è `trust` per consentire che il codice `javascript` che gestisce l'interattività possa girare. (Si veda ad esempio le due figure sotto che concludono il presente documento).
 
 - Se tutto è andato a buon fine, eseguendolo si dovrebbe aprire una schermata simile a questa:
 
 ![image14](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/exe.PNG)
 
 - Se ti trovi in difficoltà non esitare a chiedere aiuto. Non rimanere bloccato per questo.
+
+![image15](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/trust.jpeg)
+
+![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/trust2.jpeg)
