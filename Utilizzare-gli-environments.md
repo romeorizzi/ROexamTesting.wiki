@@ -154,12 +154,16 @@ pip freeze > requirements.txt
 
 Alcune pagine con spiegazioni correlate:
 
-- [perchè non fare sudo pip install ed ulteriori approfondimenti che però non ti dovrebbero nemmeno servire se hai il terminale](https://jakevdp.github.io/blog/2017/12/05/installing-python-packages-from-jupyter/)
 
-- [Jupyter Notebook for Beginners: A Tutorial (che entra in questioni anche tecniche)](https://www.dataquest.io/blog/jupyter-notebook-tutorial/)
+- [Managing Conda Environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
+
+- [perchè non fare sudo pip install ed ulteriori approfondimenti che però non ti dovrebbero nemmeno servire se hai il terminale](https://jakevdp.github.io/blog/2017/12/05/installing-python-packages-from-jupyter/)
 
 - [Why and How to make a Requirements.txt](https://medium.com/@boscacci/why-and-how-to-make-a-requirements-txt-f329c685181e)
 
 - [To package a conda environment (Requirement.txt and virtual environment)](https://gist.github.com/pratos/e167d4b002f5d888d0726a5b5ddcca57)
 
 - [Installing conda packages](https://docs.anaconda.com/anaconda/user-guide/tasks/install-packages/)
+
+- [Jupyter Notebook for Beginners: A Tutorial (che entra in questioni anche tecniche)](https://www.dataquest.io/blog/jupyter-notebook-tutorial/)
+

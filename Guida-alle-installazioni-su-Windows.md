@@ -13,6 +13,8 @@
 
 [Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#creare-un-environment)
 
+[Rimozione di un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#rimozione-di-un-environment)
+
 [Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#attivare-un-environment)
 
 [Configurazione environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#configurazione-environment)
@@ -167,44 +169,7 @@ proteggendolo e proteggendo la tua macchina da esso.
 
 Ricordati solo di attivarlo sempre ogni volta che ti accingi ad utilizzarlo.
 
-## Attivare un environment
 
-Da terminale l'attivazione si fà semplice e chiara con:
-
-```
-conda activate ROexam
-```
-
-Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
-
-L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyther`, in particolare se utilizzi `JupytherLab` (interfaccia più evoluta per i Jupyther Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyther Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
-Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
-
-## Creare un environment
-
-Apri un terminale e da esso lancia il comando:
-
-```
-conda env list
-```
-
-scopri la lista dei tuoi environment attuali.
-
-Per creare il tuo environment per l'esame di Ricerca Operativa:
-
-```
-conda create --name ROexam
-```
-
-Se vuoi controllare che abbia funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
-
-Se è stato aggiunto al ventaglio dei tuoi environment sei a cavallo:
-ogni tua installazione e configuazione futura non potrà più creare alcun conflitto
-con altre configurazioni od installazioni sulla tua macchina nè essere disturbata da queste.
-L'environment `ROexam` isolerà lo spazio che ti sei predisposto per l'esame dal resto della tua macchina,
-proteggendolo e proteggendo la tua macchina da esso.
-
-Ricordati solo di attivarlo sempre ogni volta che ti accingi ad utilizzarlo.
 
 ## Attivare un environment
 
@@ -217,10 +182,33 @@ conda activate ROexam
 Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
 
 L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyther`, in particolare se utilizzi `JupytherLab` (interfaccia più evoluta per i Jupyther Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyther Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
-Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
+Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`,
+poichè nel gestire gli environment da `Jupyther` le cose non sono sempre quelle che sembrano.
+
+Per conoscere altri comandi relativi alla gestione degli environments:
+
+- [Managing Conda Environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 
 
+## Rimozione di un Environment
 
+Ad esame superato, da terminale, potrai fare:
+
+```
+conda env remove -n ENV_NAME
+```
+
+con `ENV_NAME` pari a `ROexam`.
+
+E tuttavia l'utilità di rimuovere un environment va ben oltre
+quella bella soddisfazione che ti potrai prendere.
+
+Potrà infatti convenirti rimuovere e ricreare questo environment,
+come altri, ogniqualvolta sperimentando troppi pacchetti entro di esso lo avrai messo fuori briscola e, la cosa più semplice da fare,
+vorrai reimpostarlo da capo.
+
+Perchè il comando `conda env remove` vada in porto
+l'environment in questione non deve essere quello attivo in quel momento.
 
 ## Configurazione environment
 
