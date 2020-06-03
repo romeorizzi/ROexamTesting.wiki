@@ -9,13 +9,13 @@
 
 [Come disinstallare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#come-disinstallare-anaconda)
   
-[Clonare la repo](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#clonare)
+[Clonare la repo](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#clonare-la-repo)
 
-[Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#creare)
+[Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#creare-un-environment)
 
-[Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#attivare)
+[Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#attivare-un-environment)
 
-[Configurare l'environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#configurare)
+[Configurazione environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#configurazione-environment)
 
 [Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac/#conclusione)
 
@@ -117,7 +117,7 @@ _Anaconda si disinstalla come una classica applicazione Mac._ Tieni però presen
 
   Più in generale, per clonare una qualsiasi repo come`ROexamTesting`,
   nella [sua pagina su GitHub](https://github.com/romeorizzi/ROexamTesting) 
-  clicca sul bootone verde "Clone or Download" (incorniciato in rosso):
+  clicca sul bottone verde "Clone or Download" (incorniciato in rosso):
 
    ![image11](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/clone.png)
   e copiati (basta pigiare il testo apposito) l'URL che si presenta.
@@ -130,7 +130,7 @@ _Anaconda si disinstalla come una classica applicazione Mac._ Tieni però presen
   ti è bastato usare la combinazione `Ctrl-Shift-V`.
 	   
 	   
-Se non si vuole procedere con git clone, scaricare lo zip della repo e decomprimerla.
+In alternativa, se non si vuole procedere con git clone, scaricare lo zip della repo e decomprimerla.
 Nell'esempio la cartella del repo è stata clonata sul Desktop. (_Nota:_ Quando la repo è ottenuta scaricando lo zip da GitHub e decomprimendolo, ne andrà poi subito cambiato il nome da `ROexamTesting-master` a `ROexamTesting`.)
 
 ## Creare un environment
@@ -173,7 +173,7 @@ L'attivazione e selezione di un particolare environment può anche essere fatta 
 Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
 
 
-## Configurare l'environment
+## Configurazione environment
 
    - Chiudere tutte le finestre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale

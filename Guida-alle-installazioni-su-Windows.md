@@ -9,13 +9,13 @@
 
 [Come disinstallare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#come-disinstallare-anaconda)
   
-[Clonare la repo](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#clonare)
+[Clonare la repo](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#clonare-la-repo)
 
-[Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#creare)
+[Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#creare-un-environment)
 
-[Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#attivare)
+[Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#attivare-un-environment)
 
-[Configurare l'environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#configurare)
+[Configurazione environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#configurazione-environment)
 
 [Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#conclusione)
 
@@ -117,16 +117,27 @@ Trovi a questi link istruzioni più dettagliate e specifiche alla tua versione d
 
 
 ## Clonare la repo
-- Clonare la seguente repo [link]()
-   - Cliccare su:
+   - Apri un terminale e portati nella cartella dove vuoi clonare la repo
+   - Digita:
+      ```bash
+      git clone https://github.com/romeorizzi/ROexamTesting
+       ```
+
+  Più in generale, per clonare una qualsiasi repo come`ROexamTesting`,
+  nella [sua pagina su GitHub](https://github.com/romeorizzi/ROexamTesting) 
+  clicca sul bottone verde "Clone or Download" (incorniciato in rosso):
 
    ![image11](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/clone.png)
-   - Copiare l'url che si presenta.
-   - Nella cartella in cui si vuole clonare la repo cliccare il tasto destro del mouse e aprire Git bash
-   - Digitare:
+  e copiati (basta pigiare il testo apposito) l'URL che si presenta.
+  Aprire poi il terminale e nella cartella in cui vuoi clonare la repo
+  digiti:
       ```bash
       git clone *link che avete appena copiato*
-       ```
+      ```
+  dove per far apparire il *link che avete appena copiato*
+  ti è bastato usare la combinazione `Ctrl-Shift-V`.
+
+	   	   
 In alternativa, se non si vuole procedere con git clone, scaricare lo zip della repo e decomprimerla.
 Nell'esempio, la cartella del repo è stata clonata sul Desktop. (_Nota:_ Quando la repo è ottenuta scaricando lo zip da GitHub e decomprimendolo, ne andrà poi subito cambiato il nome da `ROexamTesting-master` a `ROexamTesting`.)
 
@@ -211,7 +222,7 @@ Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther`
 
 
 
-## Configurare l'environment
+## Configurazione environment
 
    - Chiudere tutte le finestre di Jupyter aperte.
    - Nella schermata principale di Anaconda cliccare su *Launch* della tab *CMD.exe Prompt*
