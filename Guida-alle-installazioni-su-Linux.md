@@ -1,5 +1,5 @@
 # Index
-[Torna alla pagina Wiki principale: Introduzione, Richieste di aiuto, e Segnalazioni](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione)
+[Wiki Home: Indicazioni generali, Richieste di aiuto e segnalazioni, Prime indicazioni per l'installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione)
 
 [Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
 
