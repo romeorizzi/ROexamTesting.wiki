@@ -1,17 +1,23 @@
 # Index
-[Torna alla pagina Wiki principale: Introduzione, Richieste di aiuto, e Segnalazioni](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione)
+[Wiki Home: Indicazioni generali, Richieste di aiuto e segnalazioni, Prime indicazioni per l'installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione)
 
-[Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
+[Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#prerequisiti)
 
-[Installazione di Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione-anaconda)
+[Installare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#installare-anaconda)
 
-[Esecuzione di Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
+[Avviare Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#avviare-jupyter)
 
-[Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
+[Come disinstallare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#come-disinstallare-anaconda)
   
-[Cloning del repo e configurazione dell'environment](https://github.com/romeorizzi/ROexamTesting/wiki/#cloning-e-configurazione)
+[Clonare la repo](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#clonare)
 
-[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#conclusione)
+[Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#creare)
+
+[Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#attivare)
+
+[Configurare l'environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#configurare)
+
+[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#conclusione)
 
 
 ## Prerequisiti
@@ -33,11 +39,11 @@
    ```
    Se il comando non presenta risultati vuol dire che `git` non è installato.
    Per installare `git`
-   devi scaricare l'eseguibile dal [link](http://gitforwindows.org/) ed eseguirlo.
+   scarica l'eseguibile dal [link](http://gitforwindows.org/) ed eseguilo.
    Ricordati di scegliere la versione che ti offre il supporto del terminale perchè
-   questo strumento si potrà rivelare prezioso.
+   questo strumento ti sarà prezioso.
 
-## Installazione di Anaconda
+## Installare Anaconda
 
   Anche se non strettamente necessario vi consigliamo di installare Anaconda e,
   per chi fosse impacciato col terminale, di muovervi da Anaconda Navigator.
@@ -92,13 +98,13 @@ Trovi a questi link istruzioni più dettagliate e specifiche alla tua versione d
 [inglese](https://www.computerhope.com/issues/ch000549.htm), [italiano](http://new345.altervista.org/Dispense/Impostare_PATH_Win10.pdf),
 [italiano altri approcci](https://turbolab.it/windows-10/guida-windows-10-come-modificare-variabile-sistema-path-aggiungere-cartella-percorso-directory-variabile-ambiente-2560).
 
-   ### Disinstallazione di Anaconda
+   ### Come disinstallare Anaconda
 - Anaconda richiede molto spazio ma la sua installazione è in tutto reversibile, con semplicità.
   _Anaconda si disinstalla infatti come un classico programma Windows._ 
  Tieni però presente che quando disinstallerai Anconda andrai automaticamente ad eliminare anche tutti gli environments che hai creato con `conda`. Ad ogni modo, puoi sempre scattarti un'istantanea di questi environments per poterli successivamente ripristinare così come li avevi lasciati. In questo modo, se vuoi recuperare degli spazi ma vuoi continuare a lavorare su alcuni di quei progetti, potrai installarti Conda o Miniconda invece che Anaconda, e successivamente riportarli in vita.
 
 
-## Esecuzione Jupyter
+## Avviare Jupyter
 
    - Nella barra di ricerca di Windows cercare *Anaconda Navigator* ed eseguirlo.
    - Se tutto è andato bene si dovrebbe presentare una pagina simile a questa:
@@ -110,7 +116,7 @@ Trovi a questi link istruzioni più dettagliate e specifiche alla tua versione d
 ![image10](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/jupy.png)
 
 
-## Cloning del repo e configurazione dell'environment
+## Clonare la repo
 - Clonare la seguente repo [link]()
    - Cliccare su:
 
@@ -122,13 +128,97 @@ Trovi a questi link istruzioni più dettagliate e specifiche alla tua versione d
       git clone *link che avete appena copiato*
        ```
 In alternativa, se non si vuole procedere con git clone, scaricare lo zip della repo e decomprimerla.
-Nell'esempio, la cartella del repo è stata clonata sul Desktop.
-   
+Nell'esempio, la cartella del repo è stata clonata sul Desktop. (_Nota:_ Quando la repo è ottenuta scaricando lo zip da GitHub e decomprimendolo, ne andrà poi subito cambiato il nome da `ROexamTesting-master` a `ROexamTesting`.)
+
+## Creare un environment
+
+Lanciando da terminale il comando:
+
+```
+conda env list
+```
+
+scopri la lista dei tuoi environment attuali.
+
+Per creare il tuo environment per l'esame di Ricerca Operativa:
+
+```
+conda create --name ROexam
+```
+
+Se vuoi controllare che abbia funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
+
+Se è stato aggiunto al ventaglio dei tuoi environment sei a cavallo:
+ogni tua installazione e configuazione futura non potrà più creare alcun conflitto
+con altre configurazioni od installazioni sulla tua macchina nè essere disturbata da queste.
+L'environment `ROexam` isolerà lo spazio che ti sei predisposto per l'esame dal resto della tua macchina,
+proteggendolo e proteggendo la tua macchina da esso.
+
+Ricordati solo di attivarlo sempre ogni volta che ti accingi ad utilizzarlo.
+
+## Attivare un environment
+
+Da terminale l'attivazione si fà semplice e chiara con:
+
+```
+conda activate ROexam
+```
+
+Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
+
+L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyther`, in particolare se utilizzi `JupytherLab` (interfaccia più evoluta per i Jupyther Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyther Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
+Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
+
+## Creare un environment
+
+Apri un terminale e da esso lancia il comando:
+
+```
+conda env list
+```
+
+scopri la lista dei tuoi environment attuali.
+
+Per creare il tuo environment per l'esame di Ricerca Operativa:
+
+```
+conda create --name ROexam
+```
+
+Se vuoi controllare che abbia funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
+
+Se è stato aggiunto al ventaglio dei tuoi environment sei a cavallo:
+ogni tua installazione e configuazione futura non potrà più creare alcun conflitto
+con altre configurazioni od installazioni sulla tua macchina nè essere disturbata da queste.
+L'environment `ROexam` isolerà lo spazio che ti sei predisposto per l'esame dal resto della tua macchina,
+proteggendolo e proteggendo la tua macchina da esso.
+
+Ricordati solo di attivarlo sempre ogni volta che ti accingi ad utilizzarlo.
+
+## Attivare un environment
+
+Da terminale l'attivazione si fà semplice e chiara con:
+
+```
+conda activate ROexam
+```
+
+Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
+
+L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyther`, in particolare se utilizzi `JupytherLab` (interfaccia più evoluta per i Jupyther Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyther Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
+Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
+
+
+
+
+## Configurare l'environment
+
    - Chiudere tutte le finestre di Jupyter aperte.
    - Nella schermata principale di Anaconda cliccare su *Launch* della tab *CMD.exe Prompt*
 
    ![image12](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/cmd.png)
-   - Eseguire il seguente comando:
+   - Attiva l'environment che vuoi configurare (`ROexam`).
+   - Esegui il seguente comando:
       ```bash
       pip install -r c:\Users\user_name\Desktop\ROexamTesting-master\config\requirements.txt
        ```

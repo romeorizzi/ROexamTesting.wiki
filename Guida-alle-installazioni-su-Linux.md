@@ -1,17 +1,23 @@
 # Index
 [Wiki Home: Indicazioni generali, Richieste di aiuto e segnalazioni, Prime indicazioni per l'installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione)
 
-[Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/#prerequisiti)
+[Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#prerequisiti)
 
-[Installazione di Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/#installazione-anaconda)
+[Installare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#installare-anaconda)
 
-[Esecuzione di Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/#esecuzione-jupyter)
+[Avviare Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#avviare-jupyter)
 
-[Disinstallazione](https://github.com/romeorizzi/ROexamTesting/wiki/#disinstallazione)
+[Come disinstallare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#come-disinstallare-anaconda)
   
-[Cloning del repo e configurazione dell'environment](https://github.com/romeorizzi/ROexamTesting/wiki/#cloning-e-configurazione)
+[Clonare la repo](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#clonare)
 
-[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/#conclusione)
+[Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#creare)
+
+[Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#attivare)
+
+[Configurare l'environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#configurare)
+
+[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#conclusione)
 
 
 ## Prerequisiti
@@ -37,7 +43,7 @@
    ```bash
    sudo apt install git
    ```
-## Installazione di Anaconda
+## Installare Anaconda
 
   Anche se non strettamente necessario vi consigliamo di installare Anaconda e,
   per chi fosse impacciato col terminale, di muovervi da Anaconda Navigator.
@@ -68,11 +74,11 @@ bash Anaconda3-2020.02-Linux-x86_64.sh
 
 - Avviare la procedura di installazione.
 
-- Quando viene chiesto:
+- Quando viene chiesto (al posto di *user* sarà presente il vostro nome utente):
 
 ![image3](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/linux_path.PNG)
 
-- Premere **Enter** (al posto di *user* sarà presente il vostro nome utente)
+- Premere **Enter**
 
 - Procedere con l'installazione, appena verrà chiesto:
 
@@ -80,11 +86,11 @@ bash Anaconda3-2020.02-Linux-x86_64.sh
 
 - Scrivere **yes** e premere **Enter**
 
-- Aggiornare il bashrc con il comando:
+- Nota: se vuoi avere Anaconda accessibile da subito su questo terminale senza avviarne altri, puoi chiedergli di riallinearsi al nuovo `.bashrc` con il comando:
 ```bash
 source ~/.bashrc
 ```
-   ### Disinstallazione di Anaconda
+   ### Come disinstallare Anaconda
 - Anaconda richiede molto spazio ma la sua installazione è in tutto reversibile, con semplicità. Tieni però presente che quando disinstallerai Anconda andrai automaticamente ad eliminare anche tutti gli environments che hai creato con `conda`. Ad ogni modo, puoi sempre scattarti un'istantanea di questi environments per poterli successivamente ripristinare così come li avevi lasciati. In questo modo, se vuoi recuperare degli spazi ma vuoi continuare a lavorare su alcuni di quei progetti, potrai installarti Conda o Miniconda invece che Anaconda, e successivamente riportarli in vita.
 
 Per disinstallare Anaconda esegui i seguenti comandi dalla cartella dove si trova la directory *anaconda3*:
@@ -117,28 +123,85 @@ Se hai installato Anaconda e tutto è andato bene, nella *home* dovrebbe trovars
        ```
     *Nota:* Quando sei sul terminale l'environment in cui ti trovi resta segnalato tra parentesi all'estrema sinistra della riga di comando, a sinistra del classico prompt.  
 
-## Cloning del repo e configurazione dell'environment
-- Clonare la seguente repo [link]()
-  - Cliccare su:
+
+## Clonare la repo
+   - Apri un terminale e portati nella cartella dove vuoi clonare la repo
+   - Digita:
+      ```bash
+      git clone https://github.com/romeorizzi/ROexamTesting
+       ```
+
+  Più in generale, per clonare una qualsiasi repo come`ROexamTesting`,
+  nella [sua pagina su GitHub](https://github.com/romeorizzi/ROexamTesting) 
+  clicca sul bootone verde "Clone or Download" (incorniciato in rosso):
 
    ![image11](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/clone.png)
-   - Copiare l'url che si presenta.
-   - Aprire il terminale e andare nella cartella in cui si vuole clonare la repo
-  - Digitare:
+  e copiati (basta pigiare il testo apposito) l'URL che si presenta.
+  Aprire poi il terminale e nella cartella in cui vuoi clonare la repo
+  digiti:
       ```bash
       git clone *link che avete appena copiato*
-       ```
-- Se non si vuole procedere con git clone, scaricare lo zip della repo e decomprimerla.
-- Nell'esempio la repo è stata clonata nella Scrivania.
+      ```
+  dove per far apparire il *link che avete appena copiato*
+  ti è bastato usare la combinazione `Ctrl-Shift-V`.
+
+
+Se non si vuole procedere con git clone, scaricare lo zip della repo e decomprimerla.
+Nell'esempio la repo è stata clonata nella Scrivania. (_Nota:_ Quando la repo è ottenuta scaricando lo zip da GitHub e decomprimendolo, ne andrà poi subito cambiato il nome da `ROexamTesting-master` a `ROexamTesting`.)
+
+## Creare un environment
+
+Apri un terminale e da esso lancia il comando:
+
+```
+conda env list
+```
+
+scopri la lista dei tuoi environment attuali.
+
+Per creare il tuo environment per l'esame di Ricerca Operativa:
+
+```
+conda create --name ROexam
+```
+
+Se vuoi controllare che abbia funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
+
+Se è stato aggiunto al ventaglio dei tuoi environment sei a cavallo:
+ogni tua installazione e configuazione futura non potrà più creare alcun conflitto
+con altre configurazioni od installazioni sulla tua macchina nè essere disturbata da queste.
+L'environment `ROexam` isolerà lo spazio che ti sei predisposto per l'esame dal resto della tua macchina,
+proteggendolo e proteggendo la tua macchina da esso.
+
+Ricordati solo di attivarlo sempre ogni volta che ti accingi ad utilizzarlo.
+
+## Attivare un environment
+
+Da terminale l'attivazione si fà semplice e chiara con:
+
+```
+conda activate ROexam
+```
+
+Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
+
+L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyther`, in particolare se utilizzi `JupytherLab` (interfaccia più evoluta per i Jupyther Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyther Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
+Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
+
+
+## Configurare l'environment
    
    - Chiudere tutte le finestre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale
-   - Eseguire i seguenti comandi per installare i package (comando eseguito dalla *home*):
+   - Attiva l'environment che vuoi configurare (`ROexam`).
+   - Portati nella cartella `.../ROexamTesting-master/config/`,
+     dove si assume che `.../ROexamTesting-master` sia la cartella dove hai scaricato la repo.
+   - Eseguire i seguenti comandi per installare i package:
       ```bash
-      pip install -r Scrivania/ROexamTesting-master/config/requirements.txt
+      pip install -r requirements.txt
        ```
 
-- Una volta installati i package tramite il requirements.txt, è necessario abilitare le estensioni tramite il comando:
+- Una volta installati i package tramite il `requirements.txt`, è necessario abilitare le estensioni tramite il comando:
    ```bash
    pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
    ```
