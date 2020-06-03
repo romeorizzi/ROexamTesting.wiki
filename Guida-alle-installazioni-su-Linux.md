@@ -164,7 +164,7 @@ scopri la lista dei tuoi environment attuali.
 Per creare il tuo environment per l'esame di Ricerca Operativa:
 
 ```
-conda create --name ROexam python=3.8
+conda create --name ROexam python=3.7
 ```
 
 Se vuoi controllare che abbia funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
