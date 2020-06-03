@@ -219,7 +219,7 @@ l'environment in questione non deve essere quello attivo in quel momento.
    - Attiva l'environment che vuoi configurare (`ROexam`).
    - Esegui il seguente comando:
       ```bash
-      pip install -r c:\Users\user_name\Desktop\ROexamTesting-master\config\requirements.txt
+      pip install -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
        ```
       Dove *user_name* è da sostituire con il vostro nome utente che trovate a sinistra del cursore del terminale:
 
@@ -242,9 +242,46 @@ l'environment in questione non deve essere quello attivo in quel momento.
   
 ![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/extension.PNG)
 
+Se nel tuo caso nessuna delle estensioni in questa tabella risulta ceccata,
+la causa più ovvia è che dovresti dececcare la box
+"disable configuration for nbextensions without explicit compatibility (they may break your notebook environment, but can be useful to show for nbextension development)"
+collocata subito sopra la tabella.
+Non preoccuparti del fatto che quando cliccherai su tale box vi avviserà che delle estensioni potrebbero dare problemi,
+non sarà il nostro caso con queste estensioni.
+
+Quando invece tale Box è vuota, ossia le estensioni non sono disabilitate,
+ma nella tua tabella dovessero mancare alcune delle estensioni tra quelle che vedete quì ceccate nella nostra,
+la causa potrebbe essere che, al momento dell'installazione di alcuni dei pacchetti richiesti,
+si è verificata mancanza di connettività nella rete da chi doveva fornirli (tali provider che forniscono pacchetti vengono, in gergo,
+chiamati canali) fino a tè, oppure che i canali che rendono disponibili quei pachetti non sono presenti nella tua lista di canali tra cui conda o pip devono/possono cercare.
+Una tale situazione è descritta nella [sezione "Utilizzare gli environments"](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments) di questo Wiki.
+Nel primo caso ti basterà riprovare più tardi, rieseguendo, sempre con l'environment attivo, il comando
+
+      ```bash
+      pip install -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
+       ```
+Cosa che per altro potrà aiutarti a realizzare che non tutto è stato installato dato che ora molto meno verrà scritto a monitor.
+Se così potresti individuare subito il pacchetto che ti manca, senza bisogno di fare ricerche in internet
+come esemplificato nella [sezione "Utilizzare gli environments"](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments). 
+
+Individuato infine il pacchetto mancante, ed aggiunto il canale,
+potrai procedere ad installarti direttamente il pacchetto mancante utilizzando `pip`
+ad esempio come segue:
+
+```
+pip install jupyter-require
+```
+
+Se resti che non sai come fare, please, chiedici aiuto. Non rimanere bloccato per questo.
+
+
 ## Conclusione
-- Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting-master/graph* in cui si trova il Notebook .ipybn.
+- Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting/graph* in cui si trova il Notebook .ipybn.
+
+- Alla prima apertura dovrai dire che il notebook è `trust` per consentire che il codice `javascript` che gestisce l'interattività possa girare.
 
 - Se tutto è andato a buon fine, eseguendolo si dovrebbe aprire una schermata simile a questa:
 
 ![image14](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/exe.PNG)
+
+- Se ti trovi in difficoltà non esitare a chiedere aiuto. Non rimanere bloccato per questo.

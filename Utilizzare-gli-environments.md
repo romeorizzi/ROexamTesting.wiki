@@ -131,12 +131,12 @@ Eccoci cioè di nuovo alla cassa col nostro bel carrellino della spesa (nel file
 Proceed ([y]/n)?
 ```
 
-gli dico di sì felice come una pasqua, sicuro che tanto tutta questa roba finirà dentro un environment separato di nome `esameRO` e che sarà contenuta lì dentro come dentro in una bolla, non potrà mettere fuori fase altre bolle (sorry, environments; scusate, carrelli della spesa) e che potrò sempre chiedere la cancellazione di questa bolla (con disinstallazione automatica di tutto quanto contiene, dato che è contenuto entro essa) e con la possibilità di rifarla da zero se per caso l'avevo sporcata con qualche installazione sbagliata (perchè magari mi ero dimenticato di attivare e portarmi nel giusto environment prima di aggiungere packages, oppure semplicemente perchè avevo voluto sperimentare l'aggiunta di un nuovo componente per rendere più intriganti i temi di Ricerca Operativa e contribuire in qualche modo al progetto (brake on through, brake on through, yeah)).
+gli dico di sì felice come una pasqua, sicuro che tanto tutta questa roba finirà dentro un environment separato di nome `ROexam` e che sarà contenuta lì dentro come dentro in una bolla, non potrà mettere fuori fase altre bolle (sorry, environments; scusate, carrelli della spesa) e che potrò sempre chiedere la cancellazione di questa bolla (con disinstallazione automatica di tutto quanto contiene, dato che è contenuto entro essa) e con la possibilità di rifarla da zero se per caso l'avevo sporcata con qualche installazione sbagliata (perchè magari mi ero dimenticato di attivare e portarmi nel giusto environment prima di aggiungere packages, oppure semplicemente perchè avevo voluto sperimentare l'aggiunta di un nuovo componente per rendere più intriganti i temi di Ricerca Operativa e contribuire in qualche modo al progetto (brake on through, brake on through, yeah)).
 
 Ed ecco come attivare l'environment per poterlo usare od anche ampliare ulteriormente (installarci ulteriori pacchetti per sperimentare):
 
 ```
-conda activate env_2
+conda activate ROexam
 ```
 Hai capito giusto: possiamo anche aggiungere altri pacchetti dentro questo environment, ossia espandere questa bolla.
 Se la nuova bolla ci piace possiamo anche decidere di trasformarla nella lista della spesa di cosa serva per costruirne una uguale per poterla riprisitinare rapidamente in futuro o condividerla con altri o magari anche suggerire di renderla parte del progetto con una pull request al repo git.
