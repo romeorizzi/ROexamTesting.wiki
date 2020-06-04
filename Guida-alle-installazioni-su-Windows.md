@@ -130,6 +130,7 @@ Trovi a questi link istruzioni più dettagliate e specifiche alla tua versione d
   clicca sul bottone verde "Clone or Download" (incorniciato in rosso):
 
    ![image11](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/clone.png)
+
   e copiati (basta pigiare il testo apposito) l'URL che si presenta.
   Aprire poi il terminale e nella cartella in cui vuoi clonare la repo
   digiti:
@@ -257,9 +258,9 @@ chiamati canali) fino a tè, oppure che i canali che rendono disponibili quei pa
 Una tale situazione è descritta nella [sezione "Utilizzare gli environments"](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments) di questo Wiki.
 Nel primo caso ti basterà riprovare più tardi, rieseguendo, sempre con l'environment attivo, il comando
 
-      ```bash
-      pip install --ignore-installed -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
-       ```
+```bash
+pip install --ignore-installed -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
+```
 Cosa che per altro potrà aiutarti a realizzare che non tutto è stato installato dato che ora molto meno verrà scritto a monitor.
 Se così potresti individuare subito il pacchetto che ti manca, senza bisogno di fare ricerche in internet
 come esemplificato nella [sezione "Utilizzare gli environments"](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments). 

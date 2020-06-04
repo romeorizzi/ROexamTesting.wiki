@@ -22,7 +22,7 @@ Ti consigliamo vivamente di:
 
 1. procedere quanto prima a queste installazioni, un processo che a seconda di dove parti potrebbe risultarti anche lungo (ma vorrà dire allora che imparerai un sacco di cose comunque utili e verrai a conoscere degli applicativi di primo ordine);
 
-2. verificare il corretto fuzionamento dei nostri `Jupyther Notebooks` dentro l'environment che avrai predisposto per l'esame dentro la tua macchina;
+2. verificare il corretto fuzionamento dei nostri `Jupyter Notebooks` dentro l'environment che avrai predisposto per l'esame dentro la tua macchina;
 
 3. confrontarti da subito con gli esercizi fac-simile messi a disposizione
    da questa repo.
@@ -108,7 +108,7 @@ come esame è già passato dall'altra parte del muro
 
 4. Un fatto: come prerequisito non è sufficiente avere che i Jupyter Notebook girino correttamente sulla tua macchina, ma è anche utile che tu abbia almeno una vaga idea di cosa puoi farci (utile anche al di là di questo esame) e acquisisca una conoscenza base di come muoversi entro essi.
    Al link [Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/) dato sopra non solo trovi come eseguire l'installazione ma anche dei tutorial da esplorare.
-   Non esagerare, limitati alla punta dell'iceberg ed a quel poco che reputi ti possa servire (come con `git` i buoni amici hanno pazienza, li potrai venire a conoscere un pò alla volta e saranno lì nel momento del bisogno). Sfrutta però questi pratici materiali per ottenere in tempi rapidi un primo acclimatamento nell'ambiente e comprenderne da subito le potenzialità (per altro i Jupyther Notebooks potrebbero facilmente farti ottimo servizio anche altrove, prima come studente, e poi nella tua carriera od in altre gestioni tue).
+   Non esagerare, limitati alla punta dell'iceberg ed a quel poco che reputi ti possa servire (come con `git` i buoni amici hanno pazienza, li potrai venire a conoscere un pò alla volta e saranno lì nel momento del bisogno). Sfrutta però questi pratici materiali per ottenere in tempi rapidi un primo acclimatamento nell'ambiente e comprenderne da subito le potenzialità (per altro i Jupyter Notebooks potrebbero facilmente farti ottimo servizio anche altrove, prima come studente, e poi nella tua carriera od in altre gestioni tue).
    Se conosci già l'ambiente dei Jupyter Notebook (col quale comunque ti consigliamo di muovere i tuoi primi passi), appena ti senti abbastanza sicuro e spavaldo, forse potrebbe interessarti utilizzare invece
    [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/),
    la loro evoluzione ufficiale che offre in effetti diversi vantaggi (ma ha probabilmente una learning curve un pò più steep, meglio aver visto prima la versione classica per comprendere prima i fondamenti ed il senso delle cose senza troppi fronzoli). Anche `JupyterLab` è incluso nella distribuzione di Anaconda e quindi potrai buttarci l'occhio non appena sarai curioso, e farci sapere se tutto regge anche lì e come (un warning: da Jupyter a JupyterLab cambiano le estensioni).
@@ -149,7 +149,7 @@ attivare l'environment, e laciare `Jupyter`.
    Prima di poter lavorare sull'esercizio, qualora presente,
    devi allora togliere il check alla voce "disable configuration for nbextensions without explicit compatibility (they may break your notebook environment, but can be useful to show for nbextension development)"
    che trovi nella scheda Nbextensions (si veda la pagina Wiki).
-   Nota che Jupyther (come anche JupytherLab) è un' applicazione che gira nel tuo browser.
+   Nota che Jupyter (come anche JupyterLab) è un' applicazione che gira nel tuo browser.
    Nonostante questo, stai operando sui file degli esercizi che ti sei scaricato in locale.
    *Attenzione:* All'esame dovrai ricordarti di cansegnare questi file col tuo elaborato
    al fine di completare la tua sottomissione.
