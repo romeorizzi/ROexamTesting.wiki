@@ -219,7 +219,7 @@ l'environment in questione non deve essere quello attivo in quel momento.
    - Attiva l'environment che vuoi configurare (`ROexam`).
    - Esegui il seguente comando:
       ```bash
-      pip install -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
+      pip install --ignore-installed -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
        ```
       Dove *user_name* è da sostituire con il vostro nome utente che trovate a sinistra del cursore del terminale:
 
@@ -258,7 +258,7 @@ Una tale situazione è descritta nella [sezione "Utilizzare gli environments"](h
 Nel primo caso ti basterà riprovare più tardi, rieseguendo, sempre con l'environment attivo, il comando
 
       ```bash
-      pip install -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
+      pip install --ignore-installed -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
        ```
 Cosa che per altro potrà aiutarti a realizzare che non tutto è stato installato dato che ora molto meno verrà scritto a monitor.
 Se così potresti individuare subito il pacchetto che ti manca, senza bisogno di fare ricerche in internet
@@ -269,7 +269,7 @@ potrai procedere ad installarti direttamente il pacchetto mancante utilizzando `
 ad esempio come segue:
 
 ```
-pip install jupyter-require
+pip install --ignore-installed jupyter-require
 ```
 
 Se resti che non sai come fare, please, chiedici aiuto. Non rimanere bloccato per questo.
