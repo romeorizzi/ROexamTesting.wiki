@@ -201,12 +201,22 @@ l'environment in questione non deve essere quello attivo in quel momento.
 
    - Chiudere tutte le finestre di Jupyter aperte e chiudere Anaconda Navigator.
    - Aprire il terminale
-   - Eseguire i seguenti comandi per installare i package (comando eseguito dalla *home*):
+      - Portati nella sottocartella `config` della cartella `ROexamTesting` che hai clonato in locale.
+     Per spostarti da una cartella all'altra il comando è `cd` il cui uso per altro immediato lo puoi trovare illustrato un pò ovunque in internet,
+	 ed [in particolare quì](https://www.macworld.com/article/2042378/master-the-command-line-navigating-files-and-folders.html).
+     Se invece non hai idea di dove possa essere finita la cartella `ROexamTesting`, per ritrovarla puoi utilizzare [`Spotlight di MacOSFinder`](https://www.macitynet.it/spotlight-scorciatoie-tastiera-per-trovare-file-cartelle-mac/#:~:text=Spotlight%3A%20due%20scorciatoie%20per%20trovare%20file%20e,su%20Mac%20in%20tempo%20zero&text=Spotlight%20%C3%A8%20una%20benedizione%20di,cartella%20conservata%20sul%20disco%20fisso.), dove puoi impostare la ricerca della cartella o del file `requirements.txt` disposto dentro la sua sottocartella `config`.
+	 E' comunque probabile che il percorso della cartella sia `Desktop/ROexamTesting/config`.
+	 
+   - Da dentro la cartella `\ROexamTesting\config\`, esegui il seguente comando:
+      ```bash
+      pip install --ignore-installed -r requirements.txt
+       ```
+     Se preferisci, puoi lanciare il comando semplicemente dalla tua *home* specificando però il percorso relativo a dove sei (la *home*) come segue:
       ```bash
       pip install --ignore-installed -r Desktop/ROexamTesting/config/requirements.txt
-      ```
+       ```
       Il percorso considera la directory clonata sul Desktop. 
-      Nel caso fosse stata clonata in un'altra cartella adattare il percorso di conseguenza.	  
+      Nel caso fosse stata clonata in un'altra cartella adattare il percorso di conseguenza.
 
 - Una volta installati i package tramite il requirements.txt, è necessario abilitare le estensioni tramite il comando:
    ```bash

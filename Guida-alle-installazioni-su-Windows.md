@@ -218,18 +218,24 @@ l'environment in questione non deve essere quello attivo in quel momento.
 
    ![image12](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/cmd.png)
    - Attiva l'environment che vuoi configurare (`ROexam`).
-   - Esegui il seguente comando:
+   - Portati nella sottocartella `config` della cartella `ROexamTesting` che hai clonato in locale.
+     Per spostarti da una cartella all'altra il comando è `cd` il cui uso per altro immediato lo puoi trovare illustrato un pò ovunque in internet,
+	 ed [in particolare quì](https://www.digitalcitizen.life/command-prompt-how-use-basic-commands).
+     Se invece non hai idea di dove possa essere finita la cartella `ROexamTesting`, per ritrovarla puoi utilizzare `Esplora Risorse` di `Windows`, dove puoi impostare la ricerca della cartella o del file `requirements.txt` disposto dentro la sua sottocartella `config`.
+	 E' comunque probabile che il percorso della cartella sia `c:\Users\user_name\Desktop\ROexamTesting\config`, dove *user_name* è da sostituire con il vostro nome utente che trovate a sinistra del cursore del terminale:
+
+      ![image13](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/user.png)
+
+   - Da dentro la cartella `\ROexamTesting\config\`, esegui il seguente comando:
+      ```bash
+      pip install --ignore-installed -r requirements.txt
+       ```
+     Se preferisci, puoi lanciare il comando da qualsiasi luogo specificando però il percorso completo come segue:
       ```bash
       pip install --ignore-installed -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
        ```
-      Dove *user_name* è da sostituire con il vostro nome utente che trovate a sinistra del cursore del terminale:
-
-      ![image13](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/user.png)
-      
-      Il percorso considera la directory clonata sul Desktop. 
-      Nel caso fosse stata clonata in un'altra cartella adattare il percorso di conseguenza.
-
-
+	  Di nuovo abbiamo quì assunto che la cartella `ROexamTesting` sia stata clonata sul Desktop (nel mondo Windows è probabile finisca lì) e devi adattare dove abbiamo scritto *user_name* come da caso tuo.
+	  
 - Una volta installati i package tramite il requirements.txt, è necessario abilitare le estensioni tramite il comando:
    ```bash
    pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
