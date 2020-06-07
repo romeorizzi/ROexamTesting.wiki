@@ -55,16 +55,27 @@ conda env list
 
 scopri la lista dei tuoi environment attuali. Se sei utente a rischio probabilmente ne trovi uno solo. Allora questa guida fà proprio per tè, è stata scritta per la tua salvezza.
 
-Per creare il tuo environment per l'esame di Ricerca Operativa:
+Per creare il tuo environment per l'esame di Ricerca Operativa ti consigliamo di lanciare semplicemente:
 
 ```
-conda create --name ROexam --file requirements.txt
+conda create --name ROexam
 ```
 
-Se vuoi controllare che abbia funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
+Per controllare se ha funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
+Se è stato aggiunto puoi rimuoverlo, e sarà come se non fosse mai stato creato:
 
-Se è stato aggiunto sei a cavallo, ricordati solo di attivarlo prima di utilizzarlo.
-Ah, da terminale l'attivazione si fà con:
+```
+conda env remove -n ROexam
+```
+
+Tipicamente ricorrerai a questo comando quando l'environment sarà
+corrotto e vorrai ripristinarlo.
+Dopo averlo distrutto potrai infatti ricrearlo come sopra ed averlo come nuovo.
+
+Una volta che hai l'environment a disposizione devi solo installarci quei pacchetti che ti servono ed utilizzarlo.
+Ricordati però di attivarlo ogni volta che vuoi operare con esso,
+altrimenti installerai pacchetti al di fuori di esso (perdi il vantaggio di proteggere quanto al suo esterno) o i comandi che lancerai per gli utilizzi che ti prefiggi non potranno essere portati a segno. 
+Da terminale l'attivazione si fà con:
 
 ```
 conda activate ROexam
@@ -75,12 +86,24 @@ Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che enviro
 L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyther`, in particolare se utilizzi `JupytherLab` (interfaccia più evoluta per i Jupyther Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyther Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
 Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
 
-E se invece nel crare l'environment hai ottenuto dei problemi?
+Anche l'installazione di pacchetti può essere fatta sia da ambienti grafici come Anaconda che da riga di comando.
+Se utilizzi Windows, è importante [aprire il CMD come Administrator](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/) altrimenti non avrai i permessi per agire sugli environment.
+Consigliamo di utilizzare `pip` per k'installazione dei pacchetti.
+Puoi sicuramente installare i pacchetti uno per uno ma risulta più veloce e pratico avvalersi della lista della spesa:
+nel caso del nostro sistema per l'esame, portati nella cartella `ROexam/config/` dove avrai clonato il file `requirenments.txt` e lancia il comando:
 
+```bash
+pip install --ignore-installed -r requirements.txt
+```
+
+E' possibile che nell'installazione di questi pacchetti si presentino dei problemi.
+Poichè i pacchetti prescritti in `requirements.txt` potrebbero essere diversi, un possibile trucco per realizzare che alcuni hanno trovato difficoltà ad essere installati consiste nel rilanciare il comando una seconda volta, ed ora osservare più attentamente cosa si cerchi di installare ora che verranno scritte molte meno cose in quanto listato sullo schermo.
+
+Quali installazioni possono fallire e come porci rimedio?
 Proviamo a listare quì i problemi plausibili, più tutti quelli ad oggi segnalatici da tuoi compagni (__se hai problemi ulteriori contattaci presentandoci in chiarezza gli estremi del nuovo problema in cui ti sei imbattuto__, dopo averti prestato soccorso lo aggiungeremo a questa lista quì sotto insieme alle istruzioni su come affrontarlo):
 
 1. alcuni dei componenti richiesti, come specificati nel file `requiremnts.txt` da noi fornito, non sono reperibili sui canali attualmente previsti nella tua installazione locale.
-Questo problema si manifesta con qualcosa del tipo:
+Questo problema si manifesta con listing a schermo del tipo:
 ```
 (base) romeo@romeo-HP-ProBook-450-G4:~/corsi/RO/jupyther/ROexamTesting/config$ conda create --name ROexam --file requirements.txt
 Collecting package metadata (current_repodata.json): done
@@ -131,9 +154,12 @@ Eccoci cioè di nuovo alla cassa col nostro bel carrellino della spesa (nel file
 Proceed ([y]/n)?
 ```
 
-gli dico di sì felice come una pasqua, sicuro che tanto tutta questa roba finirà dentro un environment separato di nome `ROexam` e che sarà contenuta lì dentro come dentro in una bolla, non potrà mettere fuori fase altre bolle (sorry, environments; scusate, carrelli della spesa) e che potrò sempre chiedere la cancellazione di questa bolla (con disinstallazione automatica di tutto quanto contiene, dato che è contenuto entro essa) e con la possibilità di rifarla da zero se per caso l'avevo sporcata con qualche installazione sbagliata (perchè magari mi ero dimenticato di attivare e portarmi nel giusto environment prima di aggiungere packages, oppure semplicemente perchè avevo voluto sperimentare l'aggiunta di un nuovo componente per rendere più intriganti i temi di Ricerca Operativa e contribuire in qualche modo al progetto (brake on through, brake on through, yeah)).
+gli dico di sì felice come una pasqua, sicuro che tanto tutta questa roba finirà dentro un environment ben isolato, di nome `ROexam`, e che sarà contenuta lì dentro come dentro in una bolla, non potrà mettere fuori fase altre bolle (sorry, environments; scusate, carrelli della spesa) e che potrò sempre chiedere la cancellazione di questa bolla (con disinstallazione automatica di tutto quanto contiene, dato che, anche a livello di file system, è di fatto contenuto entro essa) e con la possibilità di rifarla da zero se per caso l'avevo sporcata con qualche installazione sbagliata (perchè magari mi ero dimenticato di attivare e portarmi nel giusto environment prima di aggiungere packages, oppure semplicemente perchè avevo voluto sperimentare l'aggiunta di un nuovo componente per rendere più intriganti i temi di Ricerca Operativa e/o contribuire in qualche modo al progetto (brake on through, brake on through, yeah)).
 
-Ed ecco come attivare l'environment per poterlo usare od anche ampliare ulteriormente (installarci ulteriori pacchetti per sperimentare):
+Vogliamo pertanto approfondire su questa possiiltà di ampliare ulteriormente (installarci ulteriori pacchetti per sperimentare) l'environment.
+Cosa devi fare per prima cosa?
+Devi prima assicurarti che sia attivo da dove stai lavorando,
+in caso contrario devi innanzittutto attivarlo con:
 
 ```
 conda activate ROexam

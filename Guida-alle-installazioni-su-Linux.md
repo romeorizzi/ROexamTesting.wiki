@@ -225,14 +225,14 @@ l'environment in questione non deve essere quello attivo in quel momento.
    - Portati nella cartella `.../ROexamTesting/config/`,
      dove si assume che `.../ROexamTesting` sia la cartella dove hai scaricato la repo.
    - Eseguire i seguenti comandi per installare i package:
-      ```bash
-      pip install --ignore-installed -r requirements.txt
-       ```
+     ```bash
+     pip install --ignore-installed -r requirements.txt
+     ```
 
 - Una volta installati i package tramite il `requirements.txt`, è necessario abilitare le estensioni tramite il comando:
-   ```bash
-   pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
-   ```
+  ```bash
+  pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
+  ```
 - Una volta termita l'installazione aprire Jupyter.
 - Cliccare sulla tab:
 
