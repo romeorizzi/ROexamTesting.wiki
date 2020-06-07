@@ -15,6 +15,8 @@
 
 - [Guida alle installazioni su Windows](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows)
 
+- [Guida alle installazioni su Windows evitando il terminale (tienila come seconda scelta)](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows-evitando-il-terminale)
+
 ## Introduzione
 
 Questa è la pagina principale di un sistema di pagine Wiki pensate per guidarti nel configurare il tuo PC in modo che su di esso siano installati e funzionino senza conflitti i vari software che ti saranno necessari per partecipare all'esame di Ricerca Operativa 2020 e, prima ancora, alla fase di beta-testing dove potrai sperimentare come si affrontano gli esercizi fac-simile di quanto ti troverai davanti all'esame.

@@ -214,7 +214,9 @@ l'environment in questione non deve essere quello attivo in quel momento.
 ## Configurazione environment
 
    - Chiudere tutte le finestre di Jupyter aperte.
-   - Nella schermata principale di Anaconda cliccare su *Launch* della tab *CMD.exe Prompt*
+   - [Avvia il CMD come Administrator](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)
+     (Attenzione: anche se puoi avviare un terminale dalla schermata principale di Anaconda cliccando su *Launch* della tab *CMD.exe Prompt*, questo terminale non avrà però i privilegi necessari per poter condurre
+	 correttamente le seguenti operazioni).
 
    ![image12](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/cmd.png)
    - Attiva l'environment che vuoi configurare (`ROexam`).
@@ -226,7 +228,9 @@ l'environment in questione non deve essere quello attivo in quel momento.
 
       ![image13](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/user.png)
 
-   - Da dentro la cartella `\ROexamTesting\config\`, esegui il seguente comando:
+   - Da dentro la cartella `\ROexamTesting\config\`,
+     dopo aver controllato che l'environment `ROexam`
+	 sia attivo, esegui il seguente comando:
       ```bash
       pip install --ignore-installed -r requirements.txt
        ```
