@@ -196,7 +196,7 @@ proteggendolo e proteggendo la tua macchina da esso.
    ```
 - Una volta termita l'installazione chiudere il termiale.
 - Andare nella tab *Home* ed installare ed avviare Jupyter.
-- Se tutto è andato correttamente dovresti trovare questa tab, quindi clicchiamoci per abilitare le estensioni:
+- Se tutto è andato correttamente dovresti trovare questa tab, quindi cliccandoci si possono abilitare le estensioni:
 
 ![image15](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/nbext.png)
 
