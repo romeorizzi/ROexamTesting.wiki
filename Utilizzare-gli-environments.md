@@ -138,7 +138,8 @@ and use the search bar at the top of the page.
 
 ```
 Mh..., come fare?
-Io ho googlato "PackagesNotFoundError: ipysheet==0.4.3"
+Premesso che in seguito abbia rimosso la nostra dipendenza da questo pacchetto che dava problemi,
+quando io mi sono ritrovato col problema quì sopra, ho googlato "PackagesNotFoundError: ipysheet==0.4.3"
 ed ho optato per il secondo hit (dal primo hit "Spreadsheet widget for the Jupyter Notebook — ipysheet 0.4" da ipysheet.readthedocs.io capisco a cosa serve quel componente, ma probabilmente non trovo il channel dove reperirlo, non sembra specifico a quello, semmai lo guardo dopo).
 Al secondo hit ("PackagesNotFoundError: The following packages are not ...") da stackoverflow.com mi attendo di ricevere aiuto al mio stesso problema.
 

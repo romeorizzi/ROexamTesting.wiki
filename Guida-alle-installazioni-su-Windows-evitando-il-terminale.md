@@ -165,6 +165,8 @@ proteggendolo e proteggendo la tua macchina da esso.
 
 > :warning: **Se operi su Windows**: Purtroppo il comando `conda env remove` non è implementato correttamente su Windows e nel momento della rimozione dell'ambiente non viene cancellata la cartella legata all'env. Successivamente, ricreando l'ambiente con lo stesso nome, si andrà incontro ad antipatici malfunzionamenti. Per rimediare a questo pasticcio, se operi su Windows, ricordati di rimuovere tu a mano la cartella `C:\Users\nome_utente\anaconda3\envs\nome_environment_rimosso`. Solo dopo aver fatto questo si può ricreare l'ambiente e l'installazione procederà pulita.
 
+> :tip: **Creazione e Distruzione (la Danza Cosmica di Shiva)**: Rimuovere un environment fa parte di un normale flusso creativo e non significa necessariamente che quell'environment non ci interessi più ma indicarne piuttosto la vitalità. Potrà infatti convenirti rimuovere e ricreare un environment
+ogniqualvolta vorrai reimpostarlo da capo. E' questa la cosa più semplice da fare dopo averlo messo fuori briscola sperimentando od installando nuovi pacchetti.
 
 
 ## Configurazione environment
@@ -194,7 +196,7 @@ proteggendolo e proteggendo la tua macchina da esso.
        ```
 	  Di nuovo abbiamo quì assunto che la cartella `ROexamTesting` sia stata clonata sul Desktop (nel mondo Windows è probabile finisca lì) e devi adattare dove abbiamo scritto *user_name* come da caso tuo.
 	  
-- Una volta installati i package tramite il requirements.txt, è necessario abilitare le estensioni tramite il comando:
+- Una volta installati i package elencati in `requirements.txt` è necessario abilitare le estensioni tramite il comando:
    ```bash
    pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
    ```
@@ -231,14 +233,16 @@ Se così potresti individuare subito il pacchetto che ti manca, senza bisogno di
 come esemplificato nella [sezione "Utilizzare gli environments"](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments). 
 
 Individuato infine il pacchetto mancante, ed aggiunto il canale,
-potrai procedere ad installarti direttamente il pacchetto mancante utilizzando `pip`
-ad esempio come segue:
+potrai ancora una volta rilanciare
 
-```
-pip install --ignore-installed jupyter-require
+```bash
+pip install --ignore-installed -r c:\Users\user_name\Desktop\ROexamTesting\config\requirements.txt
 ```
 
-Se resti che non sai come fare, please, chiedici aiuto. Non rimanere bloccato per questo.
+per ultimare ogni installazione.
+
+
+Se però incontri difficoltà e resti che non sai come fare, please, chiedici aiuto. Non rimanere bloccato per questo.
 
 
 ## Conclusione

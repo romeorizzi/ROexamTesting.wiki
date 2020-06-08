@@ -210,9 +210,8 @@ con `ENV_NAME` pari a `ROexam`.
 E tuttavia l'utilità di rimuovere un environment va ben oltre
 quella bella soddisfazione che ti potrai prendere.
 
-Potrà infatti convenirti rimuovere e ricreare questo environment,
-come altri, ogniqualvolta sperimentando troppi pacchetti entro di esso lo avrai messo fuori briscola e, la cosa più semplice da fare,
-vorrai reimpostarlo da capo.
+Potrà infatti convenirti rimuovere e ricreare un environment
+ogniqualvolta vorrai reimpostarlo da capo. E' questa la cosa più semplice da fare dopo averlo messo fuori briscola sperimentando od installando nuovi pacchetti.
 
 Perchè il comando `conda env remove` vada in porto
 l'environment in questione non deve essere quello attivo in quel momento.
@@ -265,14 +264,16 @@ Se così potresti individuare subito il pacchetto che ti manca, senza bisogno di
 come esemplificato nella [sezione "Utilizzare gli environments"](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments). 
 
 Individuato infine il pacchetto mancante, ed aggiunto il canale,
-potrai procedere ad installarti direttamente il pacchetto mancante utilizzando `pip`
-ad esempio come segue:
+potrai ancora una volta rilanciare
 
-```
+```bash
 pip install --ignore-installed jupyter-require
 ```
 
-Se resti che non sai come fare, please, chiedici aiuto. Non rimanere bloccato per questo.
+per ultimare ogni installazione.
+
+
+Se però incontri difficoltà e resti che non sai come fare, please, chiedici aiuto. Non rimanere bloccato per questo.
 
 
 ## Conclusione
