@@ -165,7 +165,7 @@ proteggendolo e proteggendo la tua macchina da esso.
 
 > :warning: **Se operi su Windows**: Purtroppo il comando `conda env remove` non è implementato correttamente su Windows e nel momento della rimozione dell'ambiente non viene cancellata la cartella legata all'env. Successivamente, ricreando l'ambiente con lo stesso nome, si andrà incontro ad antipatici malfunzionamenti. Per rimediare a questo pasticcio, se operi su Windows, ricordati di rimuovere tu a mano la cartella `C:\Users\nome_utente\anaconda3\envs\nome_environment_rimosso`. Solo dopo aver fatto questo si può ricreare l'ambiente e l'installazione procederà pulita.
 
-> :tip: **Creazione e Distruzione (la Danza Cosmica di Shiva)**: Rimuovere un environment fa parte di un normale flusso creativo e non significa necessariamente che quell'environment non ci interessi più ma indicarne piuttosto la vitalità. Potrà infatti convenirti rimuovere e ricreare un environment
+> :idea: **Creazione e Distruzione (la Danza Cosmica di Shiva)**: Rimuovere un environment fa parte di un normale flusso creativo e non significa necessariamente che quell'environment non ci interessi più ma indicarne piuttosto la vitalità. Potrà infatti convenirti rimuovere e ricreare un environment
 ogniqualvolta vorrai reimpostarlo da capo. E' questa la cosa più semplice da fare dopo averlo messo fuori briscola sperimentando od installando nuovi pacchetti.
 
 
