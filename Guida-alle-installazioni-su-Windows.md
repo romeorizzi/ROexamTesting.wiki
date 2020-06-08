@@ -119,8 +119,14 @@ Trovi a questi link istruzioni più dettagliate e specifiche alla tua versione d
 
 
 ## Clonare la repo
-   - Apri un terminale e portati nella cartella dove vuoi clonare la repo
-   - Digita:
+   - Se si è installato il git indicato nella sezione dei [Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows#prerequisiti)
+   - Cliccando con il tasto destro del mouse nella cartella scelta (nel nostro caso sarà il Desktop) si aprirà questa finestra: 
+    
+  ![image17](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/gitWin.png)
+
+   - Clicca su Git bash e si aprirà il terminale nella cartella che hai selezionato.
+   - Nel caso non sia presente Git bash, apri un terminale e portati nella cartella dove vuoi clonare la repo.
+   - In entrambi i casi digita:
       ```bash
       git clone https://github.com/romeorizzi/ROexamTesting
        ```
@@ -146,7 +152,14 @@ Nell'esempio, la cartella del repo è stata clonata sul Desktop. (_Nota:_ Quando
 
 ## Creare un environment
 
-Lanciando da terminale il comando:
+
+Se l'enviroment non è già stato creato nei passaggi precedenti allora è necessario crearne uno.
+
+Aprire un terminale, questo è possibile lanciando l'applicazione *CMD.exe Prompt* dall'interfaccia grafica di Anaconda.
+
+![image12](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/cmd.png)
+
+lanciando da terminale il comando:
 
 ```
 conda env list
@@ -157,7 +170,7 @@ scopri la lista dei tuoi environment attuali.
 Per creare il tuo environment per l'esame di Ricerca Operativa:
 
 ```
-conda create --name ROexam python=3.7
+conda create --name ROexam
 ```
 
 Se vuoi controllare che abbia funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
@@ -214,12 +227,15 @@ l'environment in questione non deve essere quello attivo in quel momento.
 ## Configurazione environment
 
    - Chiudere tutte le finestre di Jupyter aperte.
-   - [Avvia il CMD come Administrator](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/)
-     (Attenzione: anche se puoi avviare un terminale dalla schermata principale di Anaconda cliccando su *Launch* della tab *CMD.exe Prompt*, questo terminale non avrà però i privilegi necessari per poter condurre
-	 correttamente le seguenti operazioni).
+   - Se la creazione dell'env è andata a buon fine nella schermata di Anaconda in alto a sinistra troverete:
+  ![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/SceltaEnv.png)
+  - Selezionare l'ambiente appena creato, nel nostro caso ROexam.
+  - Si presenterà una interfaccia diversa dall'Anaconda iniziale, ovvero ci saranno meno applicazioni e quelle presenti saranno da installare. Questo perchè stiamo lavorando nell'ambiente appena creato e di conseguenza risulta vuoto e pulito.
+  - Installare il *CMD.exe Prompt* di questo enviroment, da cui potremo gestire e installare tutti pacchetti necessari.
+   - Avviare il *CMD.exe Prompt* appena installato (**assicurarsi di aver selezionato l'enviroment corretto nella label in alto**)
 
    ![image12](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/cmd.png)
-   - Attiva l'environment che vuoi configurare (`ROexam`).
+
    - Portati nella sottocartella `config` della cartella `ROexamTesting` che hai clonato in locale.
      Per spostarti da una cartella all'altra il comando è `cd` il cui uso per altro immediato lo puoi trovare illustrato un pò ovunque in internet,
 	 ed [in particolare quì](https://www.digitalcitizen.life/command-prompt-how-use-basic-commands).
@@ -242,10 +258,11 @@ l'environment in questione non deve essere quello attivo in quel momento.
 	  
 - Una volta installati i package tramite il requirements.txt, è necessario abilitare le estensioni tramite il comando:
    ```bash
-   pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
+   pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install
    ```
-- Una volta termita l'installazione aprire Jupyter.
-- Cliccare sulla tab:
+- Una volta termita l'installazione dei pacchetti e delle estensioni chiudere il termiale.
+- Dall'interfaccia di Anaconda installare e aprire Jupyter Notebook (**assicurarsi sempre di aver selezionato l'enviroment corretto nella label in alto**)
+- Una volta avviato il Notebook cliccare sulla tab:
 
 ![image15](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/nbext.png)
 
