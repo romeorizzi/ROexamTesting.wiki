@@ -155,8 +155,8 @@ proteggendolo e proteggendo la tua macchina da esso.
 ## Attivare un environment
 
 - L'enviroment è già attivo nel momento in cui viene creato
-- Nel caso non lo sia, verificare che nella sezione *Enviroments* l'ambiente che abbiamo creato (ROexam) abbia la il sinbolo di play. 
-- Se non lo avesse, basta cliccare sull'nome ROexam si selezionerà l'ambiente. 
+- Nel caso non lo sia, verificare che nella sezione *Enviroments* l'ambiente che abbiamo creato (ROexam) abbia il sinbolo di "play". 
+- Se non lo avesse, basta cliccare sull'nome ROexam e si selezionerà l'ambiente. 
 
 
 ## Rimozione di un Environment
