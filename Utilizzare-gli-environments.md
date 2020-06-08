@@ -87,8 +87,9 @@ L'attivazione e selezione di un particolare environment può anche essere fatta 
 Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
 
 Anche l'installazione di pacchetti può essere fatta sia da ambienti grafici come Anaconda che da riga di comando.
-Se utilizzi Windows, è importante [aprire il CMD come Administrator](https://www.howtogeek.com/194041/how-to-open-the-command-prompt-as-administrator-in-windows-8.1/) altrimenti non avrai i permessi per agire sugli environment.
-Consigliamo di utilizzare `pip` per k'installazione dei pacchetti.
+Se utilizzi Windows, la questione è un pò diversa ti rimando alla sezione in cui viene gestita questa cosa [Configurazione env Windows](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows#configurazione-environment).
+
+Consigliamo di utilizzare `pip` per l'installazione dei pacchetti.
 Puoi sicuramente installare i pacchetti uno per uno ma risulta più veloce e pratico avvalersi della lista della spesa:
 nel caso del nostro sistema per l'esame, portati nella cartella `ROexam/config/` dove avrai clonato il file `requirenments.txt` e lancia il comando:
 
