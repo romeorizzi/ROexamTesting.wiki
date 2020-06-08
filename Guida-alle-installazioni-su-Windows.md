@@ -221,8 +221,13 @@ Potrà infatti convenirti rimuovere e ricreare questo environment,
 come altri, ogniqualvolta sperimentando troppi pacchetti entro di esso lo avrai messo fuori briscola e, la cosa più semplice da fare,
 vorrai reimpostarlo da capo.
 
-Perchè il comando `conda env remove` vada in porto
+> :warning: **Non rimuovere un environment quando attivo**: Perchè il comando `conda env remove` vada in porto
 l'environment in questione non deve essere quello attivo in quel momento.
+
+> :warning: **Se operi su Windows**: Purtroppo il comando `conda env remove` non è implementato correttamente su Windows e nel momento della rimozione dell'ambiente non viene cancellata la cartella legata all'env. Successivamente, ricreando l'ambiente con lo stesso nome, si andrà incontro ad antipatici malfunzionamenti. Per rimediare a questo pasticcio, se operi su Windows, ricordati di rimuovere tu a mano la cartella `C:\Users\nome_utente\anaconda3\envs\nome_environment_rimosso`. Solo dopo aver fatto questo si può ricreare l'ambiente e l'installazione procederà pulita.
+
+
+
 
 ## Configurazione environment
 

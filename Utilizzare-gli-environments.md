@@ -72,6 +72,12 @@ Tipicamente ricorrerai a questo comando quando l'environment sarà
 corrotto e vorrai ripristinarlo.
 Dopo averlo distrutto potrai infatti ricrearlo come sopra ed averlo come nuovo.
 
+> :warning: **Non rimuovere un environment quando attivo**: Perchè il comando `conda env remove` vada in porto
+l'environment in questione non deve essere quello attivo in quel momento.
+
+> :warning: **Se operi su Windows**: Purtroppo il comando `conda env remove` non è implementato correttamente su Windows e nel momento della rimozione dell'ambiente non viene cancellata la cartella legata all'env. Successivamente, ricreando l'ambiente con lo stesso nome, si andrà incontro ad antipatici malfunzionamenti. Per rimediare a questo pasticcio, se operi su Windows, ricordati di rimuovere tu a mano la cartella `C:\Users\nome_utente\anaconda3\envs\nome_environment_rimosso`. Solo dopo aver fatto questo si può ricreare l'ambiente e l'installazione procederà pulita.
+
+
 Una volta che hai l'environment a disposizione devi solo installarci quei pacchetti che ti servono ed utilizzarlo.
 Ricordati però di attivarlo ogni volta che vuoi operare con esso,
 altrimenti installerai pacchetti al di fuori di esso (perdi il vantaggio di proteggere quanto al suo esterno) o i comandi che lancerai per gli utilizzi che ti prefiggi non potranno essere portati a segno. 
