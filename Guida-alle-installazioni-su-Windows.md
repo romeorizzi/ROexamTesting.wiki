@@ -228,7 +228,9 @@ l'environment in questione non deve essere quello attivo in quel momento.
 
    - Chiudere tutte le finestre di Jupyter aperte.
    - Se la creazione dell'env è andata a buon fine nella schermata di Anaconda in alto a sinistra troverete:
+
   ![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/SceltaEnv.png)
+
   - Selezionare l'ambiente appena creato, nel nostro caso ROexam.
   - Si presenterà una interfaccia diversa dall'Anaconda iniziale, ovvero ci saranno meno applicazioni e quelle presenti saranno da installare. Questo perchè stiamo lavorando nell'ambiente appena creato e di conseguenza risulta vuoto e pulito.
   - Installare il *CMD.exe Prompt* di questo enviroment, da cui potremo gestire e installare tutti pacchetti necessari.
