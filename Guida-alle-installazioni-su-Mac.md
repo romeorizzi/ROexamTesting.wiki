@@ -58,28 +58,6 @@
   `conda` oppure `anaconda`.
   Con `anaconda` avrai inoltre a disposizione centinaia di pacchetti utili nelle matematiche, nelle science, e nell'ingegneria, ma anche `anaconda-navigator` che ti consentirà una gestione efficace di tutte queste risorse e degli environments attraverso cui gestirle anche senza dover ricorrere al termninale.  
 
-### Windows
-
-- Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda  [link](https://www.anaconda.com/products/individual)
-
-- Per sistemi 64 bit cliccare:
-
-![image1](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win64.png)
-
-- Per sistemi 32 bit cliccare:
-
-![image2](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/win32.PNG)
-
-- Eseguire il file .exe appena scaricato e avviare la fase di installazione.
-
-- Nella finestra in cui si presentano due check box in quella dove c'è scritto "Add Anaconda to my PATH environment variable" **non** spuntarla, invece l'altra va spuntata se non lo è già.
-
-- Procedere premendo il tasto **install**
-
-- Verrà chiesto di installare opzionalemnte PyCharm, cliccare su bottone **next** per non installarlo.
-
-- Finire la procedura di installazione.
-
 ### Mac OS
 
 - Scaricare l'eseguibile per Python 3.7 dalla pagina ufficiale di Anaconda [link](https://www.anaconda.com/products/individual):
