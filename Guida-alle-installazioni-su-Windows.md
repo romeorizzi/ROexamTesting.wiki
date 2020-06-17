@@ -195,9 +195,9 @@ conda activate ROexam
 
 Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
 
-L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyther`, in particolare se utilizzi `JupytherLab` (interfaccia più evoluta per i Jupyther Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyther Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
+L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyter`, in particolare se utilizzi `JupyterLab` (interfaccia più evoluta per i Jupyter Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyter Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
 Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`,
-poichè nel gestire gli environment da `Jupyther` le cose non sono sempre quelle che sembrano.
+poichè nel gestire gli environment da `Jupyter` le cose non sono sempre quelle che sembrano.
 
 Per conoscere altri comandi relativi alla gestione degli environments:
 

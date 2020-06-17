@@ -89,8 +89,8 @@ conda activate ROexam
 
 Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
 
-L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyther`, in particolare se utilizzi `JupytherLab` (interfaccia più evoluta per i Jupyther Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyther Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
-Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyther` le cose non sono sempre quelle che sembrano.
+L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyter`, in particolare se utilizzi `JupyterLab` (interfaccia più evoluta per i Jupyter Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyter Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
+Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyter` le cose non sono sempre quelle che sembrano.
 
 Anche l'installazione di pacchetti può essere fatta sia da ambienti grafici come Anaconda che da riga di comando.
 Se utilizzi Windows, la questione è un pò diversa ti rimando alla sezione in cui viene gestita questa cosa [Configurazione env Windows](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows#configurazione-environment).
