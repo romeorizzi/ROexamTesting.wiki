@@ -19,7 +19,7 @@
 
 [Configurazione environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#configurazione-environment)
 
-[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#conclusione)
+<!--- [Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows/#conclusione) -->
 
 
 ## Prerequisiti
