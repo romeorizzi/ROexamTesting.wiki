@@ -143,7 +143,7 @@ attivare l'environment, e laciare `Jupyter`.
 ```
    Ho riportato per intero il mio prompt così vedi come, da quanto all'estrema sinistra, tu possa avere conferma di essere effettivamente dentro l'environment.
 
-8. Dalla cartella dell'esercizio, ad esempio `ROexamTesting/graph`,
+8. Dalla cartella dell'esercizio, ad esempio `ROexamTesting/test_notebook`,
    e dopo esserti assicurato che l'ambiente creato appositamente (`ROexam`)
    sia quello attivo su quel terminale,
    lancia `jupyter-notebook` ed utilizza Jupyter nel browser
