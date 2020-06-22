@@ -243,7 +243,7 @@ per ultimare ogni installazione.
 
 Se però incontri difficoltà e resti che non sai come fare, please, chiedici aiuto. Non rimanere bloccato per questo.
 
-
+<!---
 ## Conclusione
 - Muovendosi con il browser di Jupyter andare nella cartella *ROexamTesting/graph* in cui si trova il Notebook .ipybn.
 
@@ -258,3 +258,4 @@ Se però incontri difficoltà e resti che non sai come fare, please, chiedici ai
 ![image15](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/trust.jpeg)
 
 ![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/trust2.jpeg)
+-->
