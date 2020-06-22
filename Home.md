@@ -29,7 +29,7 @@ Ti consigliamo vivamente di:
 3. confrontarti da subito con gli esercizi fac-simile messi a disposizione
    da questa repo.
    Vogliamo essere chiari:
-   l'[archivio dei temi cartacei delle edizioni precedenti, con correzzioni annesse](http://profs.sci.univr.it/~rrizzi/classes/RO/info_esami/)
+   l'[archivio dei temi cartacei delle edizioni precedenti, con correzioni annesse](http://profs.sci.univr.it/~rrizzi/classes/RO/info_esami/)
 resta, per estensione oltre che per stabilità,
    il riferimento più valido per farsi un'idea dell'ampio spettro delle domande
 che potremmo fare all'esame e delle competenze che potrebbero trovare valorizzazione in punti-voto.
