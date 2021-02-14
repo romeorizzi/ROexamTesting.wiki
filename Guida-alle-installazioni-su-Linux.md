@@ -135,6 +135,7 @@ ___
   Rimandiamo al [riferimento ufficiale](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html). 
   </details>
   ___
+
 ## Esecuzione Jupyter
 
 Se hai installato Anaconda e tutto è andato bene, nella *home* dovrebbe trovarsi una cartella chiamata *anaconda3*
@@ -203,11 +204,11 @@ Ricordati solo di attivarlo sempre ogni volta che ti accingi ad utilizzarlo.
 
 ## Attivare un environment
 
-Da terminale l'attivazione si fà semplice e chiara con:
+Da terminale l'attivazione si fa semplice e chiara con:
 
-```
-conda activate ROexam
-```
+  ```
+  conda activate ROexam
+  ```
 
 Vedi come cambia il prompt? Serve perché tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
 
@@ -225,9 +226,9 @@ Per conoscere altri comandi relativi alla gestione degli environments:
 
 Ad esame superato, da terminale, potrai fare:
 
-```
-conda env remove -n ENV_NAME
-```
+  ```
+  conda env remove -n ENV_NAME
+  ```
 
 con `ENV_NAME` pari a `ROexam`.
 
@@ -245,9 +246,9 @@ Perchè il comando `conda env remove` vada in porto l'environment in questione n
 - Attiva l'environment che vuoi configurare (`ROexam`).
 - Portati nella cartella `.../ROexamTesting/config/`, dove assumiamo che `.../ROexamTesting` sia la cartella dove hai scaricato la repo.
 - Eseguire i seguenti comandi per installare i package:
-```bash
-pip install --ignore-installed -r requirements.txt
-```
+  ```bash
+  pip install --ignore-installed -r requirements.txt
+  ```
 - Una volta installati i package tramite il `requirements.txt`, è necessario abilitare le estensioni tramite il comando:
   ```bash
   pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
@@ -268,18 +269,18 @@ Quando invece tale Box è vuota, ossia le estensioni non sono disabilitate, ma n
 Una tale situazione è descritta nella [sezione "Utilizzare gli environments"](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments) di questo Wiki.
 Nel primo caso ti basterà riprovare più tardi, rieseguendo, sempre con l'environment attivo, il comando
 
-```bash
-pip install --ignore-installed -r requirements.txt
-```
+  ```bash
+  pip install --ignore-installed -r requirements.txt
+  ```
 Cosa che per altro potrà aiutarti a realizzare che non tutto è stato installato dato che ora molto meno verrà scritto a monitor.
 Se così potresti individuare subito il pacchetto che ti manca, senza bisogno di fare ricerche in internet
 come esemplificato nella [sezione "Utilizzare gli environments"](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments). 
 
 Individuato infine il pacchetto mancante, ed aggiunto il canale, potrai ancora una volta rilanciare
 
-```bash
-pip install --ignore-installed jupyter-require
-```
+  ```bash
+  pip install --ignore-installed jupyter-require
+  ```
 
 per ultimare ogni installazione.
 
