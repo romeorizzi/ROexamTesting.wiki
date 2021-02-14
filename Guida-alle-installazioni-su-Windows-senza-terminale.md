@@ -227,7 +227,8 @@ ogniqualvolta vorrai reimpostarlo da capo. E' questa la cosa più semplice da fa
 
 - Si aprirà una pagina simile a questa:
   
-![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/extension.PNG)
+![image](./figs/photo_2021-02-12_10-55-45.jpg)
+
 
 Se nel tuo caso nessuna delle estensioni in questa tabella risulta ceccata,
 la causa più ovvia è che dovresti dececcare la box

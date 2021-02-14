@@ -40,7 +40,7 @@ Questa Wiki è organizzata su più pagine come da seguente elenco.
 
 - [Guida alle installazioni su Windows](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows)
 
-- [Guida alle installazioni su Windows evitando il terminale (tienila come seconda scelta)](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows-evitando-il-terminale)
+- [Guida alle installazioni su Windows senza terminale (da tenere come seconda scelta)](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows-senza-terminale)
 
 Sei sulla pagina Home della presente Wiki (che infatti appare in bold). L'[indice della presente pagina](#indice-di-questa-pagina) è in calce al documento.
 ___   
@@ -273,7 +273,7 @@ Ovviamente chi decide di aiutarci e contribuire al progetto, come esame è già 
 ___
 # Indice di pagina
 
-Sei sulla pagina Home della presente Wiki. Ecco l'indice della sezioni di questa pagina:
+Sei sulla pagina `Home` della presente Wiki. Ecco l'indice della sezioni di questa pagina:
 
 - [Introduzione](#introduzione)
 
