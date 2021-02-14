@@ -28,19 +28,11 @@ ___
 <br><br>
 
 ___   
-# Indice di questa Wiki
+# Organizzazione della Wiki ROexamTesting
 
-Questa Wiki è organizzata su più sezioni (ed anche articolata in più file). Ecco l'indice della Wiki:
+Questa Wiki è organizzata su più pagine come da seguente elenco.
 
-- [Introduzione](#introduzione)
-
-- [Chiedere Aiuto e Segnalazione di Problemi](#chiedere-aiuto-e-segnalazione-di-problemi)
-
-- [Utile inquadramento prima di partire ad installare](#Utile-inquadramento-prima-di-partire-ad-installare)
-
-- [Utilizzare gli environments (concetti e strumenti salvavita)](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments)
-
-- [Lista delle installazioni da compiere](#lista-delle-installazioni-da-compiere)
+- <strong>[Home](https://github.com/romeorizzi/ROexamTesting/wiki/Home)</strong>
 
 - [Guida alle installazioni su Linux](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux)
 
@@ -50,8 +42,7 @@ Questa Wiki è organizzata su più sezioni (ed anche articolata in più file). E
 
 - [Guida alle installazioni su Windows evitando il terminale (tienila come seconda scelta)](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows-evitando-il-terminale)
 
-- [Contribuire al Progetto](#contribuire-al-progetto)
-
+Sei sulla pagina Home della presente Wiki (che infatti appare in bold). L'[indice della presente pagina](#indice-di-questa-pagina) è in calce al documento.
 ___   
 # Chiedere Aiuto e Segnalazione di Problemi
 
@@ -278,3 +269,22 @@ ___
 
 Chi volesse contribuire a questo progetto open source è ben venuto. C'è davvero molto da fare e tante opportunità per progetti interessanti.
 Ovviamente chi decide di aiutarci e contribuire al progetto, come esame è già passato dall'altra parte del muro ([brake-on-through-to-the-other-side, yeah](https://www.youtube.com/watch?v=-r679Hhs9Zs)).
+
+___
+# Indice di pagina
+
+Sei sulla pagina Home della presente Wiki. Ecco l'indice della sezioni di questa pagina:
+
+- [Introduzione](#introduzione)
+
+- [Organizzazione della Wiki ROexamTesting](#organizzazione-della-wiki-roexamtesting)
+
+- [Chiedere Aiuto e Segnalazione di Problemi](#chiedere-aiuto-e-segnalazione-di-problemi)
+
+- [Utile inquadramento prima di partire ad installare](#Utile-inquadramento-prima-di-partire-ad-installare)
+
+- [Lista delle installazioni da compiere](#lista-delle-installazioni-da-compiere)
+
+- [Contribuire al Progetto](#contribuire-al-progetto)
+
+Vai all'[elenco della pagine](#organizzazione-della-wiki-roexamtesting) posto ad inizio pagina per la navigazione.

@@ -1,26 +1,19 @@
-# Index
-[Wiki Home: Indicazioni generali, Richieste di aiuto e segnalazioni, Prime indicazioni per l'installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione)
+# Organizzazione della Wiki ROexamTesting
 
-[Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#prerequisiti)
+Questa Wiki è organizzata su più pagine come da seguente elenco.
 
-[Installare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#installare-anaconda)
+- [Home](https://github.com/romeorizzi/ROexamTesting/wiki/Home)
 
-[Avviare Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#avviare-jupyter)
+- <strong>[Guida alle installazioni su Linux](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux)</strong>
 
-[Come disinstallare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#come-disinstallare-anaconda)
-  
-[Clonare la repo](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#clonare-la-repo)
+- [Guida alle installazioni su Mac](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac)
 
-[Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#creare-un-environment)
+- [Guida alle installazioni su Windows](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows)
 
-[Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#attivare-un-environment)
+- [Guida alle installazioni su Windows senza terminale (tienila come seconda scelta)](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows-senza-terminale)
 
-[Rimozione di un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#rimozione-di-un-environment)
-
-[Configurazione environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#configurazione-environment)
-
-[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#conclusione)
-
+Sei sulla pagina `Guida alle installazioni su Linux` della presente Wiki (che infatti appare in bold). L'[indice della presente pagina](#indice-di-questa-pagina) è in calce al documento.
+___   
 
 ## Prerequisiti
 - `python3` e `pip`
@@ -291,3 +284,31 @@ Se però incontri difficoltà e resti che non sai come fare, please, chiedici ai
 
 ![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/trust2.jpeg)
 -->
+
+___
+# Indice di pagina
+
+Sei sulla pagina `Guida alle installazioni su Linux` della presente Wiki. Ecco l'indice della sezioni di questa pagina:
+
+[Prerequisiti](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#prerequisiti)
+
+[Installare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#installare-anaconda)
+
+[Avviare Jupyter](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#avviare-jupyter)
+
+[Come disinstallare Anaconda](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#come-disinstallare-anaconda)
+  
+[Clonare la repo](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#clonare-la-repo)
+
+[Creare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#creare-un-environment)
+
+[Attivare un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#attivare-un-environment)
+
+[Rimozione di un environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#rimozione-di-un-environment)
+
+[Configurazione environment](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#configurazione-environment)
+
+[Conclusione](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux/#conclusione)
+
+Vai all'[elenco della pagine](#organizzazione-della-wiki-roexamtesting) posto ad inizio pagina per la navigazione oppure alla [Wiki Home](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione) con le indicazioni generali e le prime indicazioni per l'installazione.
+

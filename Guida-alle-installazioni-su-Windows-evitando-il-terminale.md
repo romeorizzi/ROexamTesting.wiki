@@ -1,3 +1,22 @@
+# Organizzazione della Wiki ROexamTesting
+
+Questa Wiki è organizzata su più pagine come da seguente elenco.
+
+- [Home](https://github.com/romeorizzi/ROexamTesting/wiki/Home)
+
+- [Guida alle installazioni su Linux](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Linux)
+
+- [Guida alle installazioni su Mac](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Mac)
+
+- [Guida alle installazioni su Windows](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows)
+
+- <strong>[Guida alle installazioni su Windows senza terminale (da tenere come seconda scelta)](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows-senza-terminale)</strong>
+
+Sei sulla pagina `Guida alle installazioni su Windows senza terminale` della presente Wiki (che infatti appare in bold). L'[indice della presente pagina](#indice-di-questa-pagina) è in calce al documento.
+___   
+
+
+
 # Index
 [Wiki Home: Indicazioni generali, Richieste di aiuto e segnalazioni, Prime indicazioni per l'installazione](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione)
 
@@ -260,3 +279,13 @@ Se però incontri difficoltà e resti che non sai come fare, please, chiedici ai
 
 ![image16](https://github.com/romeorizzi/ROexamTesting/blob/master/config/img/trust2.jpeg)
 -->
+
+
+___
+# Indice di pagina
+
+Sei sulla pagina `Guida alle installazioni su Windows senza il terminale` della presente Wiki. Ecco l'indice della sezioni di questa pagina:
+
+
+Vai all'[elenco della pagine](#organizzazione-della-wiki-roexamtesting) posto ad inizio pagina per la navigazione oppure alla [Wiki Home](https://github.com/romeorizzi/ROexamTesting/wiki/#introduzione) con le indicazioni generali e le prime indicazioni per l'installazione.
+
