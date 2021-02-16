@@ -152,7 +152,7 @@ Qui ci interessano solo quelle soluzioni che possano funzionare senza grandi dif
     La situazione si complica presto a tal punto che dovresti re-installare ogni cosa da zero.  
 
 La risposta a questo grave problema (chiamato `la peste di Python`, ma ben presto emerso anche negli altri ecosistemi di pacchetti) viene con gli `environment`.
-Un __environment__ è una bolla protetta e separata entro la quale effettuare le varie installazioni relative a uno stesso progetto o software. I pacchetti installati in tale bolla non andranno a sovrascrivere quelli in altre bolle.
+Un _environment_ è una bolla protetta e separata entro la quale effettuare le varie installazioni relative a uno stesso progetto o software. I pacchetti installati in tale bolla non andranno a sovrascrivere quelli in altre bolle.
 
 Ci sono vari gestori di pacchetti (tra questi `pip` è forse il più noto nel mondo python, ma esso è appunto specifico a Python) ed essi consentono la creazione di environment oltre che l'installazione e disinstallazione di pacchetti entro l'environment corrente. Pertanto, quello cui devi abituarti a prestare attenzione è quindi quale sia il tuo environment corrente.
 
@@ -174,11 +174,11 @@ ___
 <details>
 
  Se non ti installi Anaconda dovrai installare separatamente il software per i [Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/) e vari altri pacchetti e componenti, specie se desideri avere un ambiente grafico di supporto.
- Consigliamo di installarti `Anaconda Individual Edition` (che è gratuito) tramite il [downloader specifico alla tua piattaforma](https://www.anaconda.com/products/individual#Downloads) oppure parti dal [sito home di Anaconda](https://www.anaconda.com/).
+ Consigliamo perciò di installarti `Anaconda Individual Edition` (che è gratuito) tramite il [downloader specifico alla tua piattaforma](https://www.anaconda.com/products/individual#Downloads), oppure parti dal [sito home di Anaconda](https://www.anaconda.com/).
    > Uno strumento incluso in Anaconda che potrebbe rivelarsi il compagno ideale per chi non vuole gestire le cose da terminale è l'[Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/).
-   > Esso è un ambiente che rende particolarmente agevole gestire gli environment, specie se sei inesperto nel gestire le installazioni, e sperimentare una grande varietà di applicazioni che potrebbero esserti interessanti anche in altre occasioni ed ambiti
+   > È un ambiente che rende particolarmente agevole gestire gli environment, specie se sei inesperto nel gestire le installazioni, e sperimentare una grande varietà di applicazioni che potrebbero esserti interessanti anche in altre occasioni ed ambiti
 
-Se non vuoi installarti Anaconda perché non hai spazio sul disco, installati allora Miniconda, la sua versione mignon pensata proprio per chi avesse questi problemi. Con essa potrai gestire gli environment conda, che sono quelli che ti consentiranno di meglio isolarti dalle altre installazione sulla tua macchina ma anche di poterti avvalere di ogni package in [SciPy](https://www.scipy.org/install.html), anche quelli con componenti scritte in linguaggi diversi da python. Nel tuo percorso e carriera di matematico potrai trovare facilitazione da queste potenti integrazioni. Ed anche nello svolgimento di alcuni dei nostri esercizi potranno trovare valorizzazione.
+Se non vuoi installarti `Anaconda` perché non hai spazio sul disco, installati allora `Miniconda`, la sua versione mignon pensata proprio per chi avesse questi problemi. Con essa potrai gestire gli environment conda, che sono quelli che ti consentiranno di meglio isolarti dalle altre installazione sulla tua macchina ma anche di poterti avvalere di ogni package in [SciPy](https://www.scipy.org/install.html), anche quelli con componenti scritte in linguaggi diversi da python. Nel tuo percorso e carriera di matematico potrai trovare facilitazione da queste potenti integrazioni, e anche lo svolgimento di alcuni dei nostri esercizi potrà portare valorizzazione.
 </details>
 
 ___
@@ -187,78 +187,78 @@ ___
 <details>
 
 Il tuo esame avverrà dentro dei `Jupyter Notebook`.
-Buona notizia: se hai installato Anaconda hai già correttamente installato il software che consente di gestire i Jupyter Notebooks e puoi passare allo step successivo.
+Buona notizia: se hai installato Anaconda, hai già correttamente installato il software che consente di gestire i Jupyter Notebooks e puoi passare allo step successivo.
+
 Altrimenti, se hai rinunciato ad installarti Anaconda, confidiamo allora che:
 1. tu abbia quantomeno installato il gestore di packages `conda`;
 2. tu abbia letto attentamente le nostre (o altre e migliori) spiegazioni sugli environment per gestire correttamente ogni installazione.
 
-Se così, puoi ora installarti Jupyter seguendo le indicazioni alla [pagina del progetto Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/).
-Ribadiamo però l'avviso di gestire ogni installazione attraverso l'uso di environments per non mettere a rischio la stabilità e coerenza delle tue installazioni. Tra i gestori di environments e pacchetti consigliamo conda per avere accesso a packages da tutto SciPy senza limiti di sorta.  
+Se è così, puoi ora installarti Jupyter seguendo le indicazioni alla [pagina del progetto Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/).
+Ribadiamo però l'avviso di gestire ogni installazione attraverso l'uso degli environment per non mettere a rischio la stabilità e coerenza delle tue installazioni. Tra i gestori di environment e pacchetti, consigliamo `conda` per avere accesso a packages da tutto SciPy senza limiti di sorta.  
 </details>
 
 ___
-3. esplorare cosa siano i Jupyter Notebooks e cosa potrai farci
+3. Esplorazione dei Jupyter Notebooks e potenzialità
 <details>
 
-Un fatto: come prerequisito non è sufficiente avere che i Jupyter Notebook girino correttamente sulla tua macchina, ma è anche utile che tu abbia almeno una vaga idea di cosa puoi farci (utile anche al di là di questo esame) e acquisisca una conoscenza base di come muoversi entro essi.
+Un fatto: come prerequisito, non è sufficiente avere che i Jupyter Notebook girino correttamente sulla tua macchina, bensì è anche utile che tu abbia almeno una vaga idea di cosa puoi farci (utile anche al di là di questo esame) e acquisisca una conoscenza base di come muoversi entro essi.
    Al link [Jupyter Notebook](https://jupyter.readthedocs.io/en/latest/) dato sopra non solo trovi come eseguire l'installazione ma anche dei tutorial da esplorare.
-   Non esagerare, limitati alla punta dell'iceberg ed a quel poco che reputi ti possa servire (come con `git` i buoni amici hanno pazienza, li potrai venire a conoscere un pò alla volta e saranno lì nel momento del bisogno). Sfrutta però questi pratici materiali per ottenere in tempi rapidi un primo acclimatamento nell'ambiente e comprenderne da subito le potenzialità (per altro i Jupyter Notebooks potrebbero facilmente farti ottimo servizio anche altrove, prima come studente, e poi nella tua carriera od in altre gestioni tue).
-   Se conosci già l'ambiente dei Jupyter Notebook (col quale comunque ti consigliamo di muovere i tuoi primi passi), appena ti senti abbastanza sicuro e spavaldo, forse potrebbe interessarti utilizzare invece [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/). `JupyterLab` offre l'evoluzione ufficiale di Jupyter ed offre diversi vantaggi in praticità e maggior controllo (ma ha probabilmente una learning curve un pò più steep, meglio aver visto prima la versione classica per comprendere prima i fondamenti ed il senso delle cose senza troppi fronzoli). Anche `JupyterLab` è comunque incluso nella distribuzione di Anaconda e quindi potrai buttarci l'occhio non appena sarai curioso, e farci sapere se tutto regge anche lì e come (un warning: da Jupyter a JupyterLab cambiano le estensioni).
+   Non esagerare, limitati alla punta dell'iceberg e a quel poco che reputi ti possa servire (come con `git` i buoni amici hanno pazienza, li potrai venire a conoscere un pò alla volta e saranno lì nel momento del bisogno). Sfrutta però questi pratici materiali per ottenere in tempi rapidi un primo acclimatamento nell'ambiente e comprenderne da subito le potenzialità (per altro i Jupyter Notebooks potrebbero facilmente farti ottimo servizio anche altrove, prima come studente, e poi nella tua carriera od in altre gestioni tue).
+   Se conosci già l'ambiente dei Jupyter Notebook (col quale comunque ti consigliamo di muovere i tuoi primi passi), appena ti senti abbastanza sicuro e spavaldo, forse potrebbe interessarti utilizzare invece [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/). `JupyterLab` offre l'evoluzione ufficiale di Jupyter e offre diversi vantaggi in praticità e maggior controllo (ma ha probabilmente una learning curve un pò più steep, meglio aver visto prima la versione classica per comprendere prima i fondamenti ed il senso delle cose senza troppi fronzoli). Anche `JupyterLab` è comunque incluso nella distribuzione di Anaconda e quindi potrai buttarci l'occhio non appena sarai curioso, e farci sapere se tutto regge anche lì e come (un warning: da Jupyter a JupyterLab cambiano le estensioni).
 </details>
 
 ___
-4. clonazione in locale del presente repo.
+4. Clonazione in locale del presente repo.
 <details>
 
 I Jupyter Notebooks non girano da remoto ma in locale. Devi pertanto ricopiare in locale il contenuto di questo repo o di altri repo che contengano i materiali di appelli o di facsimili d'esame (esercizi ed infrastruttura di supporto da noi sviluppata).
-Se hai git installato e terminale è facile, da terminale portati nella cartella dove desideri collocare questo (o quel) repo come sottocartella ed immetti il comando:
+Se hai `git` installato e terminale è facile, da terminale portati nella cartella dove desideri collocare questo (o quel) repo come sottocartella ed immetti il comando:
 ```t
 git clone https://github.com/romeorizzi/ROexamTesting
 ``` 
-Se non hai git devi allora pigiare il bottone verde in cima alla pagina del prsent report ed effettuare un download della cartella compressa. Questo non è il massimo perché ad ogni aggiornamento dovrai ripetere questa operazione e magari anche fare tutto un lavorio per spostare i tuoi file che tu avessi collocato internamente alla cartella decompressa del repo.
+Se non hai `git` devi allora cliccare sul bottone verde in cima alla pagina del presente report ed effettuare un download della cartella compressa. Questo non è il massimo, perché a ogni aggiornamento dovrai ripetere questa operazione e magari anche fare tutto un lavorio per spostare i tuoi file che tu avessi collocato internamente alla cartella decompressa del repo.
 
-Se hai git ma non il terminale o comunque ti trovi impedito vi sono vie alternative spiegate in dettaglio nel file [`README.md di questa repo](https://github.com/romeorizzi/ROexamTesting/#come-ricopiare-questa-repo).
+Se hai `git` ma non il terminale, o comunque ti trovi bloccato in qualche modo, vi sono vie alternative spiegate in dettaglio nel file [`README.md di questa repo](https://github.com/romeorizzi/ROexamTesting/#come-ricopiare-questa-repo).
 </details>
 
 ___
-5. installazione di pacchetti necessari per l'esecuzione corretta di nostri Notebooks
+5. Installazione dei pacchetti necessari per l'esecuzione corretta di nostri Notebooks
 <details>
 
-Attenzione: non basta scaricarsi in locale i materiali specifici necessari all'esame, devi anche installare delle librerie che la parte infrastrutturale richiama e settare un ambiente dove mandare in esecuzione il tutto.
-Una buona notizia: se per testare le cose avrai effettuato l'installazione delle librerie dentro un environment, quando sarà il momento del vero esame non dovrai installare nulla. Dovrai solo scaricarti in locale i materiali specifici per l'esame che ti verranno forniti ad inizio dell'appello attivare l'environment, e laciare `Jupyter`.
+Attenzione: non basta scaricarsi in locale i materiali specifici necessari all'esame! Devi anche installare delle librerie che la parte infrastrutturale richiama e settare un ambiente dove mandare in esecuzione il tutto.
+Una buona notizia: se per testare le cose avrai effettuato l'installazione delle librerie all'interno un environment, quando sarà il momento del vero esame non dovrai installare nulla. Dovrai solo scaricarti in locale i materiali specifici per l'esame che ti verranno forniti ad inizio dell'appello attivare l'environment, e lanciare `Jupyter`.
 
-   Per procedere in questo passo è importante tu abbia ben soppesato quanto spiegato nella sezione [Utilizzare gli environments (concetti e strumenti salvavita)](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments) di questo Wiki.
-   Dopo aver fatto questo potrai procedere ad interpretare le istruzioni di dettaglio fornite nella sezione specifica al tuo sistema operativo.
+   Per procedere in questo passo, è importante tu abbia ben soppesato quanto spiegato nella sezione [Utilizzare gli environments (concetti e strumenti salvavita)](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments) di questa Wiki.
+   Dopo aver fatto questo, potrai procedere a interpretare le istruzioni di dettaglio fornite nella sezione specifica al tuo sistema operativo.
    La buona notizia:
 
-    * compresi i semplici concetti di base (che potranno servirti anche altrove) serve poi solo un pizzico di auto-disciplina a metterli in pratica per evitare ogni possibile difficoltà nelle installazioni;
+    compresi i semplici concetti di base (che potranno servirti anche altrove), serve poi solo un pizzico di auto-disciplina a metterli in pratica per evitare ogni possibile difficoltà nelle installazioni;
 
-   Resta però importante tu comprenda cosa siano gli _environment_ e te ne crei uno specifico per l'esame di Ricerca Operativa. In realtà ti converrà avvalerti di questo stesso strumento anche in altri contesti per evitare conflitti tra le librerie che installi sulla tua macchina.
+   Resta però importante tu comprenda cosa siano gli _environment_ e che te ne crei uno specifico per l'esame di Ricerca Operativa. In realtà ti converrà avvalerti di questo stesso strumento anche in altri contesti per evitare conflitti tra le librerie che installi sulla tua macchina.
    Assimilati questi concetti base, potrai seguire le istruzioni passo passo nella pagina Wiki di questo repo senza correre il rischio di fare le cose alla leggera.
 </details>
 
 ___
-6. abilitare le `Jupyter extensions`
+6. Abilitare le `Jupyter extensions`
 <details>
-Una volta installati i package tramite il requirements.txt, avendo avuto cura di creare un environment apposito (io lo ho chiamato `ROexam`) devi, dopo averlo attivato, abilitare da dentro l'environment le estensioni tramite il comando:
+Una volta installati i package indicati nel file config/requirements.txt, avendo avuto cura di creare un environment apposito (io l'ho chiamato `ROexam`),  dopo avere attivato l'environment dovrai abilitare le estensioni Jupyter tramite il comando:
 
 ```t
 (ROexam) :path_and_prompt$ conda install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
 ```
-Ho riportato l'intera struttura di come appaia il comando al terminale così che, da quanto appare all'estrema sinistra, tu possa vedere come ottenere sempre conferma di essere effettivamente dentro l'environment giusto prima di lanciare un comando. Questo è pensato proprio per evitare che uno possa guastarsi con facilità le installazioni presenti sulla sua macchina. 
-Nel mio caso la stringa che quì ho chiamato `path_and_prompt` di fatto era `romeo@romeo-HP-ProBook-450-G4:~/corsi/RO/jupyter/ROexamTesting` ma avrei potuto lanciare il comando da una qualsiasi altra cartella. L'importante era essere nell'environment corretto (`ROexam`) per non guastare i pacchetti di altri software o progetti installati sulla mia macchina invece che ultimare la configurazione del mio ambiente `ROtesting`.
+Ho riportato l'intera struttura di come appare il comando al terminale così che, da quanto appare all'estrema sinistra, tu possa vedere come ottenere sempre conferma di essere effettivamente dentro l'environment giusto prima di lanciare un comando. Questo è pensato proprio per evitare che uno possa guastarsi con facilità le installazioni presenti sulla sua macchina. 
+Nel mio caso, la stringa che qui ho chiamato `path_and_prompt` di fatto era `romeo@romeo-HP-ProBook-450-G4:~/corsi/RO/jupyter/ROexamTesting` ma avrei potuto lanciare il comando da una qualsiasi altra cartella. L'importante era essere nell'environment corretto (`ROexam`) per non guastare i pacchetti di altri software o progetti installati sulla mia macchina, invece che ultimare la configurazione del mio ambiente `ROexam`.
 </details>
 
 ___
-7. selezionare quali `Jupyter extensions` avere attive
+7. Selezionare quali `Jupyter extensions` avere attive
 <details>
-Una volta abilitate le `Jupyter extensions` devi selezionare quali rendere attive. Devi selezionare tutte quelle che servono per i nostri esercizi ma evitare di selezionarne altre poiché vanno facilmente in conflitto.
+Una volta abilitate le `Jupyter extensions`, devi selezionare quali rendere attive, ossia tutte quelle che servono per i nostri esercizi. Non selezionarne altre poiché vanno facilmente in conflitto.
 
-Ecco immagine della configurazione che devi produrre
+Puoi basarti sulla seguente immagine per individuare quali estensioni abilitare:
 ![image](./figs/photo_2021-02-12_10-55-45.jpg)
 
  *Attenzione:* Se usi JupyterLab invece di Jupyter purtroppo non vi è attualmente una corrispondenza uno ad uno tra i due set di extensions fornite.
-
 </details>
 
 
@@ -266,7 +266,7 @@ ___
 8. Ultimi settaggi e testing
 <details>
 
-Dalla cartella dell'esercizio, ad esempio `ROexamTesting/test_notebook`, e dopo esserti assicurato che l'ambiente creato appositamente (`ROexam`) sia quello attivo su quel terminale, lancia `jupyter-notebook` ed utilizza Jupyter nel browser per visualizzare e testare i notebooks con gli esercizi.
+Per controllare che l'installazione sia andata a buon fine, sul terminale puoi posizionarti nella cartella `ROexamTesting/test_notebook` e, dopo esserti assicurato che l'ambiente creato appositamente (`ROexam`) sia quello attivo su quel terminale, lancia `jupyter-notebook` e utilizza Jupyter nel browser per visualizzare e testare i notebooks con gli esercizi.
 
 Prima di poter lavorare sull'esercizio, qualora presente, devi allora togliere il check alla voce "disable configuration for nbextensions without explicit compatibility (they may break your notebook environment, but can be useful to show for nbextension development)" che trovi nella scheda Nbextensions (si veda la pagina Wiki).
 
@@ -274,13 +274,13 @@ Prima di poter lavorare sull'esercizio, qualora presente, devi allora togliere i
 Nota che Jupyter (come anche JupyterLab) è un' applicazione che gira nel tuo browser.
 Nonostante questo, stai operando sui file degli esercizi che ti sei scaricato in locale.
 
- *Attenzione:* All'esame dovrai ricordarti di consegnare questi file col tuo elaborato al fine di completare la tua sottomissione. Non farti ingannare dal fatto di ricevere del feedback di sostegno alla tua compilazione, questo avviene solo localmente e noi non ne abbiamo traccia.
+ *Attenzione:* all'esame dovrai ricordarti di consegnare questi file col tuo elaborato al fine di completare la tua sottomissione. Non farti ingannare dal fatto di ricevere del feedback di sostegno alla tua compilazione, questo avviene solo localmente e noi non ne abbiamo traccia.
 </details>
 
 ___
 # Contribuire al Progetto
 
-Chi volesse contribuire a questo progetto open source è ben venuto. C'è davvero molto da fare e tante opportunità per progetti interessanti.
+Chi volesse contribuire a questo progetto open source è benvenuto. C'è davvero molto da fare e tante opportunità per progetti interessanti.
 Ovviamente chi decide di aiutarci e contribuire al progetto, come esame è già passato dall'altra parte del muro ([brake-on-through-to-the-other-side, yeah](https://www.youtube.com/watch?v=-r679Hhs9Zs)).
 
 ___
