@@ -1,26 +1,26 @@
-# COME CONSEGNARE IL TUO LAVORO AL TERMINE DELL'ESAME
+# Come consegnare il tuo lavoro al termine dell'esame
 
 La mappa ti avrà guidato nel comporre le tue risposte alle varie domande, assicurandosi che ogni materiale prodotto sia stato correttamente collocato entro la cartella del tuo esame in cui hai lavorato e che avevi scaricato ad inizio dell'esame.
 
 Ora vuoi consegnare: in fondo alla mappa trovi il pulsante `Genera Archivio da consegnare`:
 
-![Figura: GeneraArchivio](img/GeneraArchivio.png)
+![Figura: GeneraArchivio](https://user-images.githubusercontent.com/40467889/108099949-8b99b600-7085-11eb-8f93-1af03d8ebdf9.png)
 
 Cliccando, apparirà il seguente messaggio di avviso:
 
-![Figura: AvvisoGenera](img/AvvisoGenera.png)
+![Figura: AvvisoGenera](https://user-images.githubusercontent.com/40467889/108099934-88062f00-7085-11eb-8188-4ef80b0373a7.pngg)
 
 il quale ti informerà che è stata generata la cartella `consegna`:
 
-![Figura: Consegna](img/Consegna.png)
+![Figura: Consegna](https://user-images.githubusercontent.com/40467889/108099938-889ec580-7085-11eb-8546-d3457b092c1b.png)
 
 La cartella conterrà due file, un archivio `.zip` e il file `firma_anticipata.txt`:
 
-![Figura: FileCartellaConsegna](img/FileCartellaConsegna.png)
+![Figura: FileCartellaConsegna](https://user-images.githubusercontent.com/40467889/108099944-89cff280-7085-11eb-86fb-3e7745413c64.png)
 
 In particolare, `firma_anticipata.txt` riporterà le seguenti indicazioni:
 
-![Figura: FirmaAnticipata](img/FirmaAnticipata.png)
+![Figura: FirmaAnticipata](https://user-images.githubusercontent.com/40467889/108099947-8b011f80-7085-11eb-9687-2230af484b57.png)
 
 
 ## Come puoi farci avere questi file?
@@ -58,7 +58,7 @@ Una volta scelta l'Università di Verona, potrai accedere al servizio inserendo 
 
 Non appena riconosciuto dal sistema potrai, se lo desideri, impostare le poche opzioni offerte a quel punto. Potrai inoltre inserire un tuo messaggio di accompagnamento.
 
-![Figura: impostare le poche modalità di invio (opzionali)](img/imposta_opzioni_invio_facoltative.png)
+![Figura: impostare le poche modalità di invio (opzionali)](https://user-images.githubusercontent.com/40467889/108099950-8b99b600-7085-11eb-9749-e6eeb2bc34d7.png)
 
 Ma la cosa importante a questo punto è che tu abbia cura di inserire nel campo del destinatario la lista di indirizzi mail:
 ```
@@ -71,8 +71,8 @@ Solo dopo avere aggiunto tale allegato potrai accettare i termini di servizio de
 
 Una volta concluso l'invio, cliccando su "I miei trasferimenti" e poi su "Vedi i log di trasferimento" ottieni una schermata analoga alla seguente. Essa ti offre conferma dell'avvenuto invio e potrà in qualche modo consentirti di certificarlo qualora qualcosa dovesse andare storto:
 
-![Figura: schermata che certifica il tuo invio del file tramite Filesender GARR](img/ricevutaGARR_a_studente.png)
+![Figura: schermata che certifica il tuo invio del file tramite Filesender GARR](https://user-images.githubusercontent.com/40467889/108099951-8c324c80-7085-11eb-8840-4849559c7267.png)
 
 Alternativamente, puoi accedere al servizio GARR accedere_a_FilesenderGARR_da_MyUniVR_o_da_moodle da MyUniVR oppure da Moodle:
 
-![Figura: schermata che certifica il tuo invio del file tramite Filesender GARR](img/accedere_a_FilsesenderGARR_da_MyUniVR_o_da_moodle.png)
+![Figura: schermata che certifica il tuo invio del file tramite Filesender GARR](https://user-images.githubusercontent.com/40467889/108099929-85a3d500-7085-11eb-9502-09049ac81a64.png)
