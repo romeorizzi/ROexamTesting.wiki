@@ -1,33 +1,34 @@
 # Introduzione
 
-Questa è la pagina principale di un sistema di pagine Wiki pensate per guidarti nel configurare il tuo PC in modo che su di esso siano installati e funzionino senza conflitti i vari software che ti saranno necessari per partecipare all'esame di Ricerca Operativa. Con queste configurazioni potrai inoltre affrontano già durante il corso quegli esercizi fac-simile di quanto ti troverai davanti all'esame (che siano già stati curati nella loro forma elettronica). La forma elettronica dell'esame è recente (anno 2020, la transizione è stata spinta dalla pandemia in corso) mentre l'[archivio storico di esami scritti](https://www.dropbox.com/sh/2m67bhpo290c179/AAC_2JoDvQMd8EplQ9HxADxHa?dl=0) ricompreso nella sezione [Esami e Voti](http://profs.sci.univr.it/~rrizzi/classes/RO/info_esami/) del [sito del corso](http://profs.sci.univr.it/~rrizzi/classes/RO/index.html) è molto più ampio e ricco di esempi che andremo ad integrare gradualmente (e magari col vostro aiuto).  
+Questa è la pagina principale di un insieme di pagine Wiki pensate appositamente per guidarti nella configurazione del tuo PC, in modo che su di esso siano installati e funzionino senza conflitti i vari software necessari per partecipare all'esame di Ricerca Operativa.
 
-Ma ecco i primi consigli generali (lato formato elettronico degli esercizi, ossia di pertinenza al presente repo) per chi deve seguire il corso di Ricerca Operativa o intende prepararsi all'esame:
+Con queste configurazioni potrai inoltre affrontare, già durante il corso e il tutoraggio, alcuni esercizi fac-simile a quelli che ti troverai davanti all'esame, per cui sia già disponibile una forma elettronica. Infatti, la modalità elettronica dell'esame è recente (i.e., l'inizio della transizione dalla modalità cartacea risale al giugno 2020, cambiamento spinto soprattutto dalla pandemia della COVID-19, al momento ancora in corso).
+
+Puoi comunque consultare l'[archivio storico di esami scritti](https://www.dropbox.com/sh/2m67bhpo290c179/AAC_2JoDvQMd8EplQ9HxADxHa?dl=0), ricompreso nella sezione [Esami e Voti](http://profs.sci.univr.it/~rrizzi/classes/RO/info_esami/) del [sito del corso](http://profs.sci.univr.it/~rrizzi/classes/RO/index.html), che è molto più ampio e ricco di esempi che andremo a integrare gradualmente (e magari anche con il tuo aiuto).  
+
+Ecco i primi consigli generali sulla modalità elettronica degli esercizi (ossia di pertinenza al presente repository) per chi deve seguire il corso di Ricerca Operativa o intende prepararsi all'esame:
 
 <details>
   <summary>Consigli generali per prepararsi all'esame di Ricerca Operativa</summary>
 
-#### A chi segue il corso di Ricerca Operativa o intende prepararsi all'esame consigliamo vivamente di:
+#### A chi segue il corso di Ricerca Operativa o intende prepararsi all'esame raccomandiamo caldamente di:
 
-1. procedere quanto prima a queste installazioni, un processo che a seconda di dove parti potrebbe risultarti anche lungo (ma vorrà dire allora che imparerai un sacco di cose comunque utili e verrai a conoscere degli applicativi di primo ordine);
+1. procedere quanto prima a queste installazioni, processo che in base a dove parti potrebbe risultarti un po' lungo (però vorrà dire che imparerai un sacco di cose comunque utili e verrai a conoscere degli applicativi di primo ordine);
 
 2. verificare il corretto funzionamento dei nostri `Jupyter Notebooks` dentro l'environment che avrai predisposto per l'esame dentro la tua macchina;
 
 3. confrontarti da subito con gli esercizi fac-simile messi a disposizione da questa repo.
-   Vogliamo essere chiari:
-   l'[archivio dei temi cartacei delle edizioni precedenti, con correzioni annesse](http://profs.sci.univr.it/~rrizzi/classes/RO/info_esami/) resta, per estensione oltre che per stabilità, il riferimento più valido per farsi un'idea dell'ampio spettro delle domande che potremmo fare all'esame e delle competenze che potrebbero trovare valorizzazione in punti-voto. Tuttavia, in telematico, cambiano le modalità di interazione sull'esercizio. 
-   Noi speriamo che le commesse possano ora diventare più esplicite, ed è chiaro che questo attiva un processo di evoluzione delle stesse anche ove solo nella forma, quindi è opportuno tu tenga l'occhio a quanto proponiamo in questi esercizi per non trovarti spaesato all'esame.
-   Questa repo andrà arricchendosi via via di esercizi fac-simile per quello che sarà il tuo tema d'esame.
-   Cercheremo inoltre di migliorare mano a mano la qualità delle interazioni possibili. Idealmente, dato che sosterrai l'esame da PC, vorremo giungere a darti a supporto ogni feedback che non risulti spoilerativo del problema, e darti contenimento ogni dove possibile su quale sia la forma opportuna per rispondere alle domande (dai miei maghi Merlino voglio i certificati).
+
+Vogliamo essere chiari: l'[archivio dei temi cartacei delle edizioni precedenti, con correzioni annesse](http://profs.sci.univr.it/~rrizzi/classes/RO/info_esami/) resta, per estensione oltre che per stabilità, il riferimento più valido per farsi un'idea dell'ampio spettro delle domande che potremmo fare all'esame e delle competenze che potrebbero trovare valorizzazione in punti-voto. Tuttavia, in telematico, cambiano le modalità di interazione sull'esercizio. Noi speriamo che le commesse possano ora diventare più esplicite, ed è chiaro che questo attiva un processo di evoluzione delle stesse anche ove solo nella forma, quindi è opportuno tu tenga l'occhio a quanto proponiamo in questi esercizi per non trovarti spaesato all'esame.
+Questa repo andrà arricchendosi via via di esercizi facsimile per quello che sarà il tuo tema d'esame.
+Cercheremo inoltre di migliorare mano a mano la qualità delle interazioni possibili. Idealmente, dato che sosterrai l'esame da PC, vorremo giungere a darti a supporto ogni feedback che non risulti spoilerativo del problema, e darti contenimento ogni dove possibile su quale sia la forma opportuna per rispondere alle domande (dai miei maghi Merlino voglio i certificati).
    
-4. Verifica che le caratteristiche da noi introdotte, da quelle base a quelle interattive (ove presenti) funzionino correttamente sulla tua installazione.
-   In caso contrario segnala ogni malfunzionamento e/o chiedi aiuto.
-   Ti ringraziamo per la tua collaborazione.
+4. Verifica che le caratteristiche da noi introdotte, da quelle base a quelle interattive (ove presenti) funzionino correttamente sulla tua installazione. In caso contrario segnala ogni malfunzionamento e/o chiedi aiuto.
+   
+Ti ringraziamo per la tua collaborazione.
 </details>
-___
 <br><br>
 
-___   
 # Organizzazione della Wiki ROexamTesting
 
 Questa Wiki è organizzata su più pagine come da seguente elenco.
