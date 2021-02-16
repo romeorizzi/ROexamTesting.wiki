@@ -28,7 +28,8 @@ Cercheremo inoltre di migliorare mano a mano la qualità delle interazioni possi
 Ti ringraziamo per la tua collaborazione.
 </details>
 <br>
-___   
+
+___
 # Organizzazione della Wiki ROexamTesting
 
 Questa Wiki è organizzata su più pagine come da seguente elenco.
@@ -179,8 +180,8 @@ ___
 
 Se non vuoi installarti Anaconda perché non hai spazio sul disco, installati allora Miniconda, la sua versione mignon pensata proprio per chi avesse questi problemi. Con essa potrai gestire gli environment conda, che sono quelli che ti consentiranno di meglio isolarti dalle altre installazione sulla tua macchina ma anche di poterti avvalere di ogni package in [SciPy](https://www.scipy.org/install.html), anche quelli con componenti scritte in linguaggi diversi da python. Nel tuo percorso e carriera di matematico potrai trovare facilitazione da queste potenti integrazioni. Ed anche nello svolgimento di alcuni dei nostri esercizi potranno trovare valorizzazione.
 </details>
- ___
 
+___
 2. Installazione di `Jupyter` o `JupyterLab`
 
 <details>
