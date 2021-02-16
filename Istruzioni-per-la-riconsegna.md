@@ -8,7 +8,7 @@ Ora vuoi consegnare: in fondo alla mappa trovi il pulsante `Genera Archivio da c
 
 Cliccando, apparirà il seguente messaggio di avviso:
 
-![Figura: AvvisoGenera](https://user-images.githubusercontent.com/40467889/108099934-88062f00-7085-11eb-8188-4ef80b0373a7.pngg)
+![Figura: AvvisoGenera](https://user-images.githubusercontent.com/40467889/108099934-88062f00-7085-11eb-8188-4ef80b0373a7.png)
 
 il quale ti informerà che è stata generata la cartella `consegna`:
 
@@ -47,11 +47,11 @@ Questo è quanto. Ma se ti abbiamo perso percorriamo ora insieme i passi necessa
 
 Parti caricando lo URL [`https://filesender.garr.it/`](https://filesender.garr.it/)  dentro il tuo browser. Così facendo verrai accolto da una schermata di benvenuto:
 
-![Figura: schermata che certifica il tuo invio del file tramite Filesender GARR](img/benvenuto_in_FilsesenderGARR.png)
+![Figura: schermata che certifica il tuo invio del file tramite Filesender GARR](https://user-images.githubusercontent.com/40467889/108099935-889ec580-7085-11eb-9fcf-8958c271a71e.png)
 
 Premuto il tasto "Accedi" (dove, a seconda di come configurato il tuo locale, potrebbe esserci stato scritto invece "Login"), ti viene chiesto di specificare l'ente consorziato a rete GARR attraverso le cui credenziali autenticarti ed accedere al servizio. Scegli l'Università di Verona.
 
-![Figura: menù da cui scegliere l'Università di Verona come tuo ente certificante](img/scegliere_UniVR.png)
+![Figura: menù da cui scegliere l'Università di Verona come tuo ente certificante](https://user-images.githubusercontent.com/40467889/108099957-8d637980-7085-11eb-95bb-dc9c6f20cff9.png)
 
 
 Una volta scelta l'Università di Verona, potrai accedere al servizio inserendo le tue <b>credenziali GIA</b> esse sono quindi da noi richieste al momento della consegna mentre per poter scaricare il tuo tema individualizzato avrai dovuto utilizzare il link personale che ti avremo fatto avere per mail.
