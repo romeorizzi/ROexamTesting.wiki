@@ -1,10 +1,11 @@
-# Errori comuni e come risolverli
+# Troubleshooting
+Questa guida può aiutarti a risolvere da solo alcuni problemi che potresti incontrare mentre svolgi un esercizio telematico su un Jupyter Notebook.
 
 __Indice__:
 - A) Problemi durante lo svolgimento dell'esercizio
 - B) Problemi con il salvataggio e l'esportazione del foglio in HTML
 
-Se rilevate ulteriori issue non presenti su questo file, segnalateceli (magari allegando uno o più screenshot) mandando un'email agli indirizzi `romeo.rizzi@univr.it, aurora.rossi@studenti.univr.it, alice.raffaele@univr.it`.
+Se rilevi ulteriori issue non presenti su questo file, per favore segnalaceli (magari allegando uno o più screenshot) mandando un'email agli indirizzi `romeo.rizzi@univr.it, aurora.rossi@studenti.univr.it, alice.raffaele@univr.it`. Grazie!
 
 ## A) Problemi all'apertura del foglio
 
