@@ -1,50 +1,47 @@
 # Problemi e conflitti nelle installazioni? Gli environments sono la soluzione. Ma occorre far propria la disciplina del loro utilizzo.
 
-Gli ecosistemi che girano attorno a Python sono una macchina da corsa a motore aperto. Questo può essere eccitante e certo vi è tanta potenza di cui impadronirsi, tanto movimento ed interazione, e tante opportunità di innovazione, collaborazione, e crescita, ma anche tante occasioni per andare a sbattere la testa contro un muro se non si seguono alcune accortezze.
+Gli ecosistemi che girano attorno a Python sono una macchina da corsa a motore aperto. Questo può essere eccitante e certo vi è tanta potenza di cui impadronirsi, tanto movimento e interazione, e tante opportunità di innovazione, collaborazione, e crescita, ma anche tante occasioni per andare a sbattere la testa contro un muro se non si seguono alcune accortezze.
 Il rischio tipico (la peste di Python) è quello di incedere troppo alla leggera quando si deve aggiungere componenti (elementi di libreria detti pacchetti) per poter far girare un software o sistema in cui siamo interessati.
-E' un operazione facilee può essere reaòizzata con uno dei seguenti strumeti:
+E' un operazione facile e può essere realizzata con uno dei seguenti strumenti:
 
-- `conda` (vi suggeriamo questo)
+- `conda` (ti suggeriamo questo)
 
-- `pip` (più generale di conda, bene sapere che esiste, ma non vi è necessario)
+- `pip` (più generale di conda, bene sapere che esiste, ma non è indispensabile)
 
-- `python -m` (in realtà, col paramentro `-m`, python stesso può fare quanto fà pip, e si otterrebbe anche maggiore controllo)
+- `python -m` (in realtà, col paramentro `-m`, python stesso può fare quanto fa pip, e si otterrebbe anche maggiore controllo)
 
-Impareremo ad usare questi comandi (anzi, solo `conda`, tanto ci basta ai nostri scopi ed i concetti sottostanti che quì ci preme tu acquisisca sono gli stessi) per portare a casa il nostro obiettivo (far girare in modo sicuro gli esami di Ricerca Operativa senza creare incompatibilità o problemi di versioni in alcun dove della tua macchina; e sapere come si affrontano gli eventuali problemi ove dovessero essere già presenti). Per questo, oltre che dettagliarvi istruzioni passo passo, cercheremo anche di rendervi consapevoli di cosa state facendo e di dove sono i pericoli. Con questa conoscenza, usando la testa, non andrete a farvi male nemmeno con `pip` o `python -m` qualora doveste preferire questi strumenti più ampi per un uso più specifico o di fino.
-Come ulteriore motivazione a proseguire in questa lettura: le cose spiegate quì sono valide anche al di fuori dell'esame di Ricerca Operativa. Sono pervasive a `python` (e in realtà non solo a questo linguaggio).
+Impareremo ad usare questi comandi (anzi, solo `conda`, tanto ci basta ai nostri scopi ed i concetti sottostanti che quì ci preme tu acquisisca sono gli stessi) per portare a casa il nostro obiettivo (ossia, far girare in modo sicuro gli esami di Ricerca Operativa senza creare incompatibilità o problemi di versioni in alcun dove della tua macchina; e sapere come si affrontano gli eventuali problemi ove dovessero essere già presenti).
+
+Per questo, oltre che dettagliarti istruzioni passo passo, cercheremo anche di renderti consapevoli di cosa stai facendo e di dove sono i pericoli. Con questa conoscenza, usando la testa, non andrai a farti male nemmeno con `pip` o `python -m`, qualora dovessi preferire questi strumenti più ampi per un uso più specifico o di fino.
+Come ulteriore motivazione a proseguire in questa lettura: le cose spiegate qui sono valide anche al di fuori dell'esame di Ricerca Operativa. Sono pervasive a `python` (e in realtà non solo a questo linguaggio).
 
 Ecco il punto:
 
-Utilizzare `conda` (oppure `pip`, o quello che preferisci, alla fine la storia è la stessa) per installare un nuovo componente è facile e subito fatto, specie se sei disposto a farlo con qualche martellata (ad esempio con un `sudo pip install`) ma se non usi gli environments comprometterai ben presto la coerenza dei pacchetti scaricati sulla tua macchina.
-Il vero problema è che risulta fin troppo facile scegliere la strada più breve inconsapevoli delle conseguenze, e scavarsi così la fossa predisponendo per conflitti che ti sarà poi faticoso risolvere
-e che potrebbero minare la tua capacità di operare in momenti critici.
+Utilizzare `conda` (oppure `pip`, o quello che preferisci, alla fine la storia è la stessa) per installare un nuovo componente è facile e subito fatto, specie se sei disposto a farlo con qualche martellata (ad esempio con un `sudo pip install`) ma se non usi gli environment comprometterai ben presto la coerenza dei pacchetti scaricati sulla tua macchina.
+Il vero problema è che risulta fin troppo facile scegliere la strada più breve inconsapevoli delle conseguenze, e scavarsi così la fossa predisponendo per conflitti che ti sarà poi faticoso risolvere e che potrebbero minare la tua capacità di operare in momenti critici.
 
-Tutti quando andiamo al supermercato ci facciamo prendere dalla sindrome di riempire il carrello, ed in effetti ci sono così tante librerie belle da sperimentare. Ed è giusto farlo, giusto e possibile provare un pò di tutto, ma con testa.
-Non possiamo buttare tutto insieme alla rinfusa dentro nello stesso carrello perchè si creano delle incompatibilità sicuro come l'olio. Alcuni componenti assumono certe dipendenze, in una ben precisa versione, e anche per il solo fatto che gli aggiorni la versione di quel componente mica è detto che funzionino meglio: no, smettono di funzionare e non sai più come uscirne a risolvere il problema.
-Anzi, se a quel punto perdi la testa e cominci a muoverti senza sapere cosa stai facendo (senza aver capito e fatto tuo quanto stiamo cercando di dirti quì) rischi di introdurre conflitti in circolo così che alla fine nessun software potrà più funzionare, nè i più vecchi nè l'ultimo installato.
-Tienilo ben presente: quando installi qualcosa, e potrebbe anche essere il software migliore e più curato e sicuro di questo mondo, potresti compromettere la precedente installazione di altri software presenti sulla tua macchina. L'introduzione di una cosa nuova manda fuori briscola cose venute prima (se poi fai `sudo` agisci a livello di sistema invece che di utente e potresti compromettere la stessa installazione di sistema di python).
+Tutti quando andiamo al supermercato ci facciamo prendere dalla sindrome di riempire il carrello, ed in effetti ci sono così tante librerie belle da sperimentare. Ed è giusto farlo, giusto e possibile provare un po' di tutto, ma con testa. Non possiamo buttare tutto insieme alla rinfusa dentro lo stesso carrello perché si creano delle incompatibilità sicuro come l'olio. Alcuni componenti assumono certe dipendenze, in una ben precisa versione, e anche per il solo fatto che gli aggiorni la versione di quel componente mica è detto che funzionino meglio: no, smettono di funzionare e non sai più come uscirne a risolvere il problema.
+Anzi, se a quel punto perdi la testa e cominci a muoverti senza sapere cosa stai facendo (senza aver capito e fatto tuo quanto stiamo cercando di dirti qui), rischi di introdurre conflitti in circolo al punto tale che alla fine nessun software potrà più funzionare, né i più vecchi né l'ultimo installato.
+Tienilo ben presente: quando installi qualcosa, e potrebbe anche essere il software migliore e più curato e sicuro di questo mondo, potresti compromettere la precedente installazione di altri software presenti sulla tua macchina. L'introduzione di una cosa nuova potrebbe mandare fuori briscola cose venute prima (se poi fai `sudo` agisci a livello di sistema, invece che di utente, e potresti compromettere la stessa installazione di sistema di Python).
 
-Vi vogliamo tutti in grado di partecipare al beta-testing coi temi fac-simile e poi all'esame,
-dove non vogliamo incontrare intoppi di sorta. Anzi, ci piacerebbe promuovere il brake on through to the other side (https://www.youtube.com/watch?v=-r679Hhs9Zs), dove ci aiutate a migliorare il sistema, i materiali, la documentazione.
-Per non incorrere in problemi di versioni disallineate tra di noi,
-e per non compromettere le installazioni sulla tua macchina,
-ti insegnamo innanzitutto come fare a gestire quelli che sono chiamati gli environments.
+Vogliamo che tu sia in grado di partecipare al beta-testing con temi facsimile e poi all'esame, dove non vogliamo incontrare intoppi di sorta. Anzi, ci piacerebbe promuovere il brake on through to the other side (https://www.youtube.com/watch?v=-r679Hhs9Zs), dove ci aiuteresti a migliorare il sistema, i materiali e la documentazione dall'interno. Per non incorrere in problemi di versioni disallineate tra di noi,
+e per non compromettere le installazioni sulla tua macchina, ti insegniamo innanzitutto come fare a gestire quelli che sono chiamati gli environments.
 
 | <img src="../tree/master/config/img/alert.jpeg" alt="Avviso!" style="width:30px;"/> | Vedi di organizzarti ed essere sistematico nell'uso degli _environments_. |
 | :------------- | -----------: |
 
-L'idea è che ogni volta che vai a fare la spesa ti porti un carrellino nuovo (environment), che usi per metterci dentro tutto quello che serve per quel particolare scopo (ad esempio l'esame di Ricerca Operativa) evitando di compromettere altri sistemi che hai già sulla tua macchina, od altri environment che hai configurato con cura (e magari utilizzi per collaborare ad un progetto su una piattaforma che deve essere comune). Al tempo stesso ti assicurerai in questo modo che anche installazioni future non possano inficiare il tuo environment per l'esame di Ricerca Operativa od altri tuoi progetti.
-Un ultima cosa: usare la testa significa innanzitutto non farsi prendere da sentimenti negativi come lo scoramento od il panico. Sappi al contrario che:
+L'idea è che ogni volta che vai a fare la spesa ti porti un carrellino nuovo (environment), che usi per metterci dentro tutto quello che serve per quel particolare scopo (per esempio, l'esame di Ricerca Operativa) evitando di compromettere altri sistemi che hai già sulla tua macchina, o altri environment che hai configurato con cura (e magari utilizzi per collaborare ad un progetto su una piattaforma che deve essere comune). Al tempo stesso ti assicurerai in questo modo che anche installazioni future non possano inficiare il tuo environment per l'esame di Ricerca Operativa o altri tuoi progetti.
+Un'ultima cosa: usare la testa significa innanzitutto non farsi prendere da sentimenti negativi come lo scoramento od il panico. Sappi al contrario che:
 
-- con questo semplice accorgimento ed attenzione ad usare scrupolosamente gli environments potrai provare tutti i prodotti del supermercato (e per molti ne vale la pena, può esserti anzi necesario) senza correre alcun pericolo. Potrai inoltre collaborare su una base comune con persone che operino da qualunque piattaforma o sistema operativo senza doverti preoccupare troppo di questi aspetti che a rigore dovrebbero essere secondari.
+- con questo semplice accorgimento ed attenzione ad usare scrupolosamente gli environments potrai provare tutti i prodotti del supermercato (e per molti ne vale la pena, può esserti anzi necesario) senza correre alcun pericolo. Potrai inoltre collaborare su una base comune con persone che operino da qualunque piattaforma o sistema operativo senza doverti preoccupare troppo di questi aspetti che a rigore dovrebbero essere secondari;
 
-- se ti ritrovi con una situazione compromessa, potrai sempre ripartire da capo.
+- se ti ritrovi con una situazione compromessa, potrai sempre ripartire da capo;
 
-- per l'esame di Ricerca Operativa ti facciamo noi la lista della spesa (si trova nel file `requirements.txt`) e, a dire il vero, una tale lista della spesa è resa disponibile dalla maggior parte delle librerie serie che hanno delle dipendenze (quindi come usare il file `requirements.txt` è un altra competenza che ti porterai via con la presente lettura).
+- per l'esame di Ricerca Operativa, la lista della spesa è già bella predefinita da noi (si trova nel file `requirements.txt`) e, a dire il vero, una tale lista della spesa è resa disponibile dalla maggior parte delle librerie serie che hanno delle dipendenze (quindi come usare il file `requirements.txt` è un'altra competenza che ti porterai via con la presente lettura).
 
 Abbastanza teoria, passiamo ai fatti.
 
-Ok, facciamo l'ipotesi di usare `conda` (se usi altri sistemi la teoria è la stessa, ossia vedi di fare le cose analoghe a quelle descritte quì).
+Ipotizziamo di usare `conda` (se usi altri sistemi, la teoria è la stessa, ossia puoi fare le cose analoghe a quelle descritte qui di seguito).
 
 
 Lanciando da terminale il comando:
@@ -53,41 +50,38 @@ Lanciando da terminale il comando:
 conda env list
 ```
 
-scopri la lista dei tuoi environment attuali. Se sei utente a rischio probabilmente ne trovi uno solo. Allora questa guida fà proprio per tè, è stata scritta per la tua salvezza.
+puoi scoprire la lista dei tuoi environment attuali. 
 
-Per creare il tuo environment per l'esame di Ricerca Operativa ti consigliamo di lanciare semplicemente:
+Per creare il tuo environment per l'esame di Ricerca Operativa, ti consigliamo di lanciare semplicemente:
 
 ```
 conda create --name ROexam
 ```
 
-Per controllare se ha funzionato lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
-Se è stato aggiunto puoi rimuoverlo, e sarà come se non fosse mai stato creato:
+Per controllare se ha funzionato, lista di nuovo i tuoi environment attuali e vedi se è stato aggiunto.
+Se è stato aggiunto ma hai sbagliato qualcosa puoi rimuoverlo, e sarà come se non fosse mai stato creato:
 
 ```
 conda env remove -n ROexam
 ```
 
-Tipicamente ricorrerai a questo comando quando l'environment sarà
-corrotto e vorrai ripristinarlo.
-Dopo averlo distrutto potrai infatti ricrearlo come sopra ed averlo come nuovo.
+Tipicamente ricorrerai a questo comando quando l'environment sarà corrotto e vorrai ripristinarlo.
+Dopo averlo distrutto potrai infatti ricrearlo come sopra e averlo come nuovo.
 
-> :warning: **Non rimuovere un environment quando attivo**: Perchè il comando `conda env remove` vada in porto
-l'environment in questione non deve essere quello attivo in quel momento.
+> :warning: **Non rimuovere un environment quando attivo**: Perché il comando `conda env remove` vada in porto, l'environment in questione non deve essere quello attivo in quel momento.
 
 > :warning: **Se operi su Windows**: Purtroppo il comando `conda env remove` non è implementato correttamente su Windows e nel momento della rimozione dell'ambiente non viene cancellata la cartella legata all'env. Successivamente, ricreando l'ambiente con lo stesso nome, si andrà incontro ad antipatici malfunzionamenti. Per rimediare a questo pasticcio, se operi su Windows, ricordati di rimuovere tu a mano la cartella `C:\Users\nome_utente\anaconda3\envs\nome_environment_rimosso`. Solo dopo aver fatto questo si può ricreare l'ambiente e l'installazione procederà pulita.
 
 
 Una volta che hai l'environment a disposizione devi solo installarci quei pacchetti che ti servono ed utilizzarlo.
-Ricordati però di attivarlo ogni volta che vuoi operare con esso,
-altrimenti installerai pacchetti al di fuori di esso (perdi il vantaggio di proteggere quanto al suo esterno) o i comandi che lancerai per gli utilizzi che ti prefiggi non potranno essere portati a segno. 
-Da terminale l'attivazione si fà con:
+Ricordati però di attivarlo ogni volta che vuoi operare con esso, altrimenti installerai pacchetti al di fuori di esso (perdi il vantaggio di proteggere quanto al suo esterno) o i comandi che lancerai per gli utilizzi che ti prefiggi non potranno essere portati a segno. 
+Da terminale l'attivazione si fa con:
 
 ```
 conda activate ROexam
 ```
 
-Vedi come cambia il prompt? Serve perchè tu abbia sempre presente da che environment tu lanci i tuoi comandi ed applicazioni. Facci quindi attenzione.
+Vedi come cambia il prompt? Serve affinché tu abbia sempre presente da quale environment lanci i tuoi comandi e le applicazioni. Facci quindi attenzione.
 
 L'attivazione e selezione di un particolare environment può anche essere fatta da dentro `Jupyter`, in particolare se utilizzi `JupyterLab` (interfaccia più evoluta per i Jupyter Notebooks che ti consigliamo di utilizzare non appena avrai acquisito una comprensione base di cosa siano i Jupyter Notebooks) e, in modo ancora più agevole, da dentro `Anaconda`.
 Di fatto ti consigliamo di utilizzare o il terminale o `Anaconda`, da `Jupyter` le cose non sono sempre quelle che sembrano.
@@ -97,7 +91,7 @@ Se utilizzi Windows, la questione è un pò diversa ti rimando alla sezione in c
 
 Consigliamo di utilizzare `pip` per l'installazione dei pacchetti.
 Puoi sicuramente installare i pacchetti uno per uno ma risulta più veloce e pratico avvalersi della lista della spesa:
-nel caso del nostro sistema per l'esame, portati nella cartella `ROexam/config/` dove avrai clonato il file `requirenments.txt` e lancia il comando:
+nel caso del nostro sistema per l'esame, portati nella cartella `ROexam/config/` dove avrai clonato il file `requirements.txt` e lancia il comando:
 
 ```bash
 pip install --ignore-installed -r requirements.txt
@@ -162,18 +156,16 @@ Eccoci cioè di nuovo alla cassa col nostro bel carrellino della spesa (nel file
 Proceed ([y]/n)?
 ```
 
-gli dico di sì felice come una pasqua, sicuro che tanto tutta questa roba finirà dentro un environment ben isolato, di nome `ROexam`, e che sarà contenuta lì dentro come dentro in una bolla, non potrà mettere fuori fase altre bolle (sorry, environments; scusate, carrelli della spesa) e che potrò sempre chiedere la cancellazione di questa bolla (con disinstallazione automatica di tutto quanto contiene, dato che, anche a livello di file system, è di fatto contenuto entro essa) e con la possibilità di rifarla da zero se per caso l'avevo sporcata con qualche installazione sbagliata (perchè magari mi ero dimenticato di attivare e portarmi nel giusto environment prima di aggiungere packages, oppure semplicemente perchè avevo voluto sperimentare l'aggiunta di un nuovo componente per rendere più intriganti i temi di Ricerca Operativa e/o contribuire in qualche modo al progetto (brake on through, brake on through, yeah)).
+gli dico di sì, sicuro che tanto tutto finirà dentro un environment ben isolato di nome `ROexam`, e che sarà contenuto lì dentro come in una bolla, non potrà mettere fuori fase altre bolle (sorry, environments; scusate, carrelli della spesa) e che potrò sempre chiedere la cancellazione di questa bolla (con disinstallazione automatica di tutto quanto contiene, dato che, anche a livello di file system, è di fatto contenuto entro essa) e con la possibilità di rifarla da zero se per caso l'avevo sporcata con qualche installazione sbagliata (perché magari mi ero dimenticato di attivare e portarmi nel giusto environment prima di aggiungere packages, oppure semplicemente perché avevo voluto sperimentare l'aggiunta di un nuovo componente per rendere più intriganti i temi di Ricerca Operativa e/o contribuire in qualche modo al progetto (brake on through, brake on through, yeah)).
 
-Vogliamo pertanto approfondire su questa possiiltà di ampliare ulteriormente (installarci ulteriori pacchetti per sperimentare) l'environment.
-Cosa devi fare per prima cosa?
-Devi prima assicurarti che sia attivo da dove stai lavorando,
-in caso contrario devi innanzittutto attivarlo con:
+Vogliamo pertanto approfondire su questa possibilità di ampliare ulteriormente (i.e., installarci ulteriori pacchetti per sperimentare) l'environment. Cosa devi fare per prima cosa?
+Devi prima assicurarti che sia attivo da dove stai lavorando, in caso contrario devi innanzittutto attivarlo con:
 
 ```
 conda activate ROexam
 ```
 Hai capito giusto: possiamo anche aggiungere altri pacchetti dentro questo environment, ossia espandere questa bolla.
-Se la nuova bolla ci piace possiamo anche decidere di trasformarla nella lista della spesa di cosa serva per costruirne una uguale per poterla riprisitinare rapidamente in futuro o condividerla con altri o magari anche suggerire di renderla parte del progetto con una pull request al repo git.
+Se la nuova bolla ci piace, possiamo anche decidere di trasformarla nella lista della spesa di cosa serva per costruirne una uguale per poterla ripristinare rapidamente in futuro o condividerla con altri o magari anche suggerire di renderla parte del progetto con una pull request al repo git.
 
 ```
 conda list -e > requirements.txt
@@ -187,7 +179,6 @@ pip freeze > requirements.txt
 
 
 Alcune pagine con spiegazioni correlate:
-
 
 - [Managing Conda Environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 
