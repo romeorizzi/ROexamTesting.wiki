@@ -27,8 +27,8 @@ Cercheremo inoltre di migliorare mano a mano la qualità delle interazioni possi
    
 Ti ringraziamo per la tua collaborazione.
 </details>
-<br><br>
-
+<br>
+___   
 # Organizzazione della Wiki ROexamTesting
 
 Questa Wiki è organizzata su più pagine come da seguente elenco.
@@ -121,39 +121,46 @@ git pull
 da una qualsiasi directory del repo. Se hai sovrascritto alcuni file (situazione che si presenterà soventemente poichè avrai magari lavorato a degli esercizi, e comunque l'applicazione Jupyter Notebook tende a modificare di suo i file su cui la chiami) allora verranno segnalati dei conflitti. Questo impedirà il downloading dei nuovi contenuti (altrimenti le tue modifiche andrebbero perse). Se ti trovi bloccato in questa situazione e non vuoi cancellare i tuoi file per poter effettuare il pull della versione ufficiale corrente del repo, puoi allora semplicemente spostare i file da te modificati in un altro folder, oppure rinominarli con nomi nuovi in modo che il conflitto (il rischio che del lavoro fatto vada perso) sia risolto.        
 
 </details>
-___
 
 ___
 # Lista delle installazioni da compiere
 
-## Presequisiti
+## Prerequisiti
 
 <strong>Opzionale ma caldamente consigliato:</strong> 
 
-> avere git e il terminale
+> Avere `git` e il terminale
 
-Se non li hai vedi sopra sul come e perché procurarteli.
+Se non li hai, vedi sopra sul come e perché procurarteli.
 
 <strong>Non procedere senza:</strong> 
 
-> Avere idea di come si utilizzino gli environment conda e a cosa servano:
+> Avere idea di come si utilizzino gli environment `conda` e a cosa servano:
 <details><summary>Cosa devi sapere prima di installare i seguenti software e pacchetti</summary>
-La prima cosa che ti chiediamo di fare è comprendere perché l'installazione di pacchetti software è operazione che va fatta con criterio. Fortunatamente pochi e semplici concetti e le conseguenti attenzioni ti eviteranno ogni problema.
+La prima cosa che ti chiediamo di fare è comprendere perché l'installazione di pacchetti software è operazione che va fatta con criterio. Fortunatamente, sono necessari pochi e semplici concetti e le conseguenti attenzioni ti eviteranno ogni problema.
 
 <details>
-  <summary>Cosa devi sapere prima di installare pacchetti</summary>
+  <summary>Cosa devi sapere prima di installare i pacchetti</summary>
 
- Quando i software erano pochi non servivano grandi attenzioni, ma poi la complessità è esplosa. Inizialmente si è rimasti un pò impreparati e ci sono stati degli anni di confusione, ma poi vari tipi di soluzione sono emersi e sono andati a configurarsi. Quì ci interessano solo quelle soluzioni che possano funzionare, e senza grandi differenze tra una piattaforma e l'altra (Linux, Mac, o Windows). Ci limitiamo inoltre a soluzioni leggere (non virtual machines e nemmeno containers) e universalmente accessibili dal singolo senza vincolarsi. In particolare non vogliamo forzare hosting di servizi nel cloud (anche ove fossero oggi gratuitamente disponibili ma senza garanzie per il futuro). Reputiamo inoltre importante che le cose possano sempre girare ed essere sperimentate sulla vostra macchina, anche ove isolata.
+ Quando i software erano pochi non servivano grandi attenzioni, tuttavia la complessità è poi esplosa. Inizialmente si è rimasti un pò impreparati e ci sono stati degli anni di confusione, ma poi vari tipi di soluzioni sono emersi e sono andati a configurarsi.
 
- Stiamo quindi parlando di singoli software, ma articolati in ecosistemi di pacchetti. Specie nel mondo python, la ragione per cui ben presto sorgono insanabili conflitti se installiamo più software alla leggera è la seguente:
+Qui ci interessano solo quelle soluzioni che possano funzionare senza grandi differenze tra una piattaforma e l'altra (Linux, Mac, o Windows). Ci limitiamo inoltre a soluzioni leggere (non virtual machines e nemmeno containers) e universalmente accessibili dal singolo senza vincolarsi. In particolare, non vogliamo forzare hosting di servizi nel cloud (anche ove fossero oggi gratuitamente disponibili ma senza garanzie per il futuro). Reputiamo inoltre importante che le cose possano sempre girare ed essere sperimentate sulla tua macchina, anche ove isolata.
+
+ Stiamo quindi parlando di singoli software, ma articolati in ecosistemi di pacchetti. Specie nel mondo Python, la ragione semplificata per cui ben presto sorgono insanabili conflitti se installiamo più software è la seguente:
     vari software poggiano su una moltitudine di pacchetti, e più software diversi possono includere lo stesso pacchetto. I vari pacchetti possono avere tante versioni diverse e software diversi sono stati realizzati e funzionano con una certa impronta di versioni di pacchetti e non con altre. Pertanto, quando installi in modo non attento un nuovo software, lui si porta dietro i suoi pacchetti e li sovrascrive su quelli di altri software che, di conseguenza, smettono di funzionare.
-    La situazione si complica presto a tal punto che devi reinstallare ogni cosa da zero.  
+    La situazione si complica presto a tal punto che dovresti re-installare ogni cosa da zero.  
 
-La risposta a questo grave problema (chiamato la peste di python ma ben presto emerso anche negli altri ecosistemi di pacchetti) viene con gli environment.
-Un environment è una bolla protetta e separata entro la quale effettuare le varie installazioni relative ad uno stesso progetto o software. I pacchetti installati in tale bolla non andranno a sovrascrivere quelli in altre bolle.
-Ci sono vari gestori di pacchetti (tra questi `pip` è forse il più noto nel mondo python, ma esso è appunto specifico a python) ed essi consentono la creazione di environment oltre che l'installazione e disinstallazione di pacchetti entro l'environment corrente. Pertanto, quello cui devi abituarti a prestare attenzione è quindi quale sia il tuo environment corrente, con questo non dovrebbero più succederti brutte cose. 
-Oggigiorno abbiamo anche grandi distribuzioni di vari software e librerie che possono essere stati scritti anche in linguaggi di programmazione diversi. Come matematici guardiamo con un certo interesse a SciPy, che contiene una vastità enorme di soluzioni che, per ragioni di efficienza oltre che storiche, sono scritte nei più disparati linguaggi di programmazione. Serve quindi un gestore di pacchetti ed un sistema di environments che non sia specifico ad un singolo linguaggio (come pip per python) ma generico. La nostra scelta con questo progetto è pertanto di usare gli environments conda e conda come gestore di pacchetti.
-Conda viene offerto in due distribuzioni: una si chiama miniconda e praticamente contiene il package manager conda più un numero ristrettissimo di software e pacchetti di base, ogni altro software dovresti andarlo ad aggiungere separatamente tramite lo strumento conda. L'altra si chiama Anaconda ed oltre a conda offre una grande quantità di software compatibili che sostanzialmente gira su una stessa impronta di pacchetti. Di questi noi ne useremo solo alcuni ma, se non hai problemi di spazio, praticità suggerisce fortemente di installarsi Anaconda (e, anche se non è tutto open source, ti potrà valere la pena esplorarlo). Utilizzeremo poi conda solo per installare i pochi pacchetti aggiuntivi più specifici al progetto.   
+La risposta a questo grave problema (chiamato `la peste di Python`, ma ben presto emerso anche negli altri ecosistemi di pacchetti) viene con gli `environment`.
+Un __environment__ è una bolla protetta e separata entro la quale effettuare le varie installazioni relative a uno stesso progetto o software. I pacchetti installati in tale bolla non andranno a sovrascrivere quelli in altre bolle.
+
+Ci sono vari gestori di pacchetti (tra questi `pip` è forse il più noto nel mondo python, ma esso è appunto specifico a Python) ed essi consentono la creazione di environment oltre che l'installazione e disinstallazione di pacchetti entro l'environment corrente. Pertanto, quello cui devi abituarti a prestare attenzione è quindi quale sia il tuo environment corrente.
+
+Oggigiorno abbiamo anche grandi distribuzioni di vari software e librerie che possono essere stati scritti anche in linguaggi di programmazione diversi. Come matematici, guardiamo con un certo interesse a SciPy, che contiene una vastità enorme di soluzioni che, per ragioni di efficienza oltre che storiche, sono scritte nei più disparati linguaggi di programmazione. Serve quindi un gestore di pacchetti e un sistema di environments che non sia specifico ad un singolo linguaggio (come pip per Python) ma generico.
+
+La nostra scelta con questo progetto è pertanto di usare gli environments `conda` e `conda` come gestore di pacchetti.
+`conda` è offerto in due distribuzioni:
+1. una si chiama `miniconda` e praticamente contiene il package manager `conda`, più un numero ristrettissimo di software e pacchetti di base, ogni altro software dovresti andarlo ad aggiungere separatamente tramite lo strumento `conda`;
+2. l'altra si chiama `Anaconda` e, oltre a `conda`, offre una grande quantità di software compatibili che sostanzialmente gira su una stessa impronta di pacchetti. Di questi noi ne useremo solo alcuni ma, se non hai problemi di spazio, praticità suggerisce fortemente di installarsi Anaconda (e, anche se non è tutto open source, ti potrà valere la pena esplorarlo). Utilizzeremo poi conda solo per installare i pochi pacchetti aggiuntivi più specifici al progetto.   
 
 Per sapere di più su come si crea un environment, su come ci si sposta da un environment all'altro, e su come si installano pacchetti entro un environment, ti rimandiamo alla pagina [Utilizzare gli environments (concetti e strumenti salvavita)](https://github.com/romeorizzi/ROexamTesting/wiki/Utilizzare-gli-environments) della presente Wiki.
 </details>
