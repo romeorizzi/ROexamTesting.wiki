@@ -11,7 +11,7 @@ Se rilevi ulteriori issue non presenti su questo file, per favore segnalaceli (m
 
 1. __Trust Notebook__: all'apertura del foglio Jupyter potrebbe comparirvi il seguente messaggio:
 
-![Figura: TrustNotebook](img/TrustNotebook.png)
+![Figura: TrustNotebook](https://user-images.githubusercontent.com/40467889/108099052-69536880-7084-11eb-8aef-cb178e72b0cd.png)
 
 Cliccando su `Trust notebook`, apparirà un altro messaggio:
 
