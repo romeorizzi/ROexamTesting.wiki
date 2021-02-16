@@ -1,4 +1,4 @@
-# Introduzione
+# Introduzione (marzo 2021)
 
 Questa è la pagina principale di un insieme di pagine Wiki pensate appositamente per guidarti nella configurazione del tuo PC, in modo che su di esso siano installati e funzionino senza conflitti i vari software necessari per partecipare all'esame di Ricerca Operativa.
 
@@ -43,9 +43,9 @@ Questa Wiki è organizzata su più pagine come da seguente elenco.
 
 - [Guida alle installazioni su Windows senza terminale (da tenere come seconda scelta)](https://github.com/romeorizzi/ROexamTesting/wiki/Guida-alle-installazioni-su-Windows-senza-terminale)
 
-Sei sulla pagina Home della presente Wiki (che infatti appare in bold). L'[indice della presente pagina](#indice-di-questa-pagina) è in calce al documento.
+Sei sulla pagina Home della presente Wiki (che infatti appare in <b>grassetto</b>). L'[indice della presente pagina](#indice-di-questa-pagina) è in calce al documento.
 ___   
-# Chiedere Aiuto e Segnalazione di Problemi
+# Chiedere aiuto e segnalazione di problemi
 
 Se incontri delle difficoltà nell'installazione, o rilevi un problema nell'utilizzo dei notebooks con gli esercizi, o dei malfunzionamenti nel sistema sviluppato per l'esame, o semplicemente ti serve aiuto, scrivi direttamente nel gruppo Telegram dei beta-tester, a cui puoi auto-iscriverti al link:
 
@@ -53,68 +53,72 @@ Se incontri delle difficoltà nell'installazione, o rilevi un problema nell'util
    https://t.me/joinchat/EDaVmBl39deQMumY7g8U8w
 ```
 
-Il canale Telegram è perfetto specie per le richieste di aiuto, dove potremo essere più pronti a rispondere ed avremo anche un contatto diretto e, se del caso, l'aiuto potrà divenire subito individuale.
-Per domande che riguardino il come si affronta un esercizio al di là di quanto concerne questa sperimentazione (ad esempio su esercizi in temi prima del 2020) sarà invece preferibile utilizzare il canale Telegram del corso.
+Il gruppo Telegram è perfetto soprattutto per le richieste di aiuto, dove potremo essere più pronti a rispondere e avremo anche un contatto diretto e, se del caso, l'aiuto potrà divenire subito individuale.
 
-In alternativa, sei incoraggiato ad utilizzare i meccanismi predisposti da GitHub per facilitare la collaborazione:
-   apri una issue nel repo per richiedere le nostre correzioni od integrazioni (vedi la tag "Issues" in cima a questa pagina di GitHub).
-   Se conosci GitHub o ti affascina il mondo dei progetti  open o condivisi, un passo ulteriore sul piano collaborativo: fai un fork dove proponi le tue correzioni, migliorie, od aggiunte, ed inserisci una pull request per il deployment del tuo contributo.
+Per domande che riguardino il come si affronta un esercizio (al di là di quanto concerne questa sperimentazione, per esempio su esercizi in temi prima del 2020), sarà invece preferibile utilizzare il gruppo Telegram del corso:
+
+```
+   https://t.me/RicercaOperativa2021
+```
+
+In alternativa, sei incoraggiato a utilizzare i meccanismi predisposti da GitHub per facilitare la collaborazione: puoi aprire una _issue_ nel repo per richiedere le nostre correzioni o integrazioni (vedi la tag "Issues" in cima a questa pagina di GitHub).
+   Se conosci GitHub o ti affascina il mondo dei progetti open o condivisi, puoi fare un passo ulteriore sul piano collaborativo: fai un fork dove proponi le tue correzioni, migliorie o aggiunte, e inserisci una pull request per il deployment del tuo contributo.
    Attraverso queste modalità potrai anche contribuire a configurare quello che potrà essere l'ambiente entro il quale sarai chiamato ad operare all'esame.
-   Ad ogni modo, prenderemo in considerazione anche semplici idee e spunti che dovessero venirvi in mente nella fatica del lavoro dalla vostra parte del muro (ma se ci aiuti tu nel realizzarle sarai allora sicuro che riusciremo a farti avere quanto più ti piacerebbe). 
+   A ogni modo, prenderemo in considerazione anche semplici idee e spunti che dovessero venirti in mente nella fatica del lavoro dalla vostra parte del muro (ma se ci aiuti tu nel realizzarle, sarai allora sicuro che riusciremo a farti avere quanto più ti piacerebbe). 
 In ogni caso, _vi ringraziamo per ogni spunto, feedback, o richiesta di aiuto_.
 
-___
+___  
 # Utile inquadramento prima di partire ad installare
 
-Ti chiederemo di installarti diverse componenti. Se questo potrà apparirti noioso ecco due grandi benefit aggiuntivi a questo lavoro:
+Ti chiederemo di installarti diverse componenti. Se questo potrà apparirti noioso, ecco due grandi benefit aggiuntivi a questo lavoro:
 
-1. cercheremo di essere chiari non solo sui singoli passi da compiere ma anche su quanto li motiva. Questo percorso potrà quindi facilitare ogni tua futura installazione di pacchetti software sulla tua macchina e nella gestione corretta del tuo sistema. Ti aprirà inoltre la possibilità di gestire progetti condivisi. Potrai meglio accedere al mondo dell'open source, sia come mero fruitore di soluzioni e proposte, che integrandoti ad esso in ruoli anche più attivi.
+1. cercheremo di essere chiari non solo sui singoli passi da compiere ma anche su quanto li motiva. Questo percorso potrà quindi facilitare ogni tua futura installazione di pacchetti software sulla tua macchina e nella gestione corretta del tuo sistema. Ti aprirà inoltre la possibilità di gestire progetti condivisi. Potrai meglio accedere al mondo dell'open source, sia come mero fruitore di soluzioni e proposte, sia integrandoti a esso in ruoli anche più attivi.
 
-2. i software che installerai sono strumenti robusti ed importanti che danno forma al mondo attuale delle tecnologie informatiche e delle comunità che ruotano attorno ad alcune di esse. Venire a conoscere questi strumenti base è alfabetizzazione che potrà avviare processi di emancipazione.  
+2. i software che installerai sono strumenti robusti e importanti che danno forma al mondo attuale delle tecnologie informatiche e delle comunità che ruotano attorno ad alcune di esse. Venire a conoscere questi strumenti base è alfabetizzazione che potrà avviare processi di emancipazione.  
 
-Il primo consiglio è di installarti git. Se sei su Windows (ossia se già non lo hai nativamente) ti consigliamo convintamente di approfittare di questa occasione anche per installarti un terminale. Se sei su Mac o Linux, di sicuro avrai già il terminale con l'interprete bash, ma è possibile che anche git si trovi già preinstallato. Ma hai idea di cosa questo importante strumento possa fare per tè?
+Il primo consiglio è di installarti `git`. Se sei su Windows (ossia se già non lo hai nativamente), ti consigliamo fortemente di approfittare di questa occasione anche per installarti un terminale. Se sei su Mac o Linux, di sicuro avrai già il terminale con l'interprete bash, quindi è possibile che anche `git` si trovi già preinstallato, ma hai idea di cosa questo importante strumento possa fare per te?
 Anche solo questo offre un'ottima ragione per leggere le seguenti spiegazioni. Come sempre, chi non ha problemi con l'inglese può avere accesso a riferimenti migliori. 
 <details><summary><strong>The how and why to get git and its power</strong></summary>
 
-Whatever is your platform (Linux, Mac, Windows, ...) the [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) of the [Git Community](https://git-scm.com/community) will give you the best updated instructions on how to install this game changer on your machine. If your are a Windows user, we limit ourselves to remark their suggestions ("We’ll learn more about those things a little later, but suffice it to say they’re things you want.") to get the command line version of git as well as the GUI.
+Whatever your platform (Linux, Mac, Windows, etc.), the [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) of the [Git Community](https://git-scm.com/community) will give you the best updated instructions on how to install this game changer on your machine. If you are a Windows user, we limit ourselves to remark their suggestion ("We’ll learn more about those things a little later, but suffice it to say they’re things you want.") to get the command-line version of git as well as the GUI.
 
-Even if you do not make any other more advanced use of git, having it installed will simplify other steps in the installation process to follow and, more importantly, will allow you to better connect to the repos with the exercises or other repos of softwares that you actually use. Even if you do not intend to contribute to their ongoing development, this means that it will be easy for you to maintain updated your local version of their contents and get the new exercises and features currently under development. To get the updates just launch the command
+Even if you do not make any other more advanced use of `git`, having it installed will simplify other steps in the installation process to follow and, more importantly, will allow you to better connect to the repos with the exercises or other repos of softwares that you actually use. Even if you do not intend to contribute to their ongoing development, this means that it will be easy for you to maintain updated your local version of their contents and get the new exercises and features currently under development. To get the updates, just launch the command
 
 ```t
 git pull
 ```
-from any directory of the repo. (In case you have overwritten some files of the repo then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.)        
+from any directory of the repo. In case you have overwritten some files of the repo, then a conflict arises. This prevents the downloading of the new content (otherwise your modifications will go lost). If you are stucked in this situation and do not want to delete your modified files before pulling the official version of the repo, then you can simply move your modified files to some other folder or rename them with new names so that the conflict (the risk of loosing work you have done) will be resolved.       
 
-However, we also advise you to get at least a rough idea of what git has to offer you. Again, the [Documentation page of the Git community](https://git-scm.com/doc) is an ideal place where to get directions.
+Anyway, we also advise you to get at least a rough idea of what `git` has to offer you. Again, the [Documentation page of the Git community](https://git-scm.com/doc) is an ideal place where to get directions.
 
-The main reasons for you to get into `git` are: not only `git` offers you important facilities (free and robust) like backups and working directories that you can in simplicity share among your devices, and powerful and intrinsically safe time machines over them and on your work, but it offers you the means to share and collaborate on your projects and, in fact, it is the portal to the world of open source projects (git was designed by Linus Torvalds in order to scale up its projects concerning the development of the Linux operating system to a wide collaborative dimension).
-What in this repo is open source software.
+The main reasons for you to get into `git` are the following: not only `git` offers you important (free and robust) facilities, such as backups and working directories (that you can in simplicity share among your devices) and powerful and intrinsically safe time-machines over them and on your work, but it also allows you to share and collaborate on your projects and, in fact, it is the portal to the world of open source projects (`git` was designed by Linus Torvalds in order to scale up its projects concerning the development of the Linux operating system to a wide collaborative dimension).
+Everything in this repo is open source software.
 </details> 
 
 <details>
-  <summary><strong>Come e perché installarsi il gioiello git</strong></summary>
+  <summary><strong>Come e perché installarsi il gioiello `git`</strong></summary>
 
    <strong>Come</strong>
 
-   A prescindere dalla tua piattaforma (Linux, Mac, Windows, ...) la pagina [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) della [Git Community](https://git-scm.com/community) ti darà le migliori ed aggiornate istruzioni su come installare git sulla tua macchina. Se sei su Windows, rimarchiamo il loro suggerimento ("We’ll learn more about those things a little later, but suffice it to say they’re things you want.") di installarti il bundle che include la shell e la versione command line di git, oltre che alle utilities che offrono una GUI.
+   A prescindere dalla tua piattaforma (Linux, Mac, Windows, etc.), la pagina [Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) della [Git Community](https://git-scm.com/community) ti darà le migliori e aggiornate istruzioni su come installare `git` sulla tua macchina. Se sei su Windows, rimarchiamo il loro suggerimento ("We’ll learn more about those things a little later, but suffice it to say they’re things you want.") di installarti il bundle che include la shell e la versione command-line di git, oltre alle utilities che offrono una GUI.
 
-   Le migliori istruzioni sono sempre quelle ufficiali, ma se preferisci l'italiano puoi seguire le [Istruzioni per installare git sulla tua macchina offerte dal sito HTML.it](https://www.html.it/pag/53180/installazione-di-git/)
+   Le migliori indicazioni sono sempre quelle ufficiali, ma se preferisci l'italiano puoi seguire le [Istruzioni per installare git sulla tua macchina offerte dal sito HTML.it](https://www.html.it/pag/53180/installazione-di-git/)
 
    Se sei su Windows, un punto importante da tenere presente nell'installazione è il seguente: è unanime il consenso che **se ti installi `git` su Windows ti convenga scegliere l'installazione che ti offre di avere anche un terminale nello stesso bundle**.
-   Se `git` ti fa paura per via che viene spesso associato all'uso del terminale e tutto questo ti sà di fetish e di retrò (quanto ti sbagli), non ci sentiamo il cuore di nasconderti che l'installazione che include il terminale ricomprende anche le interfacce grafiche che consentono l'uso di git senza passare per il terminale. Altre applicazioni di questo tipo, come ad esempio `gitcraken`, potranno essere installate separatamente e successivamente se la prima installazione di `git` sarà stata quella completa.
-	Non sottaciamo comunque i vantaggi che vengono con l'uso del terminale, sia in gnerale, che nel nostro contesto.
+   Se `git` ti fa paura, per via del fatto che viene spesso associato all'uso del terminale e tutto questo ti sa di fetish e di retrò (quanto ti sbagli), non ci sentiamo il cuore di nasconderti che l'installazione che include il terminale ricomprende anche le interfacce grafiche che consentono l'uso di `git` senza passare per il terminale. Altre applicazioni di questo tipo, come ad esempio `gitcraken`, potranno essere installate separatamente e successivamente se la prima installazione di `git` sarà stata quella completa.
+	Non nascondiamo comunque i vantaggi che vengono con l'uso del terminale, sia in generale sia nel nostro contesto.
 
    <strong>Perché</strong>
 
 
-   Come già sai, le cose davvero importanti sono gratuite. Fortunatamente, non sarebbe possibile altrimenti. Sfortunatamente, non sempre sappiamo quali esse siano.
-   In git trovi uno strumento gratuito ed open source che, se verrai a conoscerlo, risolve nel modo più semplice e potente molti problemi che potresti altrimenti aver subito nella gestione e condivisione dei tuoi file e progetti (backup, mantenere un'unica versione delle tue cose benché su macchine diverse, time machine, sharing, collaborazione su progetti).
-   Anche se tu non dovessi fare altri usi di git, averlo installato potrà semplificare i passi successivi della presente installazione anche perché facilita l'aggiornamento dei contenuti. Infatti, cosa forse più importante per gli scopi qui di pertinenza, git ti consentirà di meglio connetterti coi repo degli esercizi od altri repo di software che magari già usi. Anche se non intendi contribuire al loro sviluppo, ciò significa che ti sarà sempre agevole assicurarti che stai lavorando con l'ultima versione o aggiornarla per ottenere gli ultimi esercizi in vista del tema o le ultime features in continuo sviluppo. Per aggiornare ti basta immettere il comando
+   Come già saprai, le cose davvero importanti sono gratuite. Fortunatamente, non sarebbe possibile altrimenti. Sfortunatamente, non sempre sappiamo quali esse siano.
+   In `git` trovi uno strumento gratuito e open source che, se verrai a conoscerlo, risolve nel modo più semplice e potente molti problemi che potresti altrimenti avere subito nella gestione e condivisione dei tuoi file e progetti (per esempio il backup, mantenere un'unica versione delle tue cose benché su macchine diverse, time machine, sharing, collaborazione su progetti).
+   Anche se tu non dovessi fare altri usi di `git`, averlo installato potrà semplificare i passi successivi della presente installazione anche perché facilita l'aggiornamento dei contenuti. Infatti, cosa forse più importante per gli scopi qui di pertinenza, `git` ti consentirà di meglio connetterti coi repo degli esercizi o ad altri repo di software che magari già usi. Anche se non intendi contribuire al loro sviluppo, ciò significa che ti sarà sempre agevole assicurarti che stai lavorando con l'ultima versione o aggiornarla per ottenere gli ultimi esercizi in vista del tema o le ultime features in continuo sviluppo. Per aggiornare, ti basta immettere il comando
 
 ```t
 git pull
 ```
-da una qualsiasi directory del repo. Se hai sovrascritto alcuni file (situazione che si presenterà soventemente poichè avrai magari lavorato a degli esercizi, e comunque l'applicazione Jupyter Notebook tende a modificare di suo i file su cui la chiami) allora verranno segnalati dei conflitti. Questo impedirà il downloading dei nuovi contenuti (altrimenti le tue modifiche andrebbero perse). Se ti trovi bloccato in questa situazione e non vuoi cancellare i tuoi file per poter effettuare il pull della versione ufficiale corrente del repo, puoi allora semplicemente spostare i file da tè modificati in un altro folder, oppure rinominarli con nomi nuovi in modo che il conflitto (il rischio che del lavoro fatto vada perso) sia risolto.        
+da una qualsiasi directory del repo. Se hai sovrascritto alcuni file (situazione che si presenterà soventemente poichè avrai magari lavorato a degli esercizi, e comunque l'applicazione Jupyter Notebook tende a modificare di suo i file su cui la chiami) allora verranno segnalati dei conflitti. Questo impedirà il downloading dei nuovi contenuti (altrimenti le tue modifiche andrebbero perse). Se ti trovi bloccato in questa situazione e non vuoi cancellare i tuoi file per poter effettuare il pull della versione ufficiale corrente del repo, puoi allora semplicemente spostare i file da te modificati in un altro folder, oppure rinominarli con nomi nuovi in modo che il conflitto (il rischio che del lavoro fatto vada perso) sia risolto.        
 
 </details>
 ___
