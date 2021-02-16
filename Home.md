@@ -97,7 +97,7 @@ Everything in this repo is open source software.
 </details> 
 
 <details>
-  <summary><strong>Come e perché installarsi il gioiello `git`</strong></summary>
+  <summary><strong>Come e perché installarsi il gioiello git</strong></summary>
 
    <strong>Come</strong>
 
