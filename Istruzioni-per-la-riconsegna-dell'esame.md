@@ -2,21 +2,29 @@
 
 La mappa ti avrà guidato nel comporre le tue risposte alle varie domande, assicurandosi che ogni materiale prodotto sia stato correttamente collocato entro la cartella del tuo esame in cui hai lavorato e che avevi scaricato ad inizio dell'esame.
 
-Ora vuoi consegnare: in fondo alla mappa trovi il pulsante `Genera Archivio da consegnare`:
+1. Conferma tutti gli esercizi che hai svolto:
+
+![Figura: ConfermaEsercizi](https://user-images.githubusercontent.com/40467889/108347708-20fd8d00-71e1-11eb-9499-ba463b1baa7b.png)
+
+2. Ora vuoi consegnare: in fondo alla mappa trovi il pulsante `Genera Archivio da consegnare`:
 
 ![Figura: GeneraArchivio](https://user-images.githubusercontent.com/40467889/108099949-8b99b600-7085-11eb-8f93-1af03d8ebdf9.png)
 
-Cliccando, apparirà il seguente messaggio di avviso:
+3. Cliccando, apparirà il seguente messaggio di avviso che ti riepiloga gli esercizi che stai consegnando e in quale modalità li hai svolti:
 
-![Figura: AvvisoGenera](https://user-images.githubusercontent.com/40467889/108099934-88062f00-7085-11eb-8188-4ef80b0373a7.png)
+![Figura: AvvisoConferma](https://user-images.githubusercontent.com/40467889/108347713-222eba00-71e1-11eb-9556-bba6c2509ee5.png)
 
-il quale ti informerà che è stata generata la cartella `consegna`:
+4. Una volta confermato, ti apparirà un altro messaggio di avviso:
 
-![Figura: Consegna](https://user-images.githubusercontent.com/40467889/108099938-889ec580-7085-11eb-8546-d3457b092c1b.png)
+![Figura: AvvisoGenera](https://user-images.githubusercontent.com/40467889/108347716-235fe700-71e1-11eb-8211-61f89813b18e.png)
 
-La cartella conterrà due file, un archivio `.zip` e il file `firma_anticipata.txt`:
+il quale ti informerà che è stata generata la cartella `consegna_esameRO-YYYY-MM-DD`:
 
-![Figura: FileCartellaConsegna](https://user-images.githubusercontent.com/40467889/108099944-89cff280-7085-11eb-86fb-3e7745413c64.png)
+![Figura: Consegna](https://user-images.githubusercontent.com/40467889/108348459-1a234a00-71e2-11eb-9006-043ae28623ce.png)
+
+La cartella conterrà tre file: un archivio `.zip`, il file `firma_anticipata.txt` e il file `map_export.txt`:
+
+![Figura: FileCartellaConsegna](https://user-images.githubusercontent.com/40467889/108348680-61a9d600-71e2-11eb-9307-eb922af7ced2.png)
 
 In particolare, `firma_anticipata.txt` riporterà le seguenti indicazioni:
 
