@@ -1,11 +1,6 @@
 # Troubleshooting
 Questa guida può aiutarti a risolvere da solo alcuni problemi che potresti incontrare mentre svolgi un esercizio telematico su un Jupyter Notebook.
 
-__Indice__:
-- A) Problemi durante lo svolgimento dell'esercizio
-- B) Problemi con il salvataggio e l'esportazione del foglio in HTML
-
-Se rilevi ulteriori issue non presenti su questo file, per favore segnalaceli (magari allegando uno o più screenshot) mandando un'email agli indirizzi `romeo.rizzi@univr.it, aurora.rossi@studenti.univr.it, alice.raffaele@univr.it`. Grazie!
 
 <details>
 <summary>A) Problemi all'apertura del foglio</summary>
@@ -66,7 +61,8 @@ Anche in questo caso, scegliendo nel menù Kernel la voce `Restart & Clear Outpu
 
 </details>
 
-## B) Problemi con il salvataggio e l'esportazione del foglio in HTML
+<details>
+<summary>B) Problemi con il salvataggio e l'esportazione del foglio in HTML</summary>
 
 1. __Salva & Esporta__: cliccando sul bottone `Salva & Esporta` per creare la rendition in HTML del foglio Jupyter, su alcuni browser sembra che l'esecuzione della funzione sia errata, perché i messaggi di log appaiono su sfondo rosso, come nell'immagine seguente:
 
@@ -106,3 +102,7 @@ In questo caso, procedere come nel problema 2 della sezione A: inserire una nuov
 ![Figura: JupyterNbExtensions](https://user-images.githubusercontent.com/40467889/108099022-635d8780-7084-11eb-9d95-83bfb45fbe8c.png)
 
 Infine riprovare a esportare il foglio in .html.
+
+</details>
+
+Se rilevi ulteriori issue non presenti su questo file, per favore segnalaceli (magari allegando uno o più screenshot) mandando un'email agli indirizzi `romeo.rizzi@univr.it, aurora.rossi@studenti.univr.it, alice.raffaele@univr.it`. Grazie!
