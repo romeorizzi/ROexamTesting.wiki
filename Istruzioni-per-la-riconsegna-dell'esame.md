@@ -22,7 +22,7 @@ il quale ti informerà che è stata generata la cartella `consegna_esameRO-YYYY-
 
 ![Figura: Consegna](https://user-images.githubusercontent.com/40467889/108348459-1a234a00-71e2-11eb-9006-043ae28623ce.png)
 
-La cartella conterrà tre file: un archivio `.zip`, il file `firma_anticipata.txt` e il file `map_export.txt`:
+5. La cartella conterrà tre file: un archivio `.zip`, il file `firma_anticipata.txt` e il file `map_export.txt`:
 
 ![Figura: FileCartellaConsegna](https://user-images.githubusercontent.com/40467889/108348680-61a9d600-71e2-11eb-9307-eb922af7ced2.png)
 
