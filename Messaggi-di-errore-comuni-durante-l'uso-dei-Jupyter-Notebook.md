@@ -7,7 +7,8 @@ __Indice__:
 
 Se rilevi ulteriori issue non presenti su questo file, per favore segnalaceli (magari allegando uno o più screenshot) mandando un'email agli indirizzi `romeo.rizzi@univr.it, aurora.rossi@studenti.univr.it, alice.raffaele@univr.it`. Grazie!
 
-## A) Problemi all'apertura del foglio
+<details>
+<summary>A) Problemi all'apertura del foglio</summary>
 
 1. __Trust Notebook__: all'apertura del foglio Jupyter potrebbe comparirvi il seguente messaggio:
 
@@ -63,7 +64,9 @@ In seguito si può riaprire il foglio Jupyter e cliccare nuovamente su `Avvio es
 
 Anche in questo caso, scegliendo nel menù Kernel la voce `Restart & Clear Output`, dovrebbe tornare a visualizzarsi la barra con le possibili modalità di risposta.
 
-## C) Problemi con il salvataggio e l'esportazione del foglio in HTML
+</details>
+
+## B) Problemi con il salvataggio e l'esportazione del foglio in HTML
 
 1. __Salva & Esporta__: cliccando sul bottone `Salva & Esporta` per creare la rendition in HTML del foglio Jupyter, su alcuni browser sembra che l'esecuzione della funzione sia errata, perché i messaggi di log appaiono su sfondo rosso, come nell'immagine seguente:
 
