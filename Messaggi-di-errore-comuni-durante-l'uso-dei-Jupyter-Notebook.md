@@ -5,7 +5,7 @@ Questa guida può aiutarti a risolvere da solo alcuni problemi che potresti inco
 <details>
 <summary>A) Problemi all'apertura del foglio</summary>
 
-<details><summary>1) Trust Notebook</summary>
+<details><summary>Trust Notebook</summary>
 All'apertura del foglio Jupyter potrebbe comparirvi il seguente messaggio:
 
 ![Figura: TrustNotebook](https://user-images.githubusercontent.com/40467889/108099052-69536880-7084-11eb-8aef-cb178e72b0cd.png)
